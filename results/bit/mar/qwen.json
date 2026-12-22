@@ -1,0 +1,328 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B",
+  "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+  "alpha": 0.3,
+  "length_bonus": 2.5,
+  "beam": 48,
+  "nbest": 8,
+  "trials": 50,
+  "neural_metrics": {
+    "word_error_rate": 0.6243386243386243,
+    "character_error_rate": 0.47735191637630664
+  },
+  "reranked_metrics": {
+    "word_error_rate": 0.6084656084656085,
+    "character_error_rate": 0.4738675958188153
+  },
+  "oracle_metrics": {
+    "word_error_rate": 0.5661375661375662,
+    "character_error_rate": 0.4529616724738676
+  },
+  "shuffled_reranked": {
+    "word_error_rate": 1.0423280423280423,
+    "character_error_rate": 0.8315911730545877
+  },
+  "mean_candidates": 7.8,
+  "examples": [
+    {
+      "reference": "they are coming outside",
+      "neural": "a a mating excess",
+      "reranked": "a a mating excess",
+      "candidate_count": 8
+    },
+    {
+      "reference": "are you tired",
+      "neural": "are you to",
+      "reranked": "are you going",
+      "candidate_count": 8
+    },
+    {
+      "reference": "it is right here",
+      "neural": "it is way he",
+      "reranked": "it is why he",
+      "candidate_count": 8
+    },
+    {
+      "reference": "i am not okay",
+      "neural": "i oat ok",
+      "reranked": "i oat ok",
+      "candidate_count": 8
+    },
+    {
+      "reference": "my nurse is right outside",
+      "neural": "my are is right us",
+      "reranked": "my or is right us",
+      "candidate_count": 8
+    },
+    {
+      "reference": "i am not going",
+      "neural": "here not going",
+      "reranked": "here not going",
+      "candidate_count": 8
+    },
+    {
+      "reference": "are you going outside",
+      "neural": "are e going our her",
+      "reranked": "are e going are her",
+      "candidate_count": 8
+    },
+    {
+      "reference": "it is okay",
+      "neural": "it is okay",
+      "reranked": "it is okay",
+      "candidate_count": 8
+    },
+    {
+      "reference": "where is it",
+      "neural": "here is it",
+      "reranked": "here is it",
+      "candidate_count": 8
+    },
+    {
+      "reference": "hello how are you",
+      "neural": "her how are you",
+      "reranked": "her how are you",
+      "candidate_count": 8
+    },
+    {
+      "reference": "my glasses are clean",
+      "neural": "her glasses are crowed",
+      "reranked": "her glasses are crowed",
+      "candidate_count": 8
+    },
+    {
+      "reference": "my glasses are comfortable",
+      "neural": "her i gus are comparator",
+      "reranked": "her i gus are comparator",
+      "candidate_count": 1
+    },
+    {
+      "reference": "i feel very hungry",
+      "neural": "i feel very hunger",
+      "reranked": "i feel very hunger",
+      "candidate_count": 8
+    },
+    {
+      "reference": "you are not right",
+      "neural": "you are right right",
+      "reranked": "you are right right",
+      "candidate_count": 8
+    },
+    {
+      "reference": "do you feel comfortable",
+      "neural": "who you are feel comfortable",
+      "reranked": "who you are feel comfortable",
+      "candidate_count": 5
+    },
+    {
+      "reference": "please bring my glasses here",
+      "neural": "please are are places he",
+      "reranked": "please her are places he",
+      "candidate_count": 8
+    },
+    {
+      "reference": "i am going outside",
+      "neural": "i am am ing outs",
+      "reranked": "i am am ing out",
+      "candidate_count": 8
+    },
+    {
+      "reference": "i need my glasses",
+      "neural": "i need my glasser",
+      "reranked": "i need my glasser",
+      "candidate_count": 8
+    },
+    {
+      "reference": "please tell my family",
+      "neural": "please ho i family",
+      "reranked": "please ho i family",
+      "candidate_count": 8
+    },
+    {
+      "reference": "i am okay",
+      "neural": "my am moot",
+      "reranked": "i am moot",
+      "candidate_count": 8
+    },
+    {
+      "reference": "how do you like my music",
+      "neural": "how tome you ride my mer",
+      "reranked": "how tome you ride mer",
+      "candidate_count": 8
+    },
+    {
+      "reference": "i hope it is clean",
+      "neural": "my op it is pride",
+      "reranked": "i op it is pride",
+      "candidate_count": 8
+    },
+    {
+      "reference": "what do you do",
+      "neural": "sh do you no",
+      "reranked": "show do you know",
+      "candidate_count": 8
+    },
+    {
+      "reference": "bring my glasses please",
+      "neural": "your my races fray",
+      "reranked": "your my races free",
+      "candidate_count": 8
+    },
+    {
+      "reference": "how do you feel",
+      "neural": "sh do you vu",
+      "reranked": "shh do you vous",
+      "candidate_count": 8
+    },
+    {
+      "reference": "do not feel bad",
+      "neural": "no eight mel made",
+      "reranked": "no eight well made",
+      "candidate_count": 8
+    },
+    {
+      "reference": "that is very clean",
+      "neural": "not is very should",
+      "reranked": "that is very should",
+      "candidate_count": 8
+    },
+    {
+      "reference": "they are coming here",
+      "neural": "sh are me",
+      "reranked": "sh are me",
+      "candidate_count": 8
+    },
+    {
+      "reference": "please clean it",
+      "neural": "fs shit it",
+      "reranked": "free should it",
+      "candidate_count": 8
+    },
+    {
+      "reference": "i am thirsty",
+      "neural": "ma i'm stud",
+      "reranked": "ma i'm stud",
+      "candidate_count": 8
+    },
+    {
+      "reference": "my computer is clean",
+      "neural": "frame cunt is",
+      "reranked": "fry can is",
+      "candidate_count": 8
+    },
+    {
+      "reference": "they have faith",
+      "neural": "mm are",
+      "reranked": "we are",
+      "candidate_count": 8
+    },
+    {
+      "reference": "faith is good",
+      "neural": "he is her",
+      "reranked": "he is her",
+      "candidate_count": 8
+    },
+    {
+      "reference": "my nurse is outside",
+      "neural": "her are is is kerr",
+      "reranked": "her a is is cur",
+      "candidate_count": 8
+    },
+    {
+      "reference": "i do not feel comfortable",
+      "neural": "mm mm her he her",
+      "reranked": "i'm i'm her he her",
+      "candidate_count": 8
+    },
+    {
+      "reference": "here is my computer",
+      "neural": "here is are oh",
+      "reranked": "here is are o",
+      "candidate_count": 8
+    },
+    {
+      "reference": "they are going outside",
+      "neural": "they are going it",
+      "reranked": "they are going it",
+      "candidate_count": 8
+    },
+    {
+      "reference": "i am not hungry",
+      "neural": "i am a hungry",
+      "reranked": "i am a hungry",
+      "candidate_count": 8
+    },
+    {
+      "reference": "no",
+      "neural": "he",
+      "reranked": "he",
+      "candidate_count": 8
+    },
+    {
+      "reference": "i like my nurse",
+      "neural": "her like i i nurse",
+      "reranked": "her like i i nurse",
+      "candidate_count": 8
+    },
+    {
+      "reference": "my family is here",
+      "neural": "her fag is are",
+      "reranked": "her fag is r",
+      "candidate_count": 8
+    },
+    {
+      "reference": "i feel very comfortable",
+      "neural": "i here eh comforter",
+      "reranked": "i hear every comforter",
+      "candidate_count": 8
+    },
+    {
+      "reference": "it is comfortable",
+      "neural": "it is upper",
+      "reranked": "it is upper",
+      "candidate_count": 8
+    },
+    {
+      "reference": "my family is outside",
+      "neural": "her furry is i",
+      "reranked": "her or is i",
+      "candidate_count": 8
+    },
+    {
+      "reference": "my family is very comfortable",
+      "neural": "i are is e guff",
+      "reranked": "i are is e guff",
+      "candidate_count": 8
+    },
+    {
+      "reference": "i am outside",
+      "neural": "her",
+      "reranked": "how",
+      "candidate_count": 8
+    },
+    {
+      "reference": "bring my glasses here",
+      "neural": "her my gases he",
+      "reranked": "her my glasses he",
+      "candidate_count": 8
+    },
+    {
+      "reference": "it is good",
+      "neural": "hit is huh",
+      "reranked": "hit is her",
+      "candidate_count": 8
+    },
+    {
+      "reference": "yes",
+      "neural": "ace",
+      "reranked": "a",
+      "candidate_count": 8
+    },
+    {
+      "reference": "i need you",
+      "neural": "high who you",
+      "reranked": "high who you",
+      "candidate_count": 8
+    }
+  ]
+}

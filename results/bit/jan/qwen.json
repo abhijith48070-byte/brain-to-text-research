@@ -1,0 +1,268 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B",
+  "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+  "alpha": 0.3,
+  "length_bonus": 2.5,
+  "beam": 48,
+  "nbest": 8,
+  "trials": 40,
+  "neural_metrics": {
+    "word_error_rate": 1.1035856573705178,
+    "character_error_rate": 0.676605504587156
+  },
+  "reranked_metrics": {
+    "word_error_rate": 1.0836653386454183,
+    "character_error_rate": 0.6659021406727829
+  },
+  "oracle_metrics": {
+    "word_error_rate": 1.043824701195219,
+    "character_error_rate": 0.6551987767584098
+  },
+  "shuffled_reranked": {
+    "word_error_rate": 1.3705179282868525,
+    "character_error_rate": 0.8952599388379205
+  },
+  "mean_candidates": 7.9,
+  "examples": [
+    {
+      "reference": "but i'm still going to college",
+      "neural": "but i'm tell on to allah i'm",
+      "reranked": "but i'm tell on to allah i'm",
+      "candidate_count": 8
+    },
+    {
+      "reference": "our choir is doing this as a money making scheme",
+      "neural": "our were in nor that's on a otter patting same",
+      "reranked": "our were in nor that's on a otter patting same",
+      "candidate_count": 8
+    },
+    {
+      "reference": "i don't know how familiar you are with maryland",
+      "neural": "i don't know ow again you're are worth abide",
+      "reranked": "i don't know ow again you're are worth and",
+      "candidate_count": 8
+    },
+    {
+      "reference": "because it's her business and everything",
+      "neural": "i'm eyes her passers on luz",
+      "reranked": "i'm eyes her passers on luz",
+      "candidate_count": 4
+    },
+    {
+      "reference": "you need to be very careful",
+      "neural": "a aid to by our aside",
+      "reranked": "a ane to by our aside",
+      "candidate_count": 8
+    },
+    {
+      "reference": "he's in the herman method of reading",
+      "neural": "has on the oven bung are reading",
+      "reranked": "has on the oven bung are reading",
+      "candidate_count": 8
+    },
+    {
+      "reference": "they require them to",
+      "neural": "they were of to now coup",
+      "reranked": "they were of to now",
+      "candidate_count": 8
+    },
+    {
+      "reference": "from the community",
+      "neural": "a for the comet are kuk a",
+      "reranked": "a for the comet or kuk a",
+      "candidate_count": 8
+    },
+    {
+      "reference": "we didn't understand the culture",
+      "neural": "were tanner none the otter",
+      "reranked": "were tanner none the otter",
+      "candidate_count": 8
+    },
+    {
+      "reference": "not be able to be in her apartment on her own",
+      "neural": "talk bay apple to an offing on awe own or a",
+      "reranked": "talk bay apple to an offing on aw own or a",
+      "candidate_count": 8
+    },
+    {
+      "reference": "regardless whether it's north dallas or whatnot",
+      "neural": "have watters were mats or dollars or lon a",
+      "reranked": "have was were mats or dollars or lon",
+      "candidate_count": 8
+    },
+    {
+      "reference": "you know the family",
+      "neural": "air all the family a",
+      "reranked": "heir all the family a",
+      "candidate_count": 8
+    },
+    {
+      "reference": "i don't care anything about that",
+      "neural": "i don't their nier about an a",
+      "reranked": "i don't their honor about an",
+      "candidate_count": 8
+    },
+    {
+      "reference": "mostly in raised beds so we could keep the deer out",
+      "neural": "makes cus an earn bound so why on up mo oi on",
+      "reranked": "makes cuss an earn bound so why on up mo doi on",
+      "candidate_count": 8
+    },
+    {
+      "reference": "a really good companion for me",
+      "neural": "a long an nominee for may",
+      "reranked": "a long an nominee for may",
+      "candidate_count": 8
+    },
+    {
+      "reference": "everybody will say that he is for abortion",
+      "neural": "abad law that it is nor option a",
+      "reranked": "abad law that it is nor option a",
+      "candidate_count": 8
+    },
+    {
+      "reference": "we've got a stone from austin",
+      "neural": "we've got a town an none",
+      "reranked": "we've got a town an an",
+      "candidate_count": 8
+    },
+    {
+      "reference": "they are able to reduce prices",
+      "neural": "though are high n unearned roars none",
+      "reranked": "though are high n unearned roars none",
+      "candidate_count": 8
+    },
+    {
+      "reference": "it's second nature",
+      "neural": "it's gunning ince in now ow talk to that",
+      "reranked": "it's gunning ince in now our talk to the",
+      "candidate_count": 8
+    },
+    {
+      "reference": "in a different fashion",
+      "neural": "an a done has of none",
+      "reranked": "an a done has of a",
+      "candidate_count": 8
+    },
+    {
+      "reference": "it's on the border",
+      "neural": "mace on the mater",
+      "reranked": "mace on the mater",
+      "candidate_count": 8
+    },
+    {
+      "reference": "that will keep the bugs off them",
+      "neural": "can well ill all l mm",
+      "reranked": "can well ill all l mm",
+      "candidate_count": 8
+    },
+    {
+      "reference": "it is bad everywhere except for vietnam",
+      "neural": "dud if bon outweigh and by time an a",
+      "reranked": "dud if bon outweigh and by time a",
+      "candidate_count": 8
+    },
+    {
+      "reference": "you're from where",
+      "neural": "there one where",
+      "reranked": "there one where",
+      "candidate_count": 8
+    },
+    {
+      "reference": "when it came to tax evasion",
+      "neural": "a one an tam to all's in are a",
+      "reranked": "a one an tam to all's in or a",
+      "candidate_count": 8
+    },
+    {
+      "reference": "i saw plenty of jokes",
+      "neural": "a a i all let of those",
+      "reranked": "a a i all let of those",
+      "candidate_count": 8
+    },
+    {
+      "reference": "i hadn't thought about that",
+      "neural": "i added thought about not",
+      "reranked": "i added thought about not",
+      "candidate_count": 8
+    },
+    {
+      "reference": "the sequence was altered for the international versions",
+      "neural": "a the all was alter for the non ul was now a out now",
+      "reranked": "a the all was alter for the non ul was now a out now",
+      "candidate_count": 8
+    },
+    {
+      "reference": "pay the vet four hundred dollars for surgery",
+      "neural": "per back were are dolls for a ing a now law",
+      "reranked": "per back were are dolls for a ing a now",
+      "candidate_count": 8
+    },
+    {
+      "reference": "food pollution",
+      "neural": "worth liver off bike a a out e ow a no for them my dill no",
+      "reranked": "worth liver off bike a a out e ow a no for them my des no",
+      "candidate_count": 8
+    },
+    {
+      "reference": "twentieth and eighteenth",
+      "neural": "to an annie a",
+      "reranked": "to an annie",
+      "candidate_count": 8
+    },
+    {
+      "reference": "it's more of a police action in itself",
+      "neural": "none at ah a a last an in in an in",
+      "reranked": "none at ah a a last an in in an in",
+      "candidate_count": 8
+    },
+    {
+      "reference": "let the voice of the people be heard",
+      "neural": "the was of the beale by an a a a i the a",
+      "reranked": "the was of the beale by an a a a i the a",
+      "candidate_count": 8
+    },
+    {
+      "reference": "we've gone through this over and over again",
+      "neural": "we've on law this are an our a to",
+      "reranked": "wave on law this are an our a t",
+      "candidate_count": 8
+    },
+    {
+      "reference": "some of the things were available at the border",
+      "neural": "a in are in now now a are my dues their of and the ter",
+      "reranked": "a in are in now now a are my dues their of and the are",
+      "candidate_count": 8
+    },
+    {
+      "reference": "public broadcasting",
+      "neural": "in died done a to top roaring",
+      "reranked": "in died done a to top bring",
+      "candidate_count": 8
+    },
+    {
+      "reference": "that is good that they're like that",
+      "neural": "cac is on non their l lol on i",
+      "reranked": "cac is on non there l lol on i",
+      "candidate_count": 8
+    },
+    {
+      "reference": "in the work force as well",
+      "neural": "an the one ah wet and ing to an now a turn tell a",
+      "reranked": "an the one ah wet and ing to an now a turn tell a",
+      "candidate_count": 8
+    },
+    {
+      "reference": "i often sort of wonder how you ended up with him",
+      "neural": "i to were are an of a you on op with noun a now",
+      "reranked": "i to were are an of a you on op with noun a noun",
+      "candidate_count": 8
+    },
+    {
+      "reference": "worship through music kind of things",
+      "neural": "were throw ms canned a lies",
+      "reranked": "were throw ms canned a lies",
+      "candidate_count": 8
+    }
+  ]
+}

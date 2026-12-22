@@ -225,3 +225,44 @@ python transfer_phoneme.py predict --checkpoint results/transfer_phoneme/model.p
 ```
 
 The checkpoint requires a session calibrated on training blocks. The transfer checkpoint was selected at fine-tuning epoch 5 using validation phoneme error. The fresh evaluation blocks have now been inspected, so future experiments need another untouched test set for confirmation.
+
+## Pretrained BIT + Qwen experiment
+
+Open [the BIT dashboard](dashboard/bit.html). This experiment loads the released T15 neural encoder and phoneme readout from [MAS-BIT's initialization](https://huggingface.co/XinjieZhang/MAS-BIT), derived from [BIT](https://github.com/yzhang511/bit). The T15 participant is the same individual in the Card and Kunz datasets, recorded in different tasks. The MIT-licensed encoder implementation is included with its [license](licenses/MAS-BIT-MIT.txt).
+
+We average the Kunz 10 ms features into 20 ms bins, normalize each session using training blocks, and keep the first six BIT layers frozen. The last layer, output normalization and phoneme head are fine-tuned on 290 trials, with 125 validation trials. Validation phoneme error selects epoch 8. A separate local [Qwen2.5-0.5B](https://huggingface.co/Qwen/Qwen2.5-0.5B) scores the phoneme beam's candidate sentences. It chooses among candidates and does not write a new sentence. This is a partial BIT adaptation, not the complete MAS-BIT agent system.
+
+### Results
+
+| Evaluation | Earlier local phoneme | Pretrained BIT | Fine-tuned BIT | BIT beam | BIT + Qwen |
+|---|---:|---:|---:|---:|---:|
+| December, open-vocabulary task (15 trials) | 117.3% | 76.5% | 78.6% | 79.6% | 77.6% |
+| March, 50-word task (50 trials) | 112.2% | 66.1% | 62.4% | 62.4% | 60.8% |
+| January, open-vocabulary task (40 trials) | 114.3% | 114.3% | 108.4% | 110.4% | 108.4% |
+
+Values are word error rates. Qwen and the preceding beam column use the same candidate set. The evaluation blocks were already inspected in earlier experiments, so these are exploratory comparisons. The model remains unreliable, especially on the January block. The source checkpoint's training data and possible task overlap must be considered when interpreting transfer results.
+
+### Reproduce
+
+Install `requirements-bit.txt` and download the public checkpoints. Qwen weights are about 1 GB and the BIT initialization is about 61 MB. Neither is bundled in the repository.
+
+```sh
+python -m pip install -r requirements-bit.txt
+python fetch_general_data.py --out data
+python fetch_pretrained.py --out weights --qwen
+python bit_transfer.py train --base weights/bit-init.safetensors --data \
+  data/t15.2024.03.03_imagined_50words.mat \
+  data/t15.2024.12.15_imagined_125kwords.mat \
+  data/t15.2025.01.05_imagined_125kwords.mat --out results/bit
+python bit_transfer.py evaluate --base weights/bit-init.safetensors \
+  --adapter results/bit/adapter.pt \
+  --data data/t15.2024.12.15_imagined_125kwords_eval.mat --out results/bit/dec
+python bit_rerank.py generate --base weights/bit-init.safetensors \
+  --adapter results/bit/adapter.pt \
+  --data data/t15.2024.12.15_imagined_125kwords_eval.mat --out results/bit/dec/candidates.json
+python bit_rerank.py score --model weights/qwen-0.5b \
+  --candidates results/bit/dec/candidates.json --out results/bit/dec/qwen.json
+python -m unittest test_bit.py
+```
+
+Repeat evaluation and rescoring for the March and January evaluation files to regenerate all dashboard results. The language-model weight (0.3) and length bonus (2.5) were fixed for this exploratory run. Cite Zhang et al. for [BIT](https://arxiv.org/abs/2511.21740) and [MAS-BIT](https://arxiv.org/abs/2611.29457), and cite the original neural datasets.

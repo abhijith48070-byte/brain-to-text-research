@@ -1,0 +1,225 @@
+{
+  "scope": "BIT T15 pretrained encoder and phoneme head, Kunz inner speech",
+  "checkpoint_epoch": 8,
+  "trials": 40,
+  "test_blocks": [
+    8,
+    9
+  ],
+  "pretrained_phoneme_error_rate": 0.7805100182149363,
+  "adapted_phoneme_error_rate": 0.6174863387978142,
+  "pretrained_metrics": {
+    "word_error_rate": 1.1434262948207172,
+    "character_error_rate": 0.8073394495412844
+  },
+  "metrics": {
+    "word_error_rate": 1.0836653386454183,
+    "character_error_rate": 0.6781345565749235
+  },
+  "shuffled_baseline": {
+    "word_error_rate": 1.3665338645418326,
+    "character_error_rate": 0.8975535168195719
+  },
+  "examples": [
+    {
+      "reference": "but i'm still going to college",
+      "prediction": "but i'm tell on to allah i'm",
+      "pretrained": "but i'm stall aller to allah i'm"
+    },
+    {
+      "reference": "our choir is doing this as a money making scheme",
+      "prediction": "our were in nor that's on a otter patting same",
+      "pretrained": "our were in nurses on a water per came"
+    },
+    {
+      "reference": "i don't know how familiar you are with maryland",
+      "prediction": "i don't know ow affair are worth abide",
+      "pretrained": "high don't know our again you're are worth one"
+    },
+    {
+      "reference": "because it's her business and everything",
+      "prediction": "i'm eyes her passers on luz",
+      "pretrained": "boehm hides her passers on luz"
+    },
+    {
+      "reference": "you need to be very careful",
+      "prediction": "a aid to by our aside",
+      "pretrained": "you main tool by bauer aside"
+    },
+    {
+      "reference": "he's in the herman method of reading",
+      "prediction": "has on the oven bung are reading",
+      "pretrained": "has on the coven wuthering are learn reading"
+    },
+    {
+      "reference": "they require them to",
+      "prediction": "they were of to now coup",
+      "pretrained": "they wire huff to now kook"
+    },
+    {
+      "reference": "from the community",
+      "prediction": "a for the comet are kuk a",
+      "pretrained": "nuys for the camara her were to call were kuk ths"
+    },
+    {
+      "reference": "we didn't understand the culture",
+      "prediction": "were tanner none the otter",
+      "pretrained": "were tanner none the otter"
+    },
+    {
+      "reference": "not be able to be in her apartment on her own",
+      "prediction": "talk bay apple to an offing on awe own or a",
+      "pretrained": "talk bay hada to bail an operating honor own mork"
+    },
+    {
+      "reference": "regardless whether it's north dallas or whatnot",
+      "prediction": "have watters were mats or dollars or lon a",
+      "pretrained": "have whorls worm mats nor dollars or wall entendre"
+    },
+    {
+      "reference": "you know the family",
+      "prediction": "air all the family a",
+      "pretrained": "care ahl the family"
+    },
+    {
+      "reference": "i don't care anything about that",
+      "prediction": "i don't their nier about an",
+      "pretrained": "i known their honor about nan"
+    },
+    {
+      "reference": "mostly in raised beds so we could keep the deer out",
+      "prediction": "makes cus own earn bound so why on up mo oi on",
+      "pretrained": "makes custer earn werner bound so way on up mo doi on mm"
+    },
+    {
+      "reference": "a really good companion for me",
+      "prediction": "a long an nominee for may",
+      "pretrained": "irk aller run nominee for may"
+    },
+    {
+      "reference": "everybody will say that he is for abortion",
+      "prediction": "abad law that it is nor perfect a",
+      "pretrained": "hubby will that it is nor ow harper"
+    },
+    {
+      "reference": "we've got a stone from austin",
+      "prediction": "we've got a town an none",
+      "pretrained": "we've got a turn one hernan"
+    },
+    {
+      "reference": "they are able to reduce prices",
+      "prediction": "though are high n unearned roars none",
+      "pretrained": "though are hotter ten putter warner's none"
+    },
+    {
+      "reference": "it's second nature",
+      "prediction": "it's gunning ince in now ow talk to that",
+      "pretrained": "it's gunning unser inner now noun talk to that"
+    },
+    {
+      "reference": "in a different fashion",
+      "prediction": "an a done has of none",
+      "pretrained": "none a damon has of none"
+    },
+    {
+      "reference": "it's on the border",
+      "prediction": "mace on the mater",
+      "pretrained": "mace on the martyr"
+    },
+    {
+      "reference": "that will keep the bugs off them",
+      "prediction": "can well ill all l mm",
+      "pretrained": "can well will all well come"
+    },
+    {
+      "reference": "it is bad everywhere except for vietnam",
+      "prediction": "dud if bon outweigh and by time an a",
+      "pretrained": "done if bon outerwear afford buyer time an learn"
+    },
+    {
+      "reference": "you're from where",
+      "prediction": "there one where",
+      "pretrained": "there one where"
+    },
+    {
+      "reference": "when it came to tax evasion",
+      "prediction": "a one an tam to all's in are a",
+      "pretrained": "one an temp tool tall enough were to an"
+    },
+    {
+      "reference": "i saw plenty of jokes",
+      "prediction": "a a i all let of those",
+      "pretrained": "one worm i fall clara of those"
+    },
+    {
+      "reference": "i hadn't thought about that",
+      "prediction": "i added thought about not",
+      "pretrained": "my huddled thought about non"
+    },
+    {
+      "reference": "the sequence was altered for the international versions",
+      "prediction": "a the doll was alter for the non ul was now a out now",
+      "pretrained": "no the dollar was altering na for the non ul whorls noun now now"
+    },
+    {
+      "reference": "pay the vet four hundred dollars for surgery",
+      "prediction": "per back were are luz for a ring now out",
+      "pretrained": "power back worth other dollars for the asserting now outlaw"
+    },
+    {
+      "reference": "food pollution",
+      "prediction": "worth liver off bike a a out e ow a no for them my dill no",
+      "pretrained": "worth culver offer why ike on a out we mao a no for them my dwell gnaw"
+    },
+    {
+      "reference": "twentieth and eighteenth",
+      "prediction": "key an annie",
+      "pretrained": "kylie an annie gnaw"
+    },
+    {
+      "reference": "it's more of a police action in itself",
+      "prediction": "none at ah a a last an in in an in",
+      "pretrained": "nat non a a pulse on in in learn now"
+    },
+    {
+      "reference": "let the voice of the people be heard",
+      "prediction": "the was of the beale by an a a i the a",
+      "pretrained": "the was of the beale by on dawn none i'll the mo"
+    },
+    {
+      "reference": "we've gone through this over and over again",
+      "prediction": "we've on law this are an our a t",
+      "pretrained": "wave on lol this are an our unfurl"
+    },
+    {
+      "reference": "some of the things were available at the border",
+      "prediction": "a a are in now now a are my dues their of and the ter",
+      "pretrained": "a noun are in now white now now noun came are my downs their avila an than lottery"
+    },
+    {
+      "reference": "public broadcasting",
+      "prediction": "in died done a to top drawing",
+      "pretrained": "in are dirk i'd owl done walk dyke topping warning"
+    },
+    {
+      "reference": "that is good that they're like that",
+      "prediction": "cac is on non their lol on i",
+      "pretrained": "cac is on non their l law on sow"
+    },
+    {
+      "reference": "in the work force as well",
+      "prediction": "an the one ah eh and ing to an now a turn tell a",
+      "pretrained": "an the walls are when and ing taker now were turn tell saw"
+    },
+    {
+      "reference": "i often sort of wonder how you ended up with him",
+      "prediction": "i to were are an of a you on op with noun a now",
+      "pretrained": "i null were are numb are you on op with noun noun"
+    },
+    {
+      "reference": "worship through music kind of things",
+      "prediction": "were throw mose canned a lies",
+      "pretrained": "were three moles canned all lines law"
+    }
+  ]
+}

@@ -8,3 +8,4 @@ data/
 *.part
 .env
 *.log
+weights/

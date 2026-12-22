@@ -1,0 +1,3 @@
+-r requirements-general.txt
+safetensors==0.8.0
+transformers==4.57.6

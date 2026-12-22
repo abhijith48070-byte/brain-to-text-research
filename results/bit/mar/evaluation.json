@@ -1,0 +1,274 @@
+{
+  "scope": "BIT T15 pretrained encoder and phoneme head, Kunz inner speech",
+  "checkpoint_epoch": 8,
+  "trials": 50,
+  "test_blocks": [
+    14
+  ],
+  "pretrained_phoneme_error_rate": 0.5428571428571428,
+  "adapted_phoneme_error_rate": 0.5020408163265306,
+  "pretrained_metrics": {
+    "word_error_rate": 0.6613756613756614,
+    "character_error_rate": 0.5110336817653891
+  },
+  "metrics": {
+    "word_error_rate": 0.6243386243386243,
+    "character_error_rate": 0.4901277584204414
+  },
+  "shuffled_baseline": {
+    "word_error_rate": 1.0423280423280423,
+    "character_error_rate": 0.8257839721254355
+  },
+  "examples": [
+    {
+      "reference": "they are coming outside",
+      "prediction": "a a mating excess",
+      "pretrained": "they a mating incessant"
+    },
+    {
+      "reference": "are you tired",
+      "prediction": "are you to",
+      "pretrained": "har you getter"
+    },
+    {
+      "reference": "it is right here",
+      "prediction": "it is way he",
+      "pretrained": "it is way here"
+    },
+    {
+      "reference": "i am not okay",
+      "prediction": "i oat ok",
+      "pretrained": "i are haute ok"
+    },
+    {
+      "reference": "my nurse is right outside",
+      "prediction": "my are is right irks",
+      "pretrained": "my nurse is right irks"
+    },
+    {
+      "reference": "i am not going",
+      "prediction": "here not going",
+      "pretrained": "here not going"
+    },
+    {
+      "reference": "are you going outside",
+      "prediction": "are e going our her",
+      "pretrained": "are he going our her"
+    },
+    {
+      "reference": "it is okay",
+      "prediction": "it is okay",
+      "pretrained": "it is ochre ok"
+    },
+    {
+      "reference": "where is it",
+      "prediction": "here is it",
+      "pretrained": "here is it"
+    },
+    {
+      "reference": "hello how are you",
+      "prediction": "her how are you",
+      "pretrained": "healer how are you're"
+    },
+    {
+      "reference": "my glasses are clean",
+      "prediction": "her glasses are crowed",
+      "pretrained": "her glasses are crone"
+    },
+    {
+      "reference": "my glasses are comfortable",
+      "prediction": "",
+      "pretrained": "her are gus are comparator"
+    },
+    {
+      "reference": "i feel very hungry",
+      "prediction": "i feel very hunger",
+      "pretrained": "i feel very hunger"
+    },
+    {
+      "reference": "you are not right",
+      "prediction": "you are right right",
+      "pretrained": "you are right white"
+    },
+    {
+      "reference": "do you feel comfortable",
+      "prediction": "who you are feel comfortable",
+      "pretrained": "hope you are feel comer"
+    },
+    {
+      "reference": "please bring my glasses here",
+      "prediction": "please are are places he",
+      "pretrained": "please her her places her"
+    },
+    {
+      "reference": "i am going outside",
+      "prediction": "i am am ing outs",
+      "pretrained": "i am am hoeing outs"
+    },
+    {
+      "reference": "i need my glasses",
+      "prediction": "i need my glasser",
+      "pretrained": "i need mime glasser"
+    },
+    {
+      "reference": "please tell my family",
+      "prediction": "please ho i family",
+      "pretrained": "please ho my family"
+    },
+    {
+      "reference": "i am okay",
+      "prediction": "my am moot",
+      "pretrained": "my am emitter"
+    },
+    {
+      "reference": "how do you like my music",
+      "prediction": "how tome you ride my mer",
+      "pretrained": "how tome you tried mm musa"
+    },
+    {
+      "reference": "i hope it is clean",
+      "prediction": "my op it is pride",
+      "pretrained": "my mop it is prayed"
+    },
+    {
+      "reference": "what do you do",
+      "prediction": "sh do you no",
+      "pretrained": "short do you known"
+    },
+    {
+      "reference": "bring my glasses please",
+      "prediction": "your my races fray",
+      "pretrained": "shook mm messrs frame"
+    },
+    {
+      "reference": "how do you feel",
+      "prediction": "sh do you vu",
+      "pretrained": "shaw do you vu"
+    },
+    {
+      "reference": "do not feel bad",
+      "prediction": "no eight mel made",
+      "pretrained": "known sheet mel made"
+    },
+    {
+      "reference": "that is very clean",
+      "prediction": "not is very raid",
+      "pretrained": "not is very should"
+    },
+    {
+      "reference": "they are coming here",
+      "prediction": "sh are me",
+      "pretrained": "sh are meme"
+    },
+    {
+      "reference": "please clean it",
+      "prediction": "fs shit it",
+      "pretrained": "friends shift it"
+    },
+    {
+      "reference": "i am thirsty",
+      "prediction": "ma i'm stud",
+      "pretrained": "ma i'm surrey"
+    },
+    {
+      "reference": "my computer is clean",
+      "prediction": "frame cunt is",
+      "pretrained": "frame cunt is grew"
+    },
+    {
+      "reference": "they have faith",
+      "prediction": "mm are",
+      "pretrained": "she mm were"
+    },
+    {
+      "reference": "faith is good",
+      "prediction": "he is her",
+      "pretrained": "her is her"
+    },
+    {
+      "reference": "my nurse is outside",
+      "prediction": "her are is is kerr",
+      "pretrained": "her her home is is ochre"
+    },
+    {
+      "reference": "i do not feel comfortable",
+      "prediction": "mm mm her he her",
+      "pretrained": "mm mm her her here heaped"
+    },
+    {
+      "reference": "here is my computer",
+      "prediction": "here is are oh",
+      "pretrained": "here is are ok"
+    },
+    {
+      "reference": "they are going outside",
+      "prediction": "they are going it",
+      "pretrained": "they are going it's"
+    },
+    {
+      "reference": "i am not hungry",
+      "prediction": "i am a hungry",
+      "pretrained": "i am a hungry"
+    },
+    {
+      "reference": "no",
+      "prediction": "he",
+      "pretrained": "he"
+    },
+    {
+      "reference": "i like my nurse",
+      "prediction": "her like i i nurse",
+      "pretrained": "her like my nurse"
+    },
+    {
+      "reference": "my family is here",
+      "prediction": "her fag is are",
+      "pretrained": "her fag is are"
+    },
+    {
+      "reference": "i feel very comfortable",
+      "prediction": "i here eh comforter",
+      "pretrained": "i here ever comforter"
+    },
+    {
+      "reference": "it is comfortable",
+      "prediction": "it is upper",
+      "pretrained": "it is comer"
+    },
+    {
+      "reference": "my family is outside",
+      "prediction": "her furry is i",
+      "pretrained": "her for is is chi"
+    },
+    {
+      "reference": "my family is very comfortable",
+      "prediction": "i are is e guff",
+      "pretrained": "i her is airy guff"
+    },
+    {
+      "reference": "i am outside",
+      "prediction": "her",
+      "pretrained": "her ho ochre"
+    },
+    {
+      "reference": "bring my glasses here",
+      "prediction": "her my gases he",
+      "pretrained": "her mire glasses he"
+    },
+    {
+      "reference": "it is good",
+      "prediction": "hit is huh",
+      "pretrained": "hit is her"
+    },
+    {
+      "reference": "yes",
+      "prediction": "ace",
+      "pretrained": "face"
+    },
+    {
+      "reference": "i need you",
+      "prediction": "high who you",
+      "pretrained": "high her hugh"
+    }
+  ]
+}

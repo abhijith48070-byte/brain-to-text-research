@@ -1,0 +1,1816 @@
+{
+  "beam": 48,
+  "nbest": 8,
+  "examples": [
+    {
+      "reference": "they are coming outside",
+      "candidates": [
+        {
+          "text": "a a mating excess",
+          "score": -10.58956541024939
+        },
+        {
+          "text": "a a ming excess",
+          "score": -11.699464532994803
+        },
+        {
+          "text": "a a mating incense",
+          "score": -11.964274094217984
+        },
+        {
+          "text": "a a mating inset",
+          "score": -12.049032432562644
+        },
+        {
+          "text": "they a mating excess",
+          "score": -12.46745395147343
+        },
+        {
+          "text": "a uh mating excess",
+          "score": -12.749595824428681
+        },
+        {
+          "text": "a a ming inset",
+          "score": -12.95152911196874
+        },
+        {
+          "text": "a a mating incest",
+          "score": -13.117943807518362
+        }
+      ]
+    },
+    {
+      "reference": "are you tired",
+      "candidates": [
+        {
+          "text": "are you to",
+          "score": -5.810014223673679
+        },
+        {
+          "text": "are you her",
+          "score": -6.487410838969901
+        },
+        {
+          "text": "are you going",
+          "score": -6.640352440013412
+        },
+        {
+          "text": "are you ter",
+          "score": -6.995763896882966
+        },
+        {
+          "text": "are you ver",
+          "score": -7.213774963032776
+        },
+        {
+          "text": "are you goer",
+          "score": -7.695597076476308
+        },
+        {
+          "text": "are you per",
+          "score": -7.858212678207168
+        },
+        {
+          "text": "are you ting",
+          "score": -7.909761278877278
+        }
+      ]
+    },
+    {
+      "reference": "it is right here",
+      "candidates": [
+        {
+          "text": "it is way he",
+          "score": 1.1470871009768584
+        },
+        {
+          "text": "it is why he",
+          "score": 0.5616154514759275
+        },
+        {
+          "text": "it is y he",
+          "score": 0.043531126644907214
+        },
+        {
+          "text": "it is weigh he",
+          "score": -0.01571837283616362
+        },
+        {
+          "text": "it is wei he",
+          "score": -0.32081296588146957
+        },
+        {
+          "text": "it is way here",
+          "score": -0.681401990412272
+        },
+        {
+          "text": "it is way hee",
+          "score": -0.6892245106858933
+        },
+        {
+          "text": "it is what he",
+          "score": -0.7392834156339845
+        }
+      ]
+    },
+    {
+      "reference": "i am not okay",
+      "candidates": [
+        {
+          "text": "i oat ok",
+          "score": -3.2388692551295333
+        },
+        {
+          "text": "i oat okay",
+          "score": -3.284920956989414
+        },
+        {
+          "text": "i haute ok",
+          "score": -4.290833607721753
+        },
+        {
+          "text": "i haute okay",
+          "score": -4.336885309581635
+        },
+        {
+          "text": "eye oat ok",
+          "score": -5.0662928576832025
+        },
+        {
+          "text": "eye oat okay",
+          "score": -5.112344559543084
+        },
+        {
+          "text": "ai oat ok",
+          "score": -5.521053455189206
+        },
+        {
+          "text": "ai oat okay",
+          "score": -5.567105157049087
+        }
+      ]
+    },
+    {
+      "reference": "my nurse is right outside",
+      "candidates": [
+        {
+          "text": "my are is right us",
+          "score": -4.080929472614045
+        },
+        {
+          "text": "my are is right irks",
+          "score": -4.114104511226839
+        },
+        {
+          "text": "my or is right us",
+          "score": -4.201107934522533
+        },
+        {
+          "text": "my or is right irks",
+          "score": -4.234282973135325
+        },
+        {
+          "text": "my are is write irks",
+          "score": -4.821120949646707
+        },
+        {
+          "text": "my or is write irks",
+          "score": -4.936252748955848
+        },
+        {
+          "text": "my are is wright irks",
+          "score": -5.516289482886152
+        },
+        {
+          "text": "my or is wright irks",
+          "score": -5.631421282195293
+        }
+      ]
+    },
+    {
+      "reference": "i am not going",
+      "candidates": [
+        {
+          "text": "here not going",
+          "score": -2.7849776454697146
+        },
+        {
+          "text": "hear not going",
+          "score": -3.3150079662835488
+        },
+        {
+          "text": "here knot going",
+          "score": -4.6866923161406655
+        },
+        {
+          "text": "hear knot going",
+          "score": -5.235394544313668
+        },
+        {
+          "text": "here knott going",
+          "score": -5.344411588331626
+        },
+        {
+          "text": "he are not going",
+          "score": -5.669081637922308
+        },
+        {
+          "text": "here rot going",
+          "score": -5.810932684169168
+        },
+        {
+          "text": "here neat going",
+          "score": -5.842607072015091
+        }
+      ]
+    },
+    {
+      "reference": "are you going outside",
+      "candidates": [
+        {
+          "text": "are e going our her",
+          "score": -2.788283348567112
+        },
+        {
+          "text": "are a going our her",
+          "score": -2.9752191891817175
+        },
+        {
+          "text": "are e going are her",
+          "score": -3.264123683335016
+        },
+        {
+          "text": "are e going hour her",
+          "score": -3.341008092125511
+        },
+        {
+          "text": "are e going or her",
+          "score": -3.3792529379847185
+        },
+        {
+          "text": "are a going are her",
+          "score": -3.5762359781594473
+        },
+        {
+          "text": "are a going hour her",
+          "score": -3.6531202984932865
+        },
+        {
+          "text": "are a going or her",
+          "score": -3.691365232809149
+        }
+      ]
+    },
+    {
+      "reference": "it is okay",
+      "candidates": [
+        {
+          "text": "it is okay",
+          "score": 0.18576552910241928
+        },
+        {
+          "text": "it is ok",
+          "score": 0.02387307679431666
+        },
+        {
+          "text": "it is oh ok",
+          "score": -2.0322792076736365
+        },
+        {
+          "text": "it is oh okay",
+          "score": -2.078330909533517
+        },
+        {
+          "text": "it is a",
+          "score": -2.1105096807585926
+        },
+        {
+          "text": "it is o ok",
+          "score": -2.2107296477312475
+        },
+        {
+          "text": "it is o okay",
+          "score": -2.256781349591128
+        },
+        {
+          "text": "it is a ok",
+          "score": -2.6416956156939895
+        }
+      ]
+    },
+    {
+      "reference": "where is it",
+      "candidates": [
+        {
+          "text": "here is it",
+          "score": 0.8414560610091547
+        },
+        {
+          "text": "hear is it",
+          "score": 0.2075336623605608
+        },
+        {
+          "text": "here is is it",
+          "score": -0.7986848211040434
+        },
+        {
+          "text": "hear is is it",
+          "score": -1.4326073445871914
+        },
+        {
+          "text": "he is it",
+          "score": -3.189141667856094
+        },
+        {
+          "text": "he is is it",
+          "score": -4.832257660825861
+        },
+        {
+          "text": "hee is it",
+          "score": -5.1805376119180195
+        },
+        {
+          "text": "here is is is it",
+          "score": -5.847897092685586
+        }
+      ]
+    },
+    {
+      "reference": "hello how are you",
+      "candidates": [
+        {
+          "text": "her how are you",
+          "score": -1.6128484154041072
+        },
+        {
+          "text": "her ow are you",
+          "score": -2.4165608595683694
+        },
+        {
+          "text": "her how r you",
+          "score": -2.681760655603745
+        },
+        {
+          "text": "her how are u",
+          "score": -2.9580708667630318
+        },
+        {
+          "text": "her howe are you",
+          "score": -3.178619039502158
+        },
+        {
+          "text": "her are you",
+          "score": -3.3941708834391853
+        },
+        {
+          "text": "her how ar you",
+          "score": -3.4243443503845734
+        },
+        {
+          "text": "her ow r you",
+          "score": -3.485473099768008
+        }
+      ]
+    },
+    {
+      "reference": "my glasses are clean",
+      "candidates": [
+        {
+          "text": "her glasses are crowed",
+          "score": -6.252027049379437
+        },
+        {
+          "text": "her glasses or crowed",
+          "score": -6.36715630402914
+        },
+        {
+          "text": "her glasses are creed",
+          "score": -7.256696966409435
+        },
+        {
+          "text": "her glasses or creed",
+          "score": -7.371826221059137
+        },
+        {
+          "text": "her glasses er crowed",
+          "score": -7.691239761444821
+        },
+        {
+          "text": "her glasses are crone",
+          "score": -7.913303413522762
+        },
+        {
+          "text": "her glasses or crone",
+          "score": -8.028432668172465
+        },
+        {
+          "text": "her glasses are crow",
+          "score": -8.10317624162959
+        }
+      ]
+    },
+    {
+      "reference": "my glasses are comfortable",
+      "candidates": [
+        {
+          "text": "her i gus are comparator",
+          "score": -18.786432092125207
+        }
+      ]
+    },
+    {
+      "reference": "i feel very hungry",
+      "candidates": [
+        {
+          "text": "i feel very hunger",
+          "score": 0.8404259012889274
+        },
+        {
+          "text": "i feel very unger",
+          "score": 0.2759166684517862
+        },
+        {
+          "text": "i feel vary hunger",
+          "score": -0.3762361404301068
+        },
+        {
+          "text": "i feel vary unger",
+          "score": -0.9398843787457942
+        },
+        {
+          "text": "eye feel very hunger",
+          "score": -1.2333801244104465
+        },
+        {
+          "text": "i he'll very hunger",
+          "score": -1.4643107078010114
+        },
+        {
+          "text": "i feel airy hunger",
+          "score": -1.4910122670007175
+        },
+        {
+          "text": "eye feel very unger",
+          "score": -1.797028362726134
+        }
+      ]
+    },
+    {
+      "reference": "you are not right",
+      "candidates": [
+        {
+          "text": "you are right right",
+          "score": 1.775447040077304
+        },
+        {
+          "text": "you are right write",
+          "score": 1.2400960059561885
+        },
+        {
+          "text": "you are right white",
+          "score": 1.0169709870332022
+        },
+        {
+          "text": "you are write right",
+          "score": 0.990732541815228
+        },
+        {
+          "text": "you are right wright",
+          "score": 0.7623095991599239
+        },
+        {
+          "text": "you are right i",
+          "score": 0.6211006233197292
+        },
+        {
+          "text": "you are write write",
+          "score": 0.45538150769411245
+        },
+        {
+          "text": "you are wright right",
+          "score": -0.0021924339724304076
+        }
+      ]
+    },
+    {
+      "reference": "do you feel comfortable",
+      "candidates": [
+        {
+          "text": "who you are feel comfortable",
+          "score": -10.316574215725254
+        },
+        {
+          "text": "who you are feel comforter",
+          "score": -11.001913421300216
+        },
+        {
+          "text": "who you are feel comer",
+          "score": -11.431036870383068
+        },
+        {
+          "text": "who you r feel comforter",
+          "score": -12.215367700343055
+        },
+        {
+          "text": "who u are feel comforter",
+          "score": -12.569353357246303
+        }
+      ]
+    },
+    {
+      "reference": "please bring my glasses here",
+      "candidates": [
+        {
+          "text": "please are are places he",
+          "score": -7.9264151833794685
+        },
+        {
+          "text": "please her are places he",
+          "score": -8.038191548299944
+        },
+        {
+          "text": "please are or places he",
+          "score": -8.042514841215045
+        },
+        {
+          "text": "please or are places he",
+          "score": -8.057161756702063
+        },
+        {
+          "text": "please her or places he",
+          "score": -8.153321380154358
+        },
+        {
+          "text": "please are are places her",
+          "score": -8.311414049798026
+        },
+        {
+          "text": "please her are places her",
+          "score": -8.423198214976024
+        },
+        {
+          "text": "please are or places her",
+          "score": -8.427521507891127
+        }
+      ]
+    },
+    {
+      "reference": "i am going outside",
+      "candidates": [
+        {
+          "text": "i am am ing outs",
+          "score": -7.6876060554527665
+        },
+        {
+          "text": "i am am ng outs",
+          "score": -7.71641255185671
+        },
+        {
+          "text": "i am am ing out",
+          "score": -9.159576215579023
+        },
+        {
+          "text": "i am am ng out",
+          "score": -9.188378086498446
+        },
+        {
+          "text": "i am ing outs",
+          "score": -9.682246335815522
+        },
+        {
+          "text": "i am ng outs",
+          "score": -9.711028649477948
+        },
+        {
+          "text": "i am am owing outs",
+          "score": -9.739557571639372
+        },
+        {
+          "text": "eye am am ing outs",
+          "score": -9.932301949624048
+        }
+      ]
+    },
+    {
+      "reference": "i need my glasses",
+      "candidates": [
+        {
+          "text": "i need my glasser",
+          "score": 0.9852189309566097
+        },
+        {
+          "text": "i need my gasser",
+          "score": -0.5144634827618347
+        },
+        {
+          "text": "i need my glass",
+          "score": -0.7583569317899271
+        },
+        {
+          "text": "i need mai glasser",
+          "score": -0.8687194830009364
+        },
+        {
+          "text": "eye need my glasser",
+          "score": -1.0829021834205936
+        },
+        {
+          "text": "i knead my glasser",
+          "score": -1.3173678282355212
+        },
+        {
+          "text": "i kneed my glasser",
+          "score": -1.3932209647091047
+        },
+        {
+          "text": "ai need my glasser",
+          "score": -1.5386820968535226
+        }
+      ]
+    },
+    {
+      "reference": "please tell my family",
+      "candidates": [
+        {
+          "text": "please ho i family",
+          "score": -2.064194742685312
+        },
+        {
+          "text": "please hoe i family",
+          "score": -2.686822788836846
+        },
+        {
+          "text": "peas ho i family",
+          "score": -2.738111624964848
+        },
+        {
+          "text": "p.s ho i family",
+          "score": -2.7899197895572136
+        },
+        {
+          "text": "please hoh i family",
+          "score": -2.888321120586875
+        },
+        {
+          "text": "pease ho i family",
+          "score": -3.92138911687944
+        },
+        {
+          "text": "peas hoe i family",
+          "score": -3.9915114141946786
+        },
+        {
+          "text": "please ho eye family",
+          "score": -4.014604402615244
+        }
+      ]
+    },
+    {
+      "reference": "i am okay",
+      "candidates": [
+        {
+          "text": "my am moot",
+          "score": -3.8367104770449454
+        },
+        {
+          "text": "i am moot",
+          "score": -3.9239561282804436
+        },
+        {
+          "text": "my am matter",
+          "score": -5.186436224226095
+        },
+        {
+          "text": "i am matter",
+          "score": -5.273681875461642
+        },
+        {
+          "text": "my am mu",
+          "score": -5.282438381768148
+        },
+        {
+          "text": "i am mu",
+          "score": -5.369684033003646
+        },
+        {
+          "text": "my am matt",
+          "score": -5.39051362320153
+        },
+        {
+          "text": "i am matt",
+          "score": -5.477759274437076
+        }
+      ]
+    },
+    {
+      "reference": "how do you like my music",
+      "candidates": [
+        {
+          "text": "how tome you ride my mer",
+          "score": -14.060584981234669
+        },
+        {
+          "text": "how tome you ride my yer",
+          "score": -14.119766653578326
+        },
+        {
+          "text": "how tome you ride my mm",
+          "score": -14.270299577095855
+        },
+        {
+          "text": "how tome you ride mer",
+          "score": -14.404111197728271
+        },
+        {
+          "text": "how tome you ride my myrrh",
+          "score": -14.480806760706082
+        },
+        {
+          "text": "how tome you ride mm",
+          "score": -14.628121970761667
+        },
+        {
+          "text": "how tome you ride mm mer",
+          "score": -14.790081132534006
+        },
+        {
+          "text": "how tome you ride myrrh",
+          "score": -14.824332977199685
+        }
+      ]
+    },
+    {
+      "reference": "i hope it is clean",
+      "candidates": [
+        {
+          "text": "my op it is pride",
+          "score": -0.6675865099538941
+        },
+        {
+          "text": "my op it is prayed",
+          "score": -0.7286878150097422
+        },
+        {
+          "text": "i op it is pride",
+          "score": -0.8674570490280207
+        },
+        {
+          "text": "i op it is prayed",
+          "score": -0.9281881511445906
+        },
+        {
+          "text": "my op it is preyed",
+          "score": -1.2870647000607982
+        },
+        {
+          "text": "i op it is preyed",
+          "score": -1.4865650361956466
+        },
+        {
+          "text": "my opp it is pride",
+          "score": -1.5887255454160643
+        },
+        {
+          "text": "my op it is paid",
+          "score": -1.6082906640934553
+        }
+      ]
+    },
+    {
+      "reference": "what do you do",
+      "candidates": [
+        {
+          "text": "sh do you no",
+          "score": -6.0803637212214765
+        },
+        {
+          "text": "sh do you know",
+          "score": -6.120303212449613
+        },
+        {
+          "text": "sh do you oh",
+          "score": -6.27175978786081
+        },
+        {
+          "text": "show do you no",
+          "score": -6.424977076273901
+        },
+        {
+          "text": "sh do you o",
+          "score": -6.450210132567848
+        },
+        {
+          "text": "show do you know",
+          "score": -6.464916567502037
+        },
+        {
+          "text": "show do you oh",
+          "score": -6.616629533835937
+        },
+        {
+          "text": "shh do you no",
+          "score": -6.681463659718731
+        }
+      ]
+    },
+    {
+      "reference": "bring my glasses please",
+      "candidates": [
+        {
+          "text": "your my races fray",
+          "score": -15.804976193307706
+        },
+        {
+          "text": "your my races frey",
+          "score": -15.931618373422378
+        },
+        {
+          "text": "york my races fray",
+          "score": -16.358512738308015
+        },
+        {
+          "text": "your my races pray",
+          "score": -16.41315094354865
+        },
+        {
+          "text": "york my races frey",
+          "score": -16.485154918422687
+        },
+        {
+          "text": "your my races frame",
+          "score": -16.61593296585209
+        },
+        {
+          "text": "your my races prey",
+          "score": -16.654922378313024
+        },
+        {
+          "text": "your my races free",
+          "score": -16.698362964608386
+        }
+      ]
+    },
+    {
+      "reference": "how do you feel",
+      "candidates": [
+        {
+          "text": "sh do you vu",
+          "score": -0.3411832542484054
+        },
+        {
+          "text": "sh do you vous",
+          "score": -0.4390431207006524
+        },
+        {
+          "text": "shh do you vu",
+          "score": -0.8305173013936707
+        },
+        {
+          "text": "shh do you vous",
+          "score": -0.9283771678459177
+        },
+        {
+          "text": "sh due you vu",
+          "score": -1.2765485333007036
+        },
+        {
+          "text": "sh due you vous",
+          "score": -1.3744083997529506
+        },
+        {
+          "text": "sh do u vu",
+          "score": -1.777326307099399
+        },
+        {
+          "text": "shh due you vu",
+          "score": -1.7807784096914336
+        }
+      ]
+    },
+    {
+      "reference": "do not feel bad",
+      "candidates": [
+        {
+          "text": "no eight mel made",
+          "score": -7.281883651705456
+        },
+        {
+          "text": "know eight mel made",
+          "score": -7.634767778195798
+        },
+        {
+          "text": "no ate mel made",
+          "score": -7.674351521524674
+        },
+        {
+          "text": "no eat mel made",
+          "score": -7.704880108565396
+        },
+        {
+          "text": "no a mel made",
+          "score": -8.08455336547919
+        },
+        {
+          "text": "no eight well made",
+          "score": -8.085247051065021
+        },
+        {
+          "text": "no eight meal made",
+          "score": -8.093795558068276
+        },
+        {
+          "text": "know ate mel made",
+          "score": -8.199942674374824
+        }
+      ]
+    },
+    {
+      "reference": "that is very clean",
+      "candidates": [
+        {
+          "text": "not is very should",
+          "score": -5.085091040837674
+        },
+        {
+          "text": "that is very should",
+          "score": -5.348636008129659
+        },
+        {
+          "text": "not is very raid",
+          "score": -5.449291961674536
+        },
+        {
+          "text": "that is very raid",
+          "score": -5.5726980445723004
+        },
+        {
+          "text": "not is very shade",
+          "score": -5.6865672220802574
+        },
+        {
+          "text": "that is very shade",
+          "score": -5.809973304978021
+        },
+        {
+          "text": "ott is very raid",
+          "score": -6.204950246920056
+        },
+        {
+          "text": "ott is very shade",
+          "score": -6.442225466775023
+        }
+      ]
+    },
+    {
+      "reference": "they are coming here",
+      "candidates": [
+        {
+          "text": "sh are me",
+          "score": -9.475232947240118
+        },
+        {
+          "text": "shh are me",
+          "score": -9.994568675089049
+        },
+        {
+          "text": "sh are mm",
+          "score": -10.296594299949037
+        },
+        {
+          "text": "sh r me",
+          "score": -10.305419021463452
+        },
+        {
+          "text": "sh are mi",
+          "score": -10.730141822921873
+        },
+        {
+          "text": "shh are mm",
+          "score": -10.81593002983022
+        },
+        {
+          "text": "shh r me",
+          "score": -10.856884270344173
+        },
+        {
+          "text": "shah me",
+          "score": -10.947384058491261
+        }
+      ]
+    },
+    {
+      "reference": "please clean it",
+      "candidates": [
+        {
+          "text": "fs shit it",
+          "score": -7.366086601912639
+        },
+        {
+          "text": "free shit it",
+          "score": -7.790649001877704
+        },
+        {
+          "text": "fee shit it",
+          "score": -8.047615250837891
+        },
+        {
+          "text": "fs should it",
+          "score": -8.120123794164805
+        },
+        {
+          "text": "fi shit it",
+          "score": -8.191528066365553
+        },
+        {
+          "text": "feed shit it",
+          "score": -8.274644439017983
+        },
+        {
+          "text": "fs sheet it",
+          "score": -8.499561433117755
+        },
+        {
+          "text": "free should it",
+          "score": -8.544841255826103
+        }
+      ]
+    },
+    {
+      "reference": "i am thirsty",
+      "candidates": [
+        {
+          "text": "ma i'm stud",
+          "score": -7.961203013788714
+        },
+        {
+          "text": "ma i'm steed",
+          "score": -8.684962913255934
+        },
+        {
+          "text": "ma i'm sting",
+          "score": -8.697396561708105
+        },
+        {
+          "text": "mah i'm stud",
+          "score": -8.761423652244956
+        },
+        {
+          "text": "ma i'm stirred",
+          "score": -8.833546232504778
+        },
+        {
+          "text": "ma i'm sta",
+          "score": -9.036525862239241
+        },
+        {
+          "text": "ma i'm stung",
+          "score": -9.372459952475104
+        },
+        {
+          "text": "ma i'm stir",
+          "score": -9.385028068229872
+        }
+      ]
+    },
+    {
+      "reference": "my computer is clean",
+      "candidates": [
+        {
+          "text": "frame cunt is",
+          "score": -14.70541423218199
+        },
+        {
+          "text": "fries cunt is",
+          "score": -14.922777721172713
+        },
+        {
+          "text": "fry cunt is",
+          "score": -14.958926265710232
+        },
+        {
+          "text": "frame can is",
+          "score": -15.287533029263273
+        },
+        {
+          "text": "fi cunt is",
+          "score": -15.497453315349091
+        },
+        {
+          "text": "fries can is",
+          "score": -15.505325497788519
+        },
+        {
+          "text": "frye cunt is",
+          "score": -15.506248005952223
+        },
+        {
+          "text": "fry can is",
+          "score": -15.541474042326044
+        }
+      ]
+    },
+    {
+      "reference": "they have faith",
+      "candidates": [
+        {
+          "text": "mm are",
+          "score": -6.370378157804894
+        },
+        {
+          "text": "mm or",
+          "score": -6.485507412454596
+        },
+        {
+          "text": "she are",
+          "score": -6.714845641975247
+        },
+        {
+          "text": "she or",
+          "score": -6.8299748966249485
+        },
+        {
+          "text": "we are",
+          "score": -7.205608736996258
+        },
+        {
+          "text": "we or",
+          "score": -7.320737991645959
+        },
+        {
+          "text": "him are",
+          "score": -7.517095746665019
+        },
+        {
+          "text": "sh are",
+          "score": -7.628080583266382
+        }
+      ]
+    },
+    {
+      "reference": "faith is good",
+      "candidates": [
+        {
+          "text": "he is her",
+          "score": 0.37400136811482887
+        },
+        {
+          "text": "her is her",
+          "score": -0.2740497324831941
+        },
+        {
+          "text": "he is hur",
+          "score": -1.5544136472676842
+        },
+        {
+          "text": "hee is her",
+          "score": -1.566282356021244
+        },
+        {
+          "text": "he is heard",
+          "score": -1.8462909418087612
+        },
+        {
+          "text": "her is hur",
+          "score": -2.202464747865707
+        },
+        {
+          "text": "his her",
+          "score": -2.446417782382512
+        },
+        {
+          "text": "her is heard",
+          "score": -2.494342042406784
+        }
+      ]
+    },
+    {
+      "reference": "my nurse is outside",
+      "candidates": [
+        {
+          "text": "her are is is kerr",
+          "score": -1.697362367122746
+        },
+        {
+          "text": "her a is is kerr",
+          "score": -1.8020327168992254
+        },
+        {
+          "text": "her or is is kerr",
+          "score": -1.8124916217724487
+        },
+        {
+          "text": "her are is is cur",
+          "score": -2.1118276838616743
+        },
+        {
+          "text": "her are is kerr",
+          "score": -2.162156395697904
+        },
+        {
+          "text": "her are is is ker",
+          "score": -2.203931087581436
+        },
+        {
+          "text": "her are is is ochre",
+          "score": -2.213323936124952
+        },
+        {
+          "text": "her a is is cur",
+          "score": -2.2164980336381537
+        }
+      ]
+    },
+    {
+      "reference": "i do not feel comfortable",
+      "candidates": [
+        {
+          "text": "mm mm her he her",
+          "score": -15.397617267630784
+        },
+        {
+          "text": "i'm mm her he her",
+          "score": -15.40570109849901
+        },
+        {
+          "text": "mm i'm her he her",
+          "score": -15.50650327013694
+        },
+        {
+          "text": "i'm i'm her he her",
+          "score": -15.514386466031938
+        },
+        {
+          "text": "mm mm her he hat",
+          "score": -17.557563803584223
+        },
+        {
+          "text": "i'm mm her he hat",
+          "score": -17.565647634452453
+        },
+        {
+          "text": "mm i'm her he hat",
+          "score": -17.6669642090423
+        },
+        {
+          "text": "i'm i'm her he hat",
+          "score": -17.674847404937296
+        }
+      ]
+    },
+    {
+      "reference": "here is my computer",
+      "candidates": [
+        {
+          "text": "here is are oh",
+          "score": 1.8914344022159324
+        },
+        {
+          "text": "here is are o",
+          "score": 1.7129840575088942
+        },
+        {
+          "text": "hear is are oh",
+          "score": 1.2573575628499327
+        },
+        {
+          "text": "here is are owe",
+          "score": 1.1430942469928678
+        },
+        {
+          "text": "here is r oh",
+          "score": 1.0901230772285797
+        },
+        {
+          "text": "hear is are o",
+          "score": 1.0789072181428945
+        },
+        {
+          "text": "here is r o",
+          "score": 0.9116727325215414
+        },
+        {
+          "text": "here is ah oh",
+          "score": 0.7950506710342902
+        }
+      ]
+    },
+    {
+      "reference": "they are going outside",
+      "candidates": [
+        {
+          "text": "they are going it",
+          "score": -2.7881560601292126
+        },
+        {
+          "text": "they are going is",
+          "score": -2.9406078028617655
+        },
+        {
+          "text": "they are owing it",
+          "score": -3.716016233233616
+        },
+        {
+          "text": "they are going it's",
+          "score": -3.8595616929220915
+        },
+        {
+          "text": "they are owing is",
+          "score": -3.869487638316431
+        },
+        {
+          "text": "they are going its",
+          "score": -3.968934484839309
+        },
+        {
+          "text": "they r going it",
+          "score": -4.12614550286451
+        },
+        {
+          "text": "they are rowing it",
+          "score": -4.126335769670595
+        }
+      ]
+    },
+    {
+      "reference": "i am not hungry",
+      "candidates": [
+        {
+          "text": "i am a hungry",
+          "score": -3.5791959105122313
+        },
+        {
+          "text": "i am hungry",
+          "score": -4.31895573934487
+        },
+        {
+          "text": "i am uh hungry",
+          "score": -5.364430156950604
+        },
+        {
+          "text": "eye am a hungry",
+          "score": -5.813483454315899
+        },
+        {
+          "text": "i am uhh hungry",
+          "score": -5.830703638281898
+        },
+        {
+          "text": "i a hungry",
+          "score": -6.138168489679293
+        },
+        {
+          "text": "ai am a hungry",
+          "score": -6.293058926003342
+        },
+        {
+          "text": "eye am hungry",
+          "score": -6.585169728685325
+        }
+      ]
+    },
+    {
+      "reference": "no",
+      "candidates": [
+        {
+          "text": "he",
+          "score": 1.264033845794769
+        },
+        {
+          "text": "hee",
+          "score": -0.6762498429519747
+        },
+        {
+          "text": "here",
+          "score": -5.331774436377102
+        },
+        {
+          "text": "hear",
+          "score": -5.861724755664992
+        },
+        {
+          "text": "heat",
+          "score": -7.637584813328932
+        },
+        {
+          "text": "he'll",
+          "score": -8.745985875631746
+        },
+        {
+          "text": "heal",
+          "score": -8.98775731039612
+        },
+        {
+          "text": "heap",
+          "score": -9.110560740147422
+        }
+      ]
+    },
+    {
+      "reference": "i like my nurse",
+      "candidates": [
+        {
+          "text": "her like i i nurse",
+          "score": 1.125628498840517
+        },
+        {
+          "text": "her like my i nurse",
+          "score": 1.0259304168132528
+        },
+        {
+          "text": "her like i eye nurse",
+          "score": -0.1524518283952176
+        },
+        {
+          "text": "her like eye i nurse",
+          "score": -0.1526671743125086
+        },
+        {
+          "text": "her like my eye nurse",
+          "score": -0.34598966220718447
+        },
+        {
+          "text": "her like i ai nurse",
+          "score": -0.7010523376510212
+        },
+        {
+          "text": "her like ai i nurse",
+          "score": -0.7013330895286596
+        },
+        {
+          "text": "her like my ai nurse",
+          "score": -0.8007504142681274
+        }
+      ]
+    },
+    {
+      "reference": "my family is here",
+      "candidates": [
+        {
+          "text": "her fag is are",
+          "score": -4.867595070140903
+        },
+        {
+          "text": "her pham is are",
+          "score": -4.899350580230455
+        },
+        {
+          "text": "her fag is r",
+          "score": -5.6677433899563345
+        },
+        {
+          "text": "her pham is r",
+          "score": -5.699498900045886
+        },
+        {
+          "text": "higher fag is are",
+          "score": -5.725390984731808
+        },
+        {
+          "text": "higher pham is are",
+          "score": -5.757140688070736
+        },
+        {
+          "text": "high fag is are",
+          "score": -5.881304556174414
+        },
+        {
+          "text": "high pham is are",
+          "score": -5.913054329574382
+        }
+      ]
+    },
+    {
+      "reference": "i feel very comfortable",
+      "candidates": [
+        {
+          "text": "i here eh comforter",
+          "score": -7.373491162966572
+        },
+        {
+          "text": "i hear eh comforter",
+          "score": -7.807084044358034
+        },
+        {
+          "text": "i here ever comforter",
+          "score": -8.508955689126896
+        },
+        {
+          "text": "i here every comforter",
+          "score": -8.865889792443987
+        },
+        {
+          "text": "i hear ever comforter",
+          "score": -8.951406014944773
+        },
+        {
+          "text": "i he eh comforter",
+          "score": -9.179937379515684
+        },
+        {
+          "text": "eye here eh comforter",
+          "score": -9.542607150436954
+        },
+        {
+          "text": "i hear every comforter",
+          "score": -9.6100231633394
+        }
+      ]
+    },
+    {
+      "reference": "it is comfortable",
+      "candidates": [
+        {
+          "text": "it is upper",
+          "score": -4.442712107402707
+        },
+        {
+          "text": "it is for",
+          "score": -6.070424382129792
+        },
+        {
+          "text": "it is comforter",
+          "score": -6.106502409269742
+        },
+        {
+          "text": "it is refer",
+          "score": -6.403455389894513
+        },
+        {
+          "text": "it is cup",
+          "score": -6.662424311158949
+        },
+        {
+          "text": "it is per",
+          "score": -7.254571959814145
+        },
+        {
+          "text": "it is rougher",
+          "score": -7.330245889824617
+        },
+        {
+          "text": "it is fur",
+          "score": -7.785850276410356
+        }
+      ]
+    },
+    {
+      "reference": "my family is outside",
+      "candidates": [
+        {
+          "text": "her furry is i",
+          "score": -4.962059593742379
+        },
+        {
+          "text": "her early is i",
+          "score": -5.3205793900796055
+        },
+        {
+          "text": "her are is i",
+          "score": -5.748684816810505
+        },
+        {
+          "text": "her or is i",
+          "score": -5.864206203691657
+        },
+        {
+          "text": "her furry is eye",
+          "score": -6.153647379366798
+        },
+        {
+          "text": "her for is i",
+          "score": -6.334333600096082
+        },
+        {
+          "text": "her early is eye",
+          "score": -6.5121671757040245
+        },
+        {
+          "text": "her e is i",
+          "score": -6.521202656044932
+        }
+      ]
+    },
+    {
+      "reference": "my family is very comfortable",
+      "candidates": [
+        {
+          "text": "i are is e guff",
+          "score": -9.811933718056112
+        },
+        {
+          "text": "i or is e guff",
+          "score": -9.927063032749052
+        },
+        {
+          "text": "i are is ee guff",
+          "score": -10.82418107182883
+        },
+        {
+          "text": "i ang is e guff",
+          "score": -10.865661670217658
+        },
+        {
+          "text": "i or is ee guff",
+          "score": -10.954158366615113
+        },
+        {
+          "text": "i ing is e guff",
+          "score": -11.090484421453256
+        },
+        {
+          "text": "i ng is e guff",
+          "score": -11.119266735115682
+        },
+        {
+          "text": "i er is e guff",
+          "score": -11.372677412465551
+        }
+      ]
+    },
+    {
+      "reference": "i am outside",
+      "candidates": [
+        {
+          "text": "her",
+          "score": -5.513304247603334
+        },
+        {
+          "text": "hoke",
+          "score": -6.011806248246053
+        },
+        {
+          "text": "how",
+          "score": -6.221122336607869
+        },
+        {
+          "text": "i her",
+          "score": -6.242977935529384
+        },
+        {
+          "text": "i hoke",
+          "score": -6.741479950894675
+        },
+        {
+          "text": "ho",
+          "score": -6.8742849302364535
+        },
+        {
+          "text": "huck",
+          "score": -7.141501132882029
+        },
+        {
+          "text": "i how",
+          "score": -7.280379711134354
+        }
+      ]
+    },
+    {
+      "reference": "bring my glasses here",
+      "candidates": [
+        {
+          "text": "her my gases he",
+          "score": 1.4038367877991118
+        },
+        {
+          "text": "her my glasses he",
+          "score": 0.9869221448324162
+        },
+        {
+          "text": "her i gases he",
+          "score": 0.7856840108418984
+        },
+        {
+          "text": "her i glasses he",
+          "score": 0.16041645117615322
+        },
+        {
+          "text": "her mai gases he",
+          "score": -0.3463912646403282
+        },
+        {
+          "text": "her eye gases he",
+          "score": -0.4061278075133752
+        },
+        {
+          "text": "her my gases hee",
+          "score": -0.4324748238636401
+        },
+        {
+          "text": "her my glasses hee",
+          "score": -0.8493894668303356
+        }
+      ]
+    },
+    {
+      "reference": "it is good",
+      "candidates": [
+        {
+          "text": "hit is huh",
+          "score": 0.41558981044019727
+        },
+        {
+          "text": "hit is her",
+          "score": 0.015492838198387204
+        },
+        {
+          "text": "hit is hur",
+          "score": -1.912922177184126
+        },
+        {
+          "text": "hit is a",
+          "score": -2.3285628094727953
+        },
+        {
+          "text": "he is huh",
+          "score": -2.761770210997075
+        },
+        {
+          "text": "heat is huh",
+          "score": -2.8099861201918266
+        },
+        {
+          "text": "hit is ho",
+          "score": -2.9859297916126457
+        },
+        {
+          "text": "hit is he",
+          "score": -3.1429321364052214
+        }
+      ]
+    },
+    {
+      "reference": "yes",
+      "candidates": [
+        {
+          "text": "ace",
+          "score": -2.2292024404037165
+        },
+        {
+          "text": "a",
+          "score": -2.9182550226202864
+        },
+        {
+          "text": "ths",
+          "score": -4.111441905592651
+        },
+        {
+          "text": "eighth",
+          "score": -4.78030063457557
+        },
+        {
+          "text": "face",
+          "score": -5.070958602692281
+        },
+        {
+          "text": "ay",
+          "score": -5.076928547302204
+        },
+        {
+          "text": "ae",
+          "score": -5.146006100092026
+        },
+        {
+          "text": "os",
+          "score": -5.538577895890636
+        }
+      ]
+    },
+    {
+      "reference": "i need you",
+      "candidates": [
+        {
+          "text": "high who you",
+          "score": -2.375395340279375
+        },
+        {
+          "text": "high who who",
+          "score": -2.583348142420792
+        },
+        {
+          "text": "hi who you",
+          "score": -2.9204296104162273
+        },
+        {
+          "text": "hi who who",
+          "score": -3.0150828474511533
+        },
+        {
+          "text": "her i who you",
+          "score": -3.0637047688262706
+        },
+        {
+          "text": "her i who who",
+          "score": -3.1583580058611966
+        },
+        {
+          "text": "high who hugh",
+          "score": -3.387212606684678
+        },
+        {
+          "text": "high who u",
+          "score": -3.4518538712540914
+        }
+      ]
+    }
+  ]
+}

@@ -155,7 +155,7 @@ def build_trie(pron):
     finish(root)
     return root
 
-def lexicon_decode(logp, trie, words, pairs, beam_size=24, top_k=8):
+def lexicon_decode(logp, trie, words, pairs, beam_size=24, top_k=8, nbest=1):
     neg=-float("inf")
     # State: completed words, current phone prefix, trie node.
     beams={((),""):(0.,neg,trie)}
@@ -188,7 +188,7 @@ def lexicon_decode(logp, trie, words, pairs, beam_size=24, top_k=8):
                 elif token in node:
                     part=partial+chr(33+token)
                     add((done,part),node[token],pn=base+frame[token])
-        if not nxt: return ""
+        if not nxt: return [] if nbest>1 else ""
         beams=dict(sorted(nxt.items(),key=lambda kv:np.logaddexp(kv[1][0],kv[1][1]),reverse=True)[:beam_size])
     finals=[]
     for (done,partial),(pb,pn,node) in beams.items():
@@ -197,6 +197,13 @@ def lexicon_decode(logp, trie, words, pairs, beam_size=24, top_k=8):
             for word,freq in node.get("end",[]):
                 finals.append((score+prior(word,freq,done[-1] if done else "<s>"),done+(word,)))
         elif done: finals.append((score,done))
+    if nbest>1:
+        unique={}
+        for score,tokens in finals:
+            text=" ".join(tokens)
+            unique[text]=max(float(score),unique.get(text,-float("inf")))
+        return [{"text":text,"score":score} for text,score in
+                sorted(unique.items(),key=lambda item:item[1],reverse=True)[:nbest]]
     return " ".join(max(finals,key=lambda x:x[0])[1]) if finals else ""
 
 def evaluate(args):

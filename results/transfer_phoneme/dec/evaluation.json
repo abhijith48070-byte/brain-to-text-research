@@ -1,0 +1,79 @@
+{
+  "scope": "T15, attempted pretraining and imagined-speech fine-tuning",
+  "checkpoint_epoch": 5,
+  "trials": 15,
+  "test_blocks": [
+    10
+  ],
+  "phoneme_error_rate": 0.7760814249363868,
+  "metrics": {
+    "word_error_rate": 1.1326530612244898,
+    "character_error_rate": 0.7414529914529915
+  },
+  "shuffled_baseline": {
+    "word_error_rate": 1.0714285714285714,
+    "character_error_rate": 0.7371794871794872
+  },
+  "examples": [
+    {
+      "reference": "which way is the tourist area",
+      "prediction": "to to you i it do in tut a it"
+    },
+    {
+      "reference": "i was raised in new york city",
+      "prediction": "it at a it it a at it t"
+    },
+    {
+      "reference": "when do you leave your job",
+      "prediction": "i a it a to"
+    },
+    {
+      "reference": "that's the only pollution that's been there",
+      "prediction": "it i i on to i to to it"
+    },
+    {
+      "reference": "they needed a smaller setting",
+      "prediction": "it at it not in tet"
+    },
+    {
+      "reference": "they put it out in a video",
+      "prediction": "it i knit ou knit"
+    },
+    {
+      "reference": "especially in the winter",
+      "prediction": "that it it"
+    },
+    {
+      "reference": "you like pets and things",
+      "prediction": "it a a a it it"
+    },
+    {
+      "reference": "like building a house or anything",
+      "prediction": "tight it to it the that it"
+    },
+    {
+      "reference": "take a lot of chances",
+      "prediction": "i it it it a a a it it"
+    },
+    {
+      "reference": "i don't think i have insurance",
+      "prediction": "i to it in a to in to knit"
+    },
+    {
+      "reference": "it's up north by green bay",
+      "prediction": "i it a it a new in"
+    },
+    {
+      "reference": "i always wanted to go to school for nursing",
+      "prediction": "i do it i it it a"
+    },
+    {
+      "reference": "i make a lot of my christmas presents every year",
+      "prediction": "i is a it"
+    },
+    {
+      "reference": "i think a lot of the choices are good",
+      "prediction": "it i in to in to that"
+    }
+  ]
+}

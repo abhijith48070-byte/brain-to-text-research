@@ -1,0 +1,13 @@
+{
+  "trials": 50,
+  "reference_words": 189,
+  "previous_wer": 1.1216931216931216,
+  "transfer_wer": 1.1693121693121693,
+  "delta_wer": 0.047619047619047616,
+  "trial_bootstrap_95_interval": [
+    -0.06217616580310881,
+    0.162451721474288
+  ],
+  "previous_shuffled_wer": 1.2751322751322751,
+  "transfer_shuffled_wer": 1.2275132275132274
+}

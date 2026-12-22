@@ -139,7 +139,7 @@ Two neural decoders are included. The character CTC model predicts letters, spac
 
 The experiment uses participant T15's March 2024 50-word session and December 2024 and January 2025 open-vocabulary sessions. The last block or blocks of each training file are held out for validation. January evaluation blocks are excluded from training and validation. This is a within-participant, partly within-session evaluation. The character model uses pooled training normalization; the phoneme model uses session-specific normalization. Neither model has demonstrated generalization to a new person, a new recording setup, or free-form concepts.
 
-To reproduce, install the dependencies and download the public recordings. The downloads total about 2.5 GB.
+To reproduce, install the dependencies and download the public recordings. The downloads total about 3.2 GB, including the transfer experiment files.
 
 ```sh
 python3 -m venv .venv
@@ -180,3 +180,48 @@ Inputs must be matching intracortical features at the original 10 ms bin resolut
 On 40 held-out January trials from blocks 8 and 9, the character model had 102.8% word error rate with greedy decoding and 102.0% with the trigram beam. Its shuffled-prediction baseline was 101.6%. The phoneme and lexicon model had 114.3% word error rate versus 118.7% when predictions were shuffled.
 
 These results do not establish reliable sentence decoding. The models overfit a small training set and can produce nonsense or plausible but incorrect text. The official Stanford study used a more extensive training setup. A useful next experiment needs substantially more paired recordings and transcripts, followed by independent-session evaluation.
+
+## Attempted-to-imagined transfer experiment
+
+Open `dashboard/transfer.html` to compare the frozen phoneme baseline with the transfer model on two fresh evaluation blocks. December contains 15 open-vocabulary trials. March contains 50 trials from the restricted 50-word task. Both are from T15. The comparison is exploratory and cannot establish generalization to another participant.
+
+The transfer model first trains on 200 attempted-speech trials from March. It then fine-tunes on 290 imagined-speech training trials, with 125 imagined trials reserved for validation. It uses a learned temporal convolution on 40 ms averaged features, time warping, channel masking and source replay. Session normalization uses training blocks only. Validation phoneme error selects the checkpoint. The fresh evaluation blocks are excluded from fitting and checkpoint selection.
+
+The comparison changes several components together, so it does not isolate the effect of pretraining. Trial bootstrap intervals are descriptive and do not account for within-block correlation.
+
+To reproduce after installing `requirements-general.txt` and running `fetch_general_data.py`, use
+
+```sh
+python transfer_phoneme.py train \
+  --source data/t15.2024.03.03_attempted_50words.mat \
+  --data data/t15.2024.03.03_imagined_50words.mat \
+    data/t15.2024.12.15_imagined_125kwords.mat \
+    data/t15.2025.01.05_imagined_125kwords.mat \
+  --out results/transfer_phoneme
+python transfer_phoneme.py evaluate \
+  --data data/t15.2024.12.15_imagined_125kwords_eval.mat \
+  --checkpoint results/transfer_phoneme/model.pt --out results/transfer_phoneme/dec
+python transfer_phoneme.py evaluate \
+  --data data/t15.2024.03.03_imagined_50words_eval.mat \
+  --checkpoint results/transfer_phoneme/model.pt --out results/transfer_phoneme/mar
+```
+
+The baseline uses `phoneme_decoder.py evaluate` with `results/phoneme/model.pt` and the same files. Save its results under `results/fresh_baseline/dec` and `results/fresh_baseline/mar`. Then run `python export_transfer_dashboard.py`.
+
+### Fresh evaluation results
+
+| Held-out task | Previous phoneme model | Transfer model | Change |
+|---|---:|---:|---:|
+| December, open vocabulary · 15 trials | 117.3% | 113.3% | −4.1 points |
+| March, 50-word task · 50 trials | 112.2% | 116.9% | +4.8 points |
+
+The transfer model's shuffled word error was 107.1% in December and 122.8% in March. The descriptive trial-bootstrap intervals for the change were −14.3 to +6.4 points and −6.2 to +16.2 points, respectively. These intervals ignore dependence within blocks. The results do not establish an improvement or reliable decoding. The December transfer predictions scored worse than their shuffled baseline.
+
+Inspect individual predictions in `dashboard/transfer.html`. Run a single prediction with
+
+```sh
+python transfer_phoneme.py predict --checkpoint results/transfer_phoneme/model.pt \
+  --recording data/t15.2024.12.15_imagined_125kwords_eval.mat --trial 0
+```
+
+The checkpoint requires a session calibrated on training blocks. The transfer checkpoint was selected at fine-tuning epoch 5 using validation phoneme error. The fresh evaluation blocks have now been inspected, so future experiments need another untouched test set for confirmation.

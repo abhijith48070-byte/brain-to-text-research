@@ -1,0 +1,75 @@
+{
+  "scope": "One participant, prompted imagined speech, phoneme CTC with lexicon beam",
+  "checkpoint_epoch": 23,
+  "trials": 15,
+  "metrics": {
+    "word_error_rate": 1.1734693877551021,
+    "character_error_rate": 0.7414529914529915
+  },
+  "shuffled_baseline": {
+    "word_error_rate": 1.2244897959183674,
+    "character_error_rate": 0.7863247863247863
+  },
+  "examples": [
+    {
+      "reference": "which way is the tourist area",
+      "prediction": "an one a lat the a a a a i to"
+    },
+    {
+      "reference": "i was raised in new york city",
+      "prediction": "i we a a do us a sky"
+    },
+    {
+      "reference": "when do you leave your job",
+      "prediction": "raz ou the a tall i"
+    },
+    {
+      "reference": "that's the only pollution that's been there",
+      "prediction": "the the us a a the a a us sick"
+    },
+    {
+      "reference": "they needed a smaller setting",
+      "prediction": ""
+    },
+    {
+      "reference": "they put it out in a video",
+      "prediction": "a dough a a a it to"
+    },
+    {
+      "reference": "especially in the winter",
+      "prediction": "excel a a the a a you"
+    },
+    {
+      "reference": "you like pets and things",
+      "prediction": "a ca a is is a a saw"
+    },
+    {
+      "reference": "like building a house or anything",
+      "prediction": "a a a a a a a a law oss"
+    },
+    {
+      "reference": "take a lot of chances",
+      "prediction": "ou a a do al s true"
+    },
+    {
+      "reference": "i don't think i have insurance",
+      "prediction": "and da a a i a us i i i"
+    },
+    {
+      "reference": "it's up north by green bay",
+      "prediction": "a a a a a a to way"
+    },
+    {
+      "reference": "i always wanted to go to school for nursing",
+      "prediction": "a nut a ou ou a us saw"
+    },
+    {
+      "reference": "i make a lot of my christmas presents every year",
+      "prediction": "i awe a i a a sus a is a a"
+    },
+    {
+      "reference": "i think a lot of the choices are good",
+      "prediction": "ou suh a an a a a nuts or"
+    }
+  ]
+}

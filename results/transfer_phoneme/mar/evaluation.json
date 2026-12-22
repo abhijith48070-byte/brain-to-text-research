@@ -1,0 +1,219 @@
+{
+  "scope": "T15, attempted pretraining and imagined-speech fine-tuning",
+  "checkpoint_epoch": 5,
+  "trials": 50,
+  "test_blocks": [
+    14
+  ],
+  "phoneme_error_rate": 0.7918367346938775,
+  "metrics": {
+    "word_error_rate": 1.1693121693121693,
+    "character_error_rate": 0.7816492450638792
+  },
+  "shuffled_baseline": {
+    "word_error_rate": 1.2275132275132274,
+    "character_error_rate": 0.8478513356562137
+  },
+  "examples": [
+    {
+      "reference": "they are coming outside",
+      "prediction": "is a a a it a"
+    },
+    {
+      "reference": "are you tired",
+      "prediction": "i you a a"
+    },
+    {
+      "reference": "it is right here",
+      "prediction": "what add a"
+    },
+    {
+      "reference": "i am not okay",
+      "prediction": "why to"
+    },
+    {
+      "reference": "my nurse is right outside",
+      "prediction": "i hope his is a"
+    },
+    {
+      "reference": "i am not going",
+      "prediction": "the that kerr"
+    },
+    {
+      "reference": "are you going outside",
+      "prediction": "i at a a it is"
+    },
+    {
+      "reference": "it is okay",
+      "prediction": "i a it a it a"
+    },
+    {
+      "reference": "where is it",
+      "prediction": "you the you"
+    },
+    {
+      "reference": "hello how are you",
+      "prediction": "are i a a is"
+    },
+    {
+      "reference": "my glasses are clean",
+      "prediction": "i a oh i a nurse is see"
+    },
+    {
+      "reference": "my glasses are comfortable",
+      "prediction": "it a a a is"
+    },
+    {
+      "reference": "i feel very hungry",
+      "prediction": "i the t"
+    },
+    {
+      "reference": "you are not right",
+      "prediction": "you do at"
+    },
+    {
+      "reference": "do you feel comfortable",
+      "prediction": "that a is"
+    },
+    {
+      "reference": "please bring my glasses here",
+      "prediction": "i i is it says"
+    },
+    {
+      "reference": "i am going outside",
+      "prediction": "i i at a a it"
+    },
+    {
+      "reference": "i need my glasses",
+      "prediction": "is i e mm a a are"
+    },
+    {
+      "reference": "please tell my family",
+      "prediction": "they i i a i you eight"
+    },
+    {
+      "reference": "i am okay",
+      "prediction": "i a a is"
+    },
+    {
+      "reference": "how do you like my music",
+      "prediction": "they e it"
+    },
+    {
+      "reference": "i hope it is clean",
+      "prediction": "is ask oh is"
+    },
+    {
+      "reference": "what do you do",
+      "prediction": "the i a a it"
+    },
+    {
+      "reference": "bring my glasses please",
+      "prediction": "i a a see gays"
+    },
+    {
+      "reference": "how do you feel",
+      "prediction": "you i a is a is a"
+    },
+    {
+      "reference": "do not feel bad",
+      "prediction": "i it is"
+    },
+    {
+      "reference": "that is very clean",
+      "prediction": "they the suck"
+    },
+    {
+      "reference": "they are coming here",
+      "prediction": "i i is owing"
+    },
+    {
+      "reference": "please clean it",
+      "prediction": "they you is"
+    },
+    {
+      "reference": "i am thirsty",
+      "prediction": "not i is says"
+    },
+    {
+      "reference": "my computer is clean",
+      "prediction": "i a it a us"
+    },
+    {
+      "reference": "they have faith",
+      "prediction": "i a a is"
+    },
+    {
+      "reference": "faith is good",
+      "prediction": "i a at a"
+    },
+    {
+      "reference": "my nurse is outside",
+      "prediction": "i it"
+    },
+    {
+      "reference": "i do not feel comfortable",
+      "prediction": "they a a at"
+    },
+    {
+      "reference": "here is my computer",
+      "prediction": "i i it's"
+    },
+    {
+      "reference": "they are going outside",
+      "prediction": "a a a i see"
+    },
+    {
+      "reference": "i am not hungry",
+      "prediction": "i i a the a"
+    },
+    {
+      "reference": "no",
+      "prediction": "i it"
+    },
+    {
+      "reference": "i like my nurse",
+      "prediction": "i a"
+    },
+    {
+      "reference": "my family is here",
+      "prediction": "they is says"
+    },
+    {
+      "reference": "i feel very comfortable",
+      "prediction": "was i that i a i are ne a a e"
+    },
+    {
+      "reference": "it is comfortable",
+      "prediction": "i a is is"
+    },
+    {
+      "reference": "my family is outside",
+      "prediction": "i for a is"
+    },
+    {
+      "reference": "my family is very comfortable",
+      "prediction": "the a a oh see as is"
+    },
+    {
+      "reference": "i am outside",
+      "prediction": "i you pay"
+    },
+    {
+      "reference": "bring my glasses here",
+      "prediction": "are i a a us"
+    },
+    {
+      "reference": "it is good",
+      "prediction": "i do is poo it"
+    },
+    {
+      "reference": "yes",
+      "prediction": "i it"
+    },
+    {
+      "reference": "i need you",
+      "prediction": "i it"
+    }
+  ]
+}

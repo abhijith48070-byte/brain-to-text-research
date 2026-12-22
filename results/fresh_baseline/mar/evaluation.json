@@ -1,0 +1,215 @@
+{
+  "scope": "One participant, prompted imagined speech, phoneme CTC with lexicon beam",
+  "checkpoint_epoch": 23,
+  "trials": 50,
+  "metrics": {
+    "word_error_rate": 1.1216931216931216,
+    "character_error_rate": 0.7212543554006968
+  },
+  "shuffled_baseline": {
+    "word_error_rate": 1.2751322751322751,
+    "character_error_rate": 0.8780487804878049
+  },
+  "examples": [
+    {
+      "reference": "they are coming outside",
+      "prediction": "a co it omit"
+    },
+    {
+      "reference": "are you tired",
+      "prediction": "i ou ing ung ill"
+    },
+    {
+      "reference": "it is right here",
+      "prediction": "at as as i a e"
+    },
+    {
+      "reference": "i am not okay",
+      "prediction": "i to tongue"
+    },
+    {
+      "reference": "my nurse is right outside",
+      "prediction": "i is tia"
+    },
+    {
+      "reference": "i am not going",
+      "prediction": "i mm a mull i"
+    },
+    {
+      "reference": "are you going outside",
+      "prediction": "i ou a ou cutlass"
+    },
+    {
+      "reference": "it is okay",
+      "prediction": "a is a them a a e"
+    },
+    {
+      "reference": "where is it",
+      "prediction": "lee is it a it"
+    },
+    {
+      "reference": "hello how are you",
+      "prediction": "are mm my mm be e"
+    },
+    {
+      "reference": "my glasses are clean",
+      "prediction": "eh fumbling row a"
+    },
+    {
+      "reference": "my glasses are comfortable",
+      "prediction": "i ou a massa i gull"
+    },
+    {
+      "reference": "i feel very hungry",
+      "prediction": "i mm really bum ot"
+    },
+    {
+      "reference": "you are not right",
+      "prediction": "ott are ah but mm be"
+    },
+    {
+      "reference": "do you feel comfortable",
+      "prediction": "do you am fee atop"
+    },
+    {
+      "reference": "please bring my glasses here",
+      "prediction": "it lee's e i am alum i e"
+    },
+    {
+      "reference": "i am going outside",
+      "prediction": "e ah mm a sung"
+    },
+    {
+      "reference": "i need my glasses",
+      "prediction": "it need mm am i'm"
+    },
+    {
+      "reference": "please tell my family",
+      "prediction": "i be are mm family"
+    },
+    {
+      "reference": "i am okay",
+      "prediction": ""
+    },
+    {
+      "reference": "how do you like my music",
+      "prediction": "i hat i on roar acid"
+    },
+    {
+      "reference": "i hope it is clean",
+      "prediction": "i ho oh hip is ing"
+    },
+    {
+      "reference": "what do you do",
+      "prediction": "good i ou to"
+    },
+    {
+      "reference": "bring my glasses please",
+      "prediction": "are him a sir league"
+    },
+    {
+      "reference": "how do you feel",
+      "prediction": "there it ou eat"
+    },
+    {
+      "reference": "do not feel bad",
+      "prediction": "in do of is"
+    },
+    {
+      "reference": "that is very clean",
+      "prediction": "i it as oh ming e"
+    },
+    {
+      "reference": "they are coming here",
+      "prediction": "a are her him i'm"
+    },
+    {
+      "reference": "please clean it",
+      "prediction": "you it eh it e"
+    },
+    {
+      "reference": "i am thirsty",
+      "prediction": "i oh it ing"
+    },
+    {
+      "reference": "my computer is clean",
+      "prediction": "my am emma a ear oh are"
+    },
+    {
+      "reference": "they have faith",
+      "prediction": "i ho lilt"
+    },
+    {
+      "reference": "faith is good",
+      "prediction": "i mm ou a be"
+    },
+    {
+      "reference": "my nurse is outside",
+      "prediction": "i i is a cutting"
+    },
+    {
+      "reference": "i do not feel comfortable",
+      "prediction": "i i dude on a an mm tongue"
+    },
+    {
+      "reference": "here is my computer",
+      "prediction": "i zing my mutt"
+    },
+    {
+      "reference": "they are going outside",
+      "prediction": "a are upping him am emir"
+    },
+    {
+      "reference": "i am not hungry",
+      "prediction": "i a des inc"
+    },
+    {
+      "reference": "no",
+      "prediction": "a ah"
+    },
+    {
+      "reference": "i like my nurse",
+      "prediction": "i meme i my are"
+    },
+    {
+      "reference": "my family is here",
+      "prediction": "mm mm is owes"
+    },
+    {
+      "reference": "i feel very comfortable",
+      "prediction": "i mm my vim is herbal"
+    },
+    {
+      "reference": "it is comfortable",
+      "prediction": "i is a a"
+    },
+    {
+      "reference": "my family is outside",
+      "prediction": "i'm ib fussing"
+    },
+    {
+      "reference": "my family is very comfortable",
+      "prediction": "i i mm is oh sung"
+    },
+    {
+      "reference": "i am outside",
+      "prediction": "i who a ung"
+    },
+    {
+      "reference": "bring my glasses here",
+      "prediction": "mm le a he ear"
+    },
+    {
+      "reference": "it is good",
+      "prediction": "eyes is a mm ou"
+    },
+    {
+      "reference": "yes",
+      "prediction": "vi"
+    },
+    {
+      "reference": "i need you",
+      "prediction": "the you"
+    }
+  ]
+}

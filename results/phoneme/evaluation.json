@@ -1,0 +1,175 @@
+{
+  "scope": "One participant, prompted imagined speech, phoneme CTC with lexicon beam",
+  "checkpoint_epoch": 23,
+  "trials": 40,
+  "metrics": {
+    "word_error_rate": 1.1434262948207172,
+    "character_error_rate": 0.7675840978593272
+  },
+  "shuffled_baseline": {
+    "word_error_rate": 1.1872509960159363,
+    "character_error_rate": 0.7882262996941896
+  },
+  "examples": [
+    {
+      "reference": "but i'm still going to college",
+      "prediction": "didi e do e by a"
+    },
+    {
+      "reference": "our choir is doing this as a money making scheme",
+      "prediction": "we a it is a a a and t"
+    },
+    {
+      "reference": "i don't know how familiar you are with maryland",
+      "prediction": "ah to i deed a the a"
+    },
+    {
+      "reference": "because it's her business and everything",
+      "prediction": "a a it at is"
+    },
+    {
+      "reference": "you need to be very careful",
+      "prediction": "owned do to e e"
+    },
+    {
+      "reference": "he's in the herman method of reading",
+      "prediction": "a a a key to a"
+    },
+    {
+      "reference": "they require them to",
+      "prediction": "you a wired a it tongue"
+    },
+    {
+      "reference": "from the community",
+      "prediction": "we thirty new a our"
+    },
+    {
+      "reference": "we didn't understand the culture",
+      "prediction": "i a need a a d i"
+    },
+    {
+      "reference": "not be able to be in her apartment on her own",
+      "prediction": "a ab an it it des to a"
+    },
+    {
+      "reference": "regardless whether it's north dallas or whatnot",
+      "prediction": "i a i i it acts at a"
+    },
+    {
+      "reference": "you know the family",
+      "prediction": "to you it ill"
+    },
+    {
+      "reference": "i don't care anything about that",
+      "prediction": "wide i be it to"
+    },
+    {
+      "reference": "mostly in raised beds so we could keep the deer out",
+      "prediction": "a e a dad it i e i"
+    },
+    {
+      "reference": "a really good companion for me",
+      "prediction": "we not in a a"
+    },
+    {
+      "reference": "everybody will say that he is for abortion",
+      "prediction": "lead we an a des us fit"
+    },
+    {
+      "reference": "we've got a stone from austin",
+      "prediction": "mud dad's at e"
+    },
+    {
+      "reference": "they are able to reduce prices",
+      "prediction": "at ah a do a it to"
+    },
+    {
+      "reference": "it's second nature",
+      "prediction": "at a a e des"
+    },
+    {
+      "reference": "in a different fashion",
+      "prediction": "i at an teat taught wit"
+    },
+    {
+      "reference": "it's on the border",
+      "prediction": "i at a a a a"
+    },
+    {
+      "reference": "that will keep the bugs off them",
+      "prediction": "we'd a a a a ill"
+    },
+    {
+      "reference": "it is bad everywhere except for vietnam",
+      "prediction": "it knee e e t"
+    },
+    {
+      "reference": "you're from where",
+      "prediction": "is done d be t"
+    },
+    {
+      "reference": "when it came to tax evasion",
+      "prediction": "i but did an"
+    },
+    {
+      "reference": "i saw plenty of jokes",
+      "prediction": "a a a le at isn't d"
+    },
+    {
+      "reference": "i hadn't thought about that",
+      "prediction": "i it a did at"
+    },
+    {
+      "reference": "the sequence was altered for the international versions",
+      "prediction": "a to a id the ass"
+    },
+    {
+      "reference": "pay the vet four hundred dollars for surgery",
+      "prediction": "do rinne it aw see e t"
+    },
+    {
+      "reference": "food pollution",
+      "prediction": "a tell it to ib but by the a non"
+    },
+    {
+      "reference": "twentieth and eighteenth",
+      "prediction": "be a in i"
+    },
+    {
+      "reference": "it's more of a police action in itself",
+      "prediction": "i it east e des e a"
+    },
+    {
+      "reference": "let the voice of the people be heard",
+      "prediction": "it son to i be a"
+    },
+    {
+      "reference": "we've gone through this over and over again",
+      "prediction": "of a a to e deals on"
+    },
+    {
+      "reference": "some of the things were available at the border",
+      "prediction": "e a mm ib a a a a a a while albee a known in nils"
+    },
+    {
+      "reference": "public broadcasting",
+      "prediction": "a is ma tat a a ear"
+    },
+    {
+      "reference": "that is good that they're like that",
+      "prediction": "an i id des i will mit tons"
+    },
+    {
+      "reference": "in the work force as well",
+      "prediction": "in dense a me and ott a a a le"
+    },
+    {
+      "reference": "i often sort of wonder how you ended up with him",
+      "prediction": "i e in night to it an it t a"
+    },
+    {
+      "reference": "worship through music kind of things",
+      "prediction": "my a on it to it"
+    }
+  ]
+}

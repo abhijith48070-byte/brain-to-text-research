@@ -1,0 +1,89 @@
+{
+  "held_block": 25,
+  "train_target_trials": 147,
+  "test_trials": 49,
+  "accuracy": 0.5510204081632653,
+  "chance": 0.14285714285714285,
+  "examples": [
+    {
+      "reference": "day",
+      "prediction": "choice"
+    },
+    {
+      "reference": "choice",
+      "prediction": "choice"
+    },
+    {
+      "reference": "ban",
+      "prediction": "ban"
+    },
+    {
+      "reference": "ban",
+      "prediction": "ban"
+    },
+    {
+      "reference": "kite",
+      "prediction": "kite"
+    },
+    {
+      "reference": "feel",
+      "prediction": "feel"
+    },
+    {
+      "reference": "day",
+      "prediction": "day"
+    },
+    {
+      "reference": "were",
+      "prediction": "day"
+    },
+    {
+      "reference": "kite",
+      "prediction": "feel"
+    },
+    {
+      "reference": "day",
+      "prediction": "day"
+    },
+    {
+      "reference": "were",
+      "prediction": "though"
+    },
+    {
+      "reference": "day",
+      "prediction": "day"
+    },
+    {
+      "reference": "were",
+      "prediction": "though"
+    },
+    {
+      "reference": "day",
+      "prediction": "though"
+    },
+    {
+      "reference": "ban",
+      "prediction": "ban"
+    },
+    {
+      "reference": "feel",
+      "prediction": "feel"
+    },
+    {
+      "reference": "day",
+      "prediction": "choice"
+    },
+    {
+      "reference": "though",
+      "prediction": "though"
+    },
+    {
+      "reference": "were",
+      "prediction": "day"
+    },
+    {
+      "reference": "day",
+      "prediction": "day"
+    }
+  ]
+}

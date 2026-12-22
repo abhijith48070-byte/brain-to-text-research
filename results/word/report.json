@@ -1,0 +1,150 @@
+{
+  "scope": "T12, same session, 50-word vocabulary, word CTC, greedy decoding",
+  "seed": 42,
+  "epochs": 40,
+  "train_trials": 200,
+  "test_trials": 100,
+  "train_blocks": [
+    2,
+    3,
+    5,
+    7,
+    9
+  ],
+  "test_blocks": [
+    11,
+    12
+  ],
+  "metrics": {
+    "word_error_rate": 0.9213759213759214,
+    "character_error_rate": 0.8527918781725888
+  },
+  "shuffled_prediction_baseline": {
+    "word_error_rate": 0.941031941031941,
+    "character_error_rate": 0.8838127467569092
+  },
+  "training_loss": [
+    23.006542059091423,
+    4.328272012563852,
+    4.067426406420195,
+    3.9928587399996243,
+    3.941210490006667,
+    3.8923188539651723,
+    3.819057501279391,
+    3.777816809140719,
+    3.6942225786355825,
+    3.5852050964648905,
+    3.4605220281160793,
+    3.281224305813129,
+    3.091471250240619,
+    2.853888511657715,
+    2.590118224804218,
+    2.2761632662553053,
+    1.9680366699512188,
+    1.679320683846107,
+    1.4811062629406269,
+    1.2205043205848107,
+    1.0124907860389123,
+    0.8073466924520639,
+    0.656251325057103,
+    0.5163135230541229,
+    0.3965211029236133,
+    0.31698187727194566,
+    0.23883871963390937,
+    0.18929993074673873,
+    0.15936930420307013,
+    0.1338722545367021,
+    0.10526846406551507,
+    0.08756201742933346,
+    0.07638268717206441,
+    0.06346588868361253,
+    0.05482419924094127,
+    0.049231455876277044,
+    0.045373337486615546,
+    0.04274015013988201,
+    0.03731868673975651,
+    0.0336658269740068
+  ],
+  "examples": [
+    {
+      "reference": "i need success",
+      "prediction": ""
+    },
+    {
+      "reference": "bad music",
+      "prediction": ""
+    },
+    {
+      "reference": "hope you are comfortable",
+      "prediction": "is good"
+    },
+    {
+      "reference": "you are good",
+      "prediction": "you do my"
+    },
+    {
+      "reference": "do you feel that",
+      "prediction": ""
+    },
+    {
+      "reference": "it is very bad",
+      "prediction": "not okay"
+    },
+    {
+      "reference": "tell my nurse i feel comfortable",
+      "prediction": "not right"
+    },
+    {
+      "reference": "is my music very bad",
+      "prediction": "not right"
+    },
+    {
+      "reference": "clean up",
+      "prediction": "not"
+    },
+    {
+      "reference": "hope you like it",
+      "prediction": "tell do"
+    },
+    {
+      "reference": "tell my family goodbye",
+      "prediction": "clean good"
+    },
+    {
+      "reference": "please do it",
+      "prediction": ""
+    },
+    {
+      "reference": "i am not okay",
+      "prediction": "hope not here"
+    },
+    {
+      "reference": "they tell you i am hungry",
+      "prediction": "good"
+    },
+    {
+      "reference": "i need my nurse right here",
+      "prediction": "good"
+    },
+    {
+      "reference": "i hope you do that",
+      "prediction": "like that"
+    },
+    {
+      "reference": "need it",
+      "prediction": "you my not going"
+    },
+    {
+      "reference": "tell my nurse hello",
+      "prediction": "success"
+    },
+    {
+      "reference": "i am not hungry",
+      "prediction": "tell not is"
+    },
+    {
+      "reference": "they do have",
+      "prediction": "they"
+    }
+  ]
+}

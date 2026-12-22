@@ -1,0 +1,337 @@
+{
+  "train_trials": 290,
+  "validation_trials": 125,
+  "splits": {
+    "t15.2024.03.03": {
+      "train_blocks": [
+        4,
+        7,
+        9
+      ],
+      "val_blocks": [
+        12
+      ]
+    },
+    "t15.2024.12.15": {
+      "train_blocks": [
+        4,
+        5
+      ],
+      "val_blocks": [
+        7
+      ]
+    },
+    "t15.2025.01.05": {
+      "train_blocks": [
+        5,
+        6
+      ],
+      "val_blocks": [
+        7
+      ]
+    }
+  },
+  "best_validation_per": 0.7640731444962352,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 6.09104398727417,
+      "phoneme_error_rate": 1.0
+    },
+    {
+      "epoch": 2,
+      "loss": 3.4422916412353515,
+      "phoneme_error_rate": 1.0
+    },
+    {
+      "epoch": 3,
+      "loss": 3.397651882171631,
+      "phoneme_error_rate": 1.0
+    },
+    {
+      "epoch": 4,
+      "loss": 3.3466329860687254,
+      "phoneme_error_rate": 1.0
+    },
+    {
+      "epoch": 5,
+      "loss": 3.3152078437805175,
+      "phoneme_error_rate": 1.0
+    },
+    {
+      "epoch": 6,
+      "loss": 3.229197635650635,
+      "phoneme_error_rate": 1.0
+    },
+    {
+      "epoch": 7,
+      "loss": 3.1747731018066405,
+      "phoneme_error_rate": 1.0
+    },
+    {
+      "epoch": 8,
+      "loss": 3.0924922752380373,
+      "phoneme_error_rate": 0.9899605593402653
+    },
+    {
+      "epoch": 9,
+      "loss": 3.029849624633789,
+      "phoneme_error_rate": 1.0
+    },
+    {
+      "epoch": 10,
+      "loss": 2.8894828510284425,
+      "phoneme_error_rate": 0.9985657941914665
+    },
+    {
+      "epoch": 11,
+      "loss": 2.782949266433716,
+      "phoneme_error_rate": 0.9931875224094657
+    },
+    {
+      "epoch": 12,
+      "loss": 2.6886422538757326,
+      "phoneme_error_rate": 0.9881678020795984
+    },
+    {
+      "epoch": 13,
+      "loss": 2.5242810153961184,
+      "phoneme_error_rate": 0.9870921477231983
+    },
+    {
+      "epoch": 14,
+      "loss": 2.3395484399795534,
+      "phoneme_error_rate": 0.9680889207601291
+    },
+    {
+      "epoch": 15,
+      "loss": 2.215906376838684,
+      "phoneme_error_rate": 0.9250627465041233
+    },
+    {
+      "epoch": 16,
+      "loss": 2.054996619224548,
+      "phoneme_error_rate": 0.8902832556471854
+    },
+    {
+      "epoch": 17,
+      "loss": 1.874827389717102,
+      "phoneme_error_rate": 0.8189315166726425
+    },
+    {
+      "epoch": 18,
+      "loss": 1.7283233833312988,
+      "phoneme_error_rate": 0.8537110075295805
+    },
+    {
+      "epoch": 19,
+      "loss": 1.4955037212371827,
+      "phoneme_error_rate": 0.8261025457153102
+    },
+    {
+      "epoch": 20,
+      "loss": 1.3947839879989623,
+      "phoneme_error_rate": 0.7974184295446397
+    },
+    {
+      "epoch": 21,
+      "loss": 1.156623411178589,
+      "phoneme_error_rate": 0.7870204374327716
+    },
+    {
+      "epoch": 22,
+      "loss": 1.0453071308135986,
+      "phoneme_error_rate": 0.8096091789171747
+    },
+    {
+      "epoch": 23,
+      "loss": 0.9113348102569581,
+      "phoneme_error_rate": 0.7640731444962352
+    },
+    {
+      "epoch": 24,
+      "loss": 0.7579361307621002,
+      "phoneme_error_rate": 0.7766224453209035
+    },
+    {
+      "epoch": 25,
+      "loss": 0.6460644435882569,
+      "phoneme_error_rate": 0.7877375403370384
+    },
+    {
+      "epoch": 26,
+      "loss": 0.5404159891605377,
+      "phoneme_error_rate": 0.7719612764431696
+    },
+    {
+      "epoch": 27,
+      "loss": 0.486280078291893,
+      "phoneme_error_rate": 0.7726783793474363
+    },
+    {
+      "epoch": 28,
+      "loss": 0.44086269676685336,
+      "phoneme_error_rate": 0.7834349229114378
+    },
+    {
+      "epoch": 29,
+      "loss": 0.37119124352931976,
+      "phoneme_error_rate": 0.7974184295446397
+    },
+    {
+      "epoch": 30,
+      "loss": 0.33219535410404205,
+      "phoneme_error_rate": 0.7898888490498387
+    },
+    {
+      "epoch": 31,
+      "loss": 0.26794469594955445,
+      "phoneme_error_rate": 0.7816421656507709
+    },
+    {
+      "epoch": 32,
+      "loss": 0.26898610204458234,
+      "phoneme_error_rate": 0.7741125851559699
+    },
+    {
+      "epoch": 33,
+      "loss": 0.23907689034938812,
+      "phoneme_error_rate": 0.7802079598422373
+    },
+    {
+      "epoch": 34,
+      "loss": 0.23541364848613738,
+      "phoneme_error_rate": 0.7759053424166368
+    },
+    {
+      "epoch": 35,
+      "loss": 0.21055678397417069,
+      "phoneme_error_rate": 0.7863033345285049
+    },
+    {
+      "epoch": 36,
+      "loss": 0.1925833609700203,
+      "phoneme_error_rate": 0.7999282897095733
+    },
+    {
+      "epoch": 37,
+      "loss": 0.19360150247812272,
+      "phoneme_error_rate": 0.802438149874507
+    },
+    {
+      "epoch": 38,
+      "loss": 0.15361946761608125,
+      "phoneme_error_rate": 0.7812836141986375
+    },
+    {
+      "epoch": 39,
+      "loss": 0.146448113322258,
+      "phoneme_error_rate": 0.7780566511294371
+    },
+    {
+      "epoch": 40,
+      "loss": 0.13136411160230638,
+      "phoneme_error_rate": 0.7888131946934385
+    },
+    {
+      "epoch": 41,
+      "loss": 0.14201010435819625,
+      "phoneme_error_rate": 0.7888131946934385
+    },
+    {
+      "epoch": 42,
+      "loss": 0.12365004554390907,
+      "phoneme_error_rate": 0.8035138042309071
+    },
+    {
+      "epoch": 43,
+      "loss": 0.11890571981668473,
+      "phoneme_error_rate": 0.8045894585873072
+    },
+    {
+      "epoch": 44,
+      "loss": 0.10663420617580414,
+      "phoneme_error_rate": 0.7981355324489064
+    },
+    {
+      "epoch": 45,
+      "loss": 0.1293607097864151,
+      "phoneme_error_rate": 0.8038723556830405
+    },
+    {
+      "epoch": 46,
+      "loss": 0.10981112599372864,
+      "phoneme_error_rate": 0.793115812119039
+    },
+    {
+      "epoch": 47,
+      "loss": 0.1050162798166275,
+      "phoneme_error_rate": 0.7848691287199713
+    },
+    {
+      "epoch": 48,
+      "loss": 0.08233760103583336,
+      "phoneme_error_rate": 0.7927572606669057
+    },
+    {
+      "epoch": 49,
+      "loss": 0.08664262749254703,
+      "phoneme_error_rate": 0.8045894585873072
+    },
+    {
+      "epoch": 50,
+      "loss": 0.09128664270043373,
+      "phoneme_error_rate": 0.8038723556830405
+    },
+    {
+      "epoch": 51,
+      "loss": 0.07130197644233703,
+      "phoneme_error_rate": 0.7884546432413051
+    },
+    {
+      "epoch": 52,
+      "loss": 0.07786338530480862,
+      "phoneme_error_rate": 0.7956256722839727
+    },
+    {
+      "epoch": 53,
+      "loss": 0.09237930685281753,
+      "phoneme_error_rate": 0.8045894585873072
+    },
+    {
+      "epoch": 54,
+      "loss": 0.08005324207246303,
+      "phoneme_error_rate": 0.7920401577626389
+    },
+    {
+      "epoch": 55,
+      "loss": 0.08045382939279079,
+      "phoneme_error_rate": 0.7959842237361061
+    },
+    {
+      "epoch": 56,
+      "loss": 0.07361950986087322,
+      "phoneme_error_rate": 0.7906059519541054
+    },
+    {
+      "epoch": 57,
+      "loss": 0.07527901008725166,
+      "phoneme_error_rate": 0.7895302975977053
+    },
+    {
+      "epoch": 58,
+      "loss": 0.07134357035160065,
+      "phoneme_error_rate": 0.77518823951237
+    },
+    {
+      "epoch": 59,
+      "loss": 0.07390491522848606,
+      "phoneme_error_rate": 0.7863033345285049
+    },
+    {
+      "epoch": 60,
+      "loss": 0.07539998918771744,
+      "phoneme_error_rate": 0.7880960917891717
+    }
+  ]
+}

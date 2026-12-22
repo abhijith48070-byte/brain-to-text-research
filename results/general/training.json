@@ -1,0 +1,397 @@
+{
+  "train_trials": 290,
+  "validation_trials": 125,
+  "splits": {
+    "t15.2024.03.03": {
+      "train_blocks": [
+        4,
+        7,
+        9
+      ],
+      "val_blocks": [
+        12
+      ]
+    },
+    "t15.2024.12.15": {
+      "train_blocks": [
+        4,
+        5
+      ],
+      "val_blocks": [
+        7
+      ]
+    },
+    "t15.2025.01.05": {
+      "train_blocks": [
+        5,
+        6
+      ],
+      "val_blocks": [
+        7
+      ]
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 5.325807571411133,
+      "word_error_rate": 1.0,
+      "character_error_rate": 1.0
+    },
+    {
+      "epoch": 2,
+      "loss": 3.7649573802948,
+      "word_error_rate": 1.0,
+      "character_error_rate": 0.9860901118838826
+    },
+    {
+      "epoch": 3,
+      "loss": 3.3451669216156006,
+      "word_error_rate": 1.0,
+      "character_error_rate": 0.9860901118838826
+    },
+    {
+      "epoch": 4,
+      "loss": 3.1739630126953124,
+      "word_error_rate": 1.0,
+      "character_error_rate": 0.9652252797097067
+    },
+    {
+      "epoch": 5,
+      "loss": 3.1517734909057618,
+      "word_error_rate": 0.998587570621469,
+      "character_error_rate": 0.9996976111279104
+    },
+    {
+      "epoch": 6,
+      "loss": 3.0538437938690186,
+      "word_error_rate": 0.998587570621469,
+      "character_error_rate": 0.9984880556395525
+    },
+    {
+      "epoch": 7,
+      "loss": 3.075622730255127,
+      "word_error_rate": 1.0,
+      "character_error_rate": 1.0
+    },
+    {
+      "epoch": 8,
+      "loss": 3.0086310958862303,
+      "word_error_rate": 1.0,
+      "character_error_rate": 1.0
+    },
+    {
+      "epoch": 9,
+      "loss": 2.9532550239562987,
+      "word_error_rate": 0.9901129943502824,
+      "character_error_rate": 0.9939522225582098
+    },
+    {
+      "epoch": 10,
+      "loss": 2.917775344848633,
+      "word_error_rate": 0.9858757062146892,
+      "character_error_rate": 0.9752041124886605
+    },
+    {
+      "epoch": 11,
+      "loss": 2.8919723224639893,
+      "word_error_rate": 1.0,
+      "character_error_rate": 0.9371031146053825
+    },
+    {
+      "epoch": 12,
+      "loss": 2.8873781108856202,
+      "word_error_rate": 0.9830508474576272,
+      "character_error_rate": 0.9543392803144845
+    },
+    {
+      "epoch": 13,
+      "loss": 2.840767469406128,
+      "word_error_rate": 0.9887005649717514,
+      "character_error_rate": 0.9422437254309042
+    },
+    {
+      "epoch": 14,
+      "loss": 2.848786554336548,
+      "word_error_rate": 1.0070621468926553,
+      "character_error_rate": 0.9352887813728454
+    },
+    {
+      "epoch": 15,
+      "loss": 2.743127498626709,
+      "word_error_rate": 1.0056497175141244,
+      "character_error_rate": 0.9289386150589658
+    },
+    {
+      "epoch": 16,
+      "loss": 2.687078094482422,
+      "word_error_rate": 1.0014124293785311,
+      "character_error_rate": 0.9138191714544904
+    },
+    {
+      "epoch": 17,
+      "loss": 2.6279574108123778,
+      "word_error_rate": 1.0098870056497176,
+      "character_error_rate": 0.9247051708497127
+    },
+    {
+      "epoch": 18,
+      "loss": 2.5737509155273437,
+      "word_error_rate": 0.998587570621469,
+      "character_error_rate": 0.9177502267916541
+    },
+    {
+      "epoch": 19,
+      "loss": 2.520660820007324,
+      "word_error_rate": 1.018361581920904,
+      "character_error_rate": 0.936195947989114
+    },
+    {
+      "epoch": 20,
+      "loss": 2.4628632068634033,
+      "word_error_rate": 1.0014124293785311,
+      "character_error_rate": 0.9177502267916541
+    },
+    {
+      "epoch": 21,
+      "loss": 2.3475580501556395,
+      "word_error_rate": 1.0084745762711864,
+      "character_error_rate": 0.9213788932567282
+    },
+    {
+      "epoch": 22,
+      "loss": 2.1595313215255736,
+      "word_error_rate": 1.0169491525423728,
+      "character_error_rate": 0.9132143937103114
+    },
+    {
+      "epoch": 23,
+      "loss": 2.0655996799468994,
+      "word_error_rate": 1.0409604519774012,
+      "character_error_rate": 0.8993045055941942
+    },
+    {
+      "epoch": 24,
+      "loss": 1.916088161468506,
+      "word_error_rate": 1.0409604519774012,
+      "character_error_rate": 0.9186573934079226
+    },
+    {
+      "epoch": 25,
+      "loss": 1.8338431358337401,
+      "word_error_rate": 1.0423728813559323,
+      "character_error_rate": 0.9253099485938917
+    },
+    {
+      "epoch": 26,
+      "loss": 1.7734303283691406,
+      "word_error_rate": 1.0522598870056497,
+      "character_error_rate": 0.9195645600241911
+    },
+    {
+      "epoch": 27,
+      "loss": 1.6043985837697983,
+      "word_error_rate": 1.036723163841808,
+      "character_error_rate": 0.9150287269428485
+    },
+    {
+      "epoch": 28,
+      "loss": 1.5716258025169372,
+      "word_error_rate": 1.0310734463276836,
+      "character_error_rate": 0.8941638947686725
+    },
+    {
+      "epoch": 29,
+      "loss": 1.4749956953525543,
+      "word_error_rate": 1.0663841807909604,
+      "character_error_rate": 0.8775325068037496
+    },
+    {
+      "epoch": 30,
+      "loss": 1.38771409034729,
+      "word_error_rate": 1.0932203389830508,
+      "character_error_rate": 0.8878137284547929
+    },
+    {
+      "epoch": 31,
+      "loss": 1.3555099511146544,
+      "word_error_rate": 1.057909604519774,
+      "character_error_rate": 0.894466283640762
+    },
+    {
+      "epoch": 32,
+      "loss": 1.268835563659668,
+      "word_error_rate": 1.0805084745762712,
+      "character_error_rate": 0.8826731176292713
+    },
+    {
+      "epoch": 33,
+      "loss": 1.2369353568553925,
+      "word_error_rate": 1.036723163841808,
+      "character_error_rate": 0.8557605080133052
+    },
+    {
+      "epoch": 34,
+      "loss": 1.1441363549232484,
+      "word_error_rate": 1.0635593220338984,
+      "character_error_rate": 0.8557605080133052
+    },
+    {
+      "epoch": 35,
+      "loss": 1.0416240584850311,
+      "word_error_rate": 1.0635593220338984,
+      "character_error_rate": 0.8409434532809192
+    },
+    {
+      "epoch": 36,
+      "loss": 1.0315540051460266,
+      "word_error_rate": 1.0593220338983051,
+      "character_error_rate": 0.8566676746295736
+    },
+    {
+      "epoch": 37,
+      "loss": 0.9648494946956635,
+      "word_error_rate": 1.0649717514124293,
+      "character_error_rate": 0.8376171756879347
+    },
+    {
+      "epoch": 38,
+      "loss": 0.8839858716726303,
+      "word_error_rate": 1.0677966101694916,
+      "character_error_rate": 0.827638342908981
+    },
+    {
+      "epoch": 39,
+      "loss": 0.842372578382492,
+      "word_error_rate": 1.0776836158192091,
+      "character_error_rate": 0.8358028424553976
+    },
+    {
+      "epoch": 40,
+      "loss": 0.845247246325016,
+      "word_error_rate": 1.0522598870056497,
+      "character_error_rate": 0.8215905654671908
+    },
+    {
+      "epoch": 41,
+      "loss": 0.7555286794900894,
+      "word_error_rate": 1.0593220338983051,
+      "character_error_rate": 0.828847898397339
+    },
+    {
+      "epoch": 42,
+      "loss": 0.717650294303894,
+      "word_error_rate": 1.094632768361582,
+      "character_error_rate": 0.8185666767462957
+    },
+    {
+      "epoch": 43,
+      "loss": 0.6593244445323944,
+      "word_error_rate": 1.0677966101694916,
+      "character_error_rate": 0.8209857877230118
+    },
+    {
+      "epoch": 44,
+      "loss": 0.6487946218252182,
+      "word_error_rate": 1.0663841807909604,
+      "character_error_rate": 0.8158451768974901
+    },
+    {
+      "epoch": 45,
+      "loss": 0.5665769380331039,
+      "word_error_rate": 1.0663841807909604,
+      "character_error_rate": 0.8004233444209253
+    },
+    {
+      "epoch": 46,
+      "loss": 0.520598584935069,
+      "word_error_rate": 1.0960451977401129,
+      "character_error_rate": 0.8494103416994254
+    },
+    {
+      "epoch": 47,
+      "loss": 0.5202980197966098,
+      "word_error_rate": 1.0988700564971752,
+      "character_error_rate": 0.8291502872694285
+    },
+    {
+      "epoch": 48,
+      "loss": 0.5078517183661461,
+      "word_error_rate": 1.0706214689265536,
+      "character_error_rate": 0.8110069549440581
+    },
+    {
+      "epoch": 49,
+      "loss": 0.4798711520433426,
+      "word_error_rate": 1.1200564971751412,
+      "character_error_rate": 0.8394315089204717
+    },
+    {
+      "epoch": 50,
+      "loss": 0.46164462506771087,
+      "word_error_rate": 1.0720338983050848,
+      "character_error_rate": 0.7989114000604778
+    },
+    {
+      "epoch": 51,
+      "loss": 0.41938611268997195,
+      "word_error_rate": 1.0819209039548023,
+      "character_error_rate": 0.8285455095252495
+    },
+    {
+      "epoch": 52,
+      "loss": 0.428647922873497,
+      "word_error_rate": 1.1059322033898304,
+      "character_error_rate": 0.8312670093740551
+    },
+    {
+      "epoch": 53,
+      "loss": 0.39395991921424867,
+      "word_error_rate": 1.0861581920903955,
+      "character_error_rate": 0.8167523435137587
+    },
+    {
+      "epoch": 54,
+      "loss": 0.3569076124951243,
+      "word_error_rate": 1.0819209039548023,
+      "character_error_rate": 0.8209857877230118
+    },
+    {
+      "epoch": 55,
+      "loss": 0.3559589613229036,
+      "word_error_rate": 1.0776836158192091,
+      "character_error_rate": 0.8224977320834593
+    },
+    {
+      "epoch": 56,
+      "loss": 0.3645549833774567,
+      "word_error_rate": 1.0748587570621468,
+      "character_error_rate": 0.8273359540368914
+    },
+    {
+      "epoch": 57,
+      "loss": 0.35032100558280943,
+      "word_error_rate": 1.07909604519774,
+      "character_error_rate": 0.8358028424553976
+    },
+    {
+      "epoch": 58,
+      "loss": 0.3579556065797806,
+      "word_error_rate": 1.0861581920903955,
+      "character_error_rate": 0.8345932869670396
+    },
+    {
+      "epoch": 59,
+      "loss": 0.3361329463124275,
+      "word_error_rate": 1.0748587570621468,
+      "character_error_rate": 0.8267311762927124
+    },
+    {
+      "epoch": 60,
+      "loss": 0.3199175024032593,
+      "word_error_rate": 1.076271186440678,
+      "character_error_rate": 0.8231025098276383
+    }
+  ],
+  "best_validation_cer": 0.7989114000604778
+}

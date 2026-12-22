@@ -1,0 +1,223 @@
+{
+  "scope": "One participant, open-character CTC, prompted imagined speech",
+  "checkpoint_epoch": 50,
+  "trials": 40,
+  "test_blocks": [
+    8,
+    9
+  ],
+  "metrics": {
+    "word_error_rate": 1.0278884462151394,
+    "character_error_rate": 0.8318042813455657
+  },
+  "trigram_beam_metrics": {
+    "word_error_rate": 1.0199203187250996,
+    "character_error_rate": 0.8042813455657493
+  },
+  "shuffled_baseline": {
+    "word_error_rate": 1.0159362549800797,
+    "character_error_rate": 0.8562691131498471
+  },
+  "examples": [
+    {
+      "reference": "but i'm still going to college",
+      "prediction": "it'ptttkthomoie wvgsos",
+      "beam": "it'pttthomie vsos"
+    },
+    {
+      "reference": "our choir is doing this as a money making scheme",
+      "prediction": "feet tt otedlantaonmtestttta",
+      "beam": "weeett ted antaonmtsttta"
+    },
+    {
+      "reference": "i don't know how familiar you are with maryland",
+      "prediction": "tootntieeefoi onaeteddsteetitttel",
+      "beam": "tootntieeefui onaettedsteetitttl"
+    },
+    {
+      "reference": "because it's her business and everything",
+      "prediction": "toted stetnnce ta'thtcer t ottlerg",
+      "beam": "toted stnnce awthter t otter"
+    },
+    {
+      "reference": "you need to be very careful",
+      "prediction": "itht tee heawstigtgsisouc ore",
+      "beam": "itht tee heastictgsioul one"
+    },
+    {
+      "reference": "he's in the herman method of reading",
+      "prediction": "ws h trsstioe",
+      "beam": "ws h ntrsstio"
+    },
+    {
+      "reference": "they require them to",
+      "prediction": "h'lettese h snttcogrecsatolmaesew",
+      "beam": "h'lettes usittcogresalmaesew"
+    },
+    {
+      "reference": "from the community",
+      "prediction": "ow nniloae",
+      "beam": "ow nione"
+    },
+    {
+      "reference": "we didn't understand the culture",
+      "prediction": "omeswe tittteihatnhhtaoninigteo",
+      "beam": "omeswe tittehatnhht aoinigteo"
+    },
+    {
+      "reference": "not be able to be in her apartment on her own",
+      "prediction": "its ul s u uteestemttoeo",
+      "beam": "its el s u utestemttoeo"
+    },
+    {
+      "reference": "regardless whether it's north dallas or whatnot",
+      "prediction": "iamtdeitisneetwwhw n s atss ts trs",
+      "beam": "i amtdeitsneetwwhw n ass ts tr"
+    },
+    {
+      "reference": "you know the family",
+      "prediction": "i to g ocsde",
+      "beam": "i to licsde"
+    },
+    {
+      "reference": "i don't care anything about that",
+      "prediction": "beehegntt biihetwtsn",
+      "beam": "beehentt i ietwtn"
+    },
+    {
+      "reference": "mostly in raised beds so we could keep the deer out",
+      "prediction": "ithotsaauuuwehdetettttt eaa",
+      "beam": "ithataauuwehdetetttt eas"
+    },
+    {
+      "reference": "a really good companion for me",
+      "prediction": "ueeaetngtttti etwtaubosete",
+      "beam": "ueventttietwtaubosete"
+    },
+    {
+      "reference": "everybody will say that he is for abortion",
+      "prediction": "yaeenoktnere hed t tensnneoetttunie",
+      "beam": "yaeenotnere hed t tennneelettunie"
+    },
+    {
+      "reference": "we've got a stone from austin",
+      "prediction": "t teerasrmsommaantee",
+      "beam": "te teersemsommate"
+    },
+    {
+      "reference": "they are able to reduce prices",
+      "prediction": "wheol tgd e icgieustsescoisss",
+      "beam": "whe ted geiieustsescois"
+    },
+    {
+      "reference": "it's second nature",
+      "prediction": "ihees eaantie",
+      "beam": "i hees eantie"
+    },
+    {
+      "reference": "in a different fashion",
+      "prediction": "iaetet'e itnnoooalts sti",
+      "beam": "iae tetve itnnotoalts sti"
+    },
+    {
+      "reference": "it's on the border",
+      "prediction": "imgceh e thowgtht tltom",
+      "beam": "imgce e nethowgtht to"
+    },
+    {
+      "reference": "that will keep the bugs off them",
+      "prediction": "iuedetdtt tdd eeet hittet",
+      "beam": "iuedettt tdd eet ittet"
+    },
+    {
+      "reference": "it is bad everywhere except for vietnam",
+      "prediction": "ihoehseetehoe ebnuednmt taiatwiseiteoo",
+      "beam": "iheseeoen ebuedmt taistieiteoo"
+    },
+    {
+      "reference": "you're from where",
+      "prediction": "i he a ithtcac loty",
+      "beam": "i he a ithtcc loty"
+    },
+    {
+      "reference": "when it came to tax evasion",
+      "prediction": "u foel'et dtetewi",
+      "beam": "i foelket kdetewi"
+    },
+    {
+      "reference": "i saw plenty of jokes",
+      "prediction": "itmd w iuee e ltae oarasaae",
+      "beam": "itmd w is ee ltaeareaae"
+    },
+    {
+      "reference": "i hadn't thought about that",
+      "prediction": "ieeesaheig tgtgnnsntitgnint thatt",
+      "beam": "iesat it tgtgnsntitgin t thatt"
+    },
+    {
+      "reference": "the sequence was altered for the international versions",
+      "prediction": "ioensesgs tettltneeu",
+      "beam": "ioensesg tettltnee"
+    },
+    {
+      "reference": "pay the vet four hundred dollars for surgery",
+      "prediction": "idhtt h ee toegenaehteoes uchdft",
+      "beam": "idht he eed toegenteaehteoes chdt"
+    },
+    {
+      "reference": "food pollution",
+      "prediction": "bwgtetn i w ncgsgcr ollesoetwete",
+      "beam": "i atetn i wncggrollesoetwe"
+    },
+    {
+      "reference": "twentieth and eighteenth",
+      "prediction": "ht'etnatnttemto",
+      "beam": "hetetntnteto"
+    },
+    {
+      "reference": "it's more of a police action in itself",
+      "prediction": "oot i c cs sin t t sd",
+      "beam": "oot ces s si t it sd"
+    },
+    {
+      "reference": "let the voice of the people be heard",
+      "prediction": "oeih awo idd ntnsis",
+      "beam": "oei h a wo idd tsis"
+    },
+    {
+      "reference": "we've gone through this over and over again",
+      "prediction": "ihee etdt isflelaeetucooo",
+      "beam": "whe et is ne aeetucoo"
+    },
+    {
+      "reference": "some of the things were available at the border",
+      "prediction": "lhhh tweoidoeahhoereneutlt ttehhta s",
+      "beam": "thh tweoidoehherentlt ttehha s"
+    },
+    {
+      "reference": "public broadcasting",
+      "prediction": "wsefoysohetuhrimu eoeot i",
+      "beam": "isefoysohethimu eoeot i"
+    },
+    {
+      "reference": "that is good that they're like that",
+      "prediction": "ouooon nnteg e atgno uoonore",
+      "beam": "oeoon ne e atgno uooore"
+    },
+    {
+      "reference": "in the work force as well",
+      "prediction": "iiaaw perel ittinairern los ers",
+      "beam": "iiaw pereel itnaien los ers"
+    },
+    {
+      "reference": "i often sort of wonder how you ended up with him",
+      "prediction": "weaesauwtoonen oakeogtttestiss",
+      "beam": "weaeuwtoonen oakogtttestis"
+    },
+    {
+      "reference": "worship through music kind of things",
+      "prediction": "ieetuet hthtt w",
+      "beam": "ieet uet htth w"
+    }
+  ]
+}

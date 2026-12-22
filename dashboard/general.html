@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NeuroDraft · General text experiment</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c1422;color:#e6edf6;font:15px/1.6 system-ui,sans-serif}main{max-width:980px;margin:auto;padding:28px 20px 50px}header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #29394e;padding-bottom:15px}a{color:#64dec4}.brand{font-size:22px;font-weight:750}.brand span{color:#64dec4}.tag{color:#91a8bd;font-size:12px;letter-spacing:1px;text-transform:uppercase}.hero{padding:26px 0 12px}h1{font-size:clamp(32px,5vw,50px);line-height:1.1;letter-spacing:-2px;margin:8px 0}h2{margin:0 0 8px;font-size:23px}p{color:#a9bacd;margin:0 0 12px}.card{background:#131f30;border:1px solid #29394e;border-radius:16px;padding:22px;margin-top:16px}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.metric,.output{background:#0d1929;border:1px solid #29394e;border-radius:10px;padding:15px}.metric strong{display:block;font-size:28px;color:#64dec4}.muted{font-size:12px;color:#91a8bd}.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 0}button,select{font:inherit;color:inherit;background:#1b2a3d;border:1px solid #3b4d63;border-radius:8px;padding:8px 12px}button{cursor:pointer}button:hover{border-color:#64dec4}.output{margin:10px 0;white-space:pre-wrap;overflow-wrap:anywhere}.label{font-size:11px;text-transform:uppercase;letter-spacing:1.2px;color:#91a8bd;font-weight:700}.note{border-left:3px solid #e3ad60;padding-left:12px;color:#d0ba97;margin-top:14px;font-size:13px}code{color:#9be4d4}@media(max-width:650px){.metrics{grid-template-columns:1fr}.card{padding:15px}}
+</style></head><body><main>
+<header><div class="brand">Neuro<span>Draft</span></div><a href="index.html">Earlier word demo</a></header>
+<div class="hero"><div class="tag">Research experiment</div><h1>Imagined speech to general text</h1><p>A character decoder predicts text from recorded neural features. It can spell words outside the small training vocabulary.</p></div>
+<section class="card"><h2>Held-out evaluation</h2><p>One participant, prompted imagined sentences. Lower word error rate is better.</p>
+<div class="metrics"><div class="metric"><strong id="wer">—</strong>Greedy word error</div><div class="metric"><strong id="beamWer">—</strong>Language-model beam</div><div class="metric"><strong id="phoneWer">—</strong>Phoneme + lexicon</div><div class="metric"><strong id="shuffle">—</strong>Shuffled baseline</div></div>
+<div class="note">These are exploratory results from one participant. A language model can produce plausible words that the signal does not support.</div></section>
+<section class="card"><h2>Inspect a recording</h2><p>Predictions were computed from held-out recordings. Reveal the prompted text to compare.</p>
+<div class="row"><button id="prev">←</button><select id="trial" aria-label="Evaluation trial"></select><button id="next">→</button></div>
+<div class="label">Neural decoder · greedy</div><div class="output" id="greedy"></div>
+<div class="label">Neural decoder · language-model beam</div><div class="output" id="beam"></div>
+<div class="label">Phoneme decoder · lexicon beam</div><div class="output" id="phoneme"></div>
+<div class="row"><button id="reveal">Reveal reference</button></div><div class="output" id="reference" hidden></div>
+</section>
+<section class="card"><h2>How it works</h2><p>Recorded features → character probabilities → CTC decoding → optional character trigram language model.</p><p>The model learns from training transcripts and neural features. The January evaluation blocks are held out; other blocks from that session were used for training or validation. It does not decode free-form concepts or live signals.</p>
+<div class="note">This is an offline research prototype using implanted-electrode recordings. It cannot read your thoughts through this browser or an ordinary headset.</div></section>
+</main><script src="general-results.js"></script><script src="general-view.js"></script></body></html>

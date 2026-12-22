@@ -1,0 +1,170 @@
+{
+  "scope": "T12, same session, 50-word prompted imagined sentences; greedy character CTC",
+  "seed": 42,
+  "epochs": 60,
+  "train_trials": 200,
+  "test_trials": 100,
+  "train_blocks": [
+    2,
+    3,
+    5,
+    7,
+    9
+  ],
+  "test_blocks": [
+    11,
+    12
+  ],
+  "metrics": {
+    "word_error_rate": 1.0245700245700247,
+    "character_error_rate": 0.9125775521714607
+  },
+  "shuffled_prediction_baseline": {
+    "word_error_rate": 1.1007371007371007,
+    "character_error_rate": 1.0812182741116751
+  },
+  "training_loss": [
+    5.735515521122859,
+    3.0999575578249416,
+    2.978473113133357,
+    2.9334907164940467,
+    2.8982738164755015,
+    2.874531232393705,
+    2.8406310998476467,
+    2.7861173703120303,
+    2.692577655498798,
+    2.5675325943873477,
+    2.4139484625596266,
+    2.2473973677708554,
+    2.0916673036722035,
+    1.9220587290250337,
+    1.7574933583919818,
+    1.5826831597548265,
+    1.4322123986024122,
+    1.261717860515301,
+    1.1035563487272997,
+    0.9359962527568524,
+    0.8072227056209857,
+    0.687641978263855,
+    0.5934640902739304,
+    0.4885674394094027,
+    0.40041738519301784,
+    0.32440844292824084,
+    0.26385244039388805,
+    0.23231035700211158,
+    0.19384726308859312,
+    0.15942697341625506,
+    0.1383262723684311,
+    0.11813186968748386,
+    0.10475881913533577,
+    0.08619902970699164,
+    0.07286977223478831,
+    0.06323166793355575,
+    0.05432237197573368,
+    0.05077846033068804,
+    0.045004957857040256,
+    0.039681607570785746,
+    0.03521796659781383,
+    0.03151962533593178,
+    0.028574885943761237,
+    0.02688313160951321,
+    0.02434380051608269,
+    0.02314665813285571,
+    0.021210135748753182,
+    0.01881321806174058,
+    0.017451130140286226,
+    0.016193512110755995,
+    0.015100576198444916,
+    0.013955332697010957,
+    0.013561151635188323,
+    0.013194073922932148,
+    0.01238357605269322,
+    0.01167105596799117,
+    0.011009267459695157,
+    0.010654185826961812,
+    0.010029330778007325,
+    0.009577271850922933
+  ],
+  "examples": [
+    {
+      "reference": "i need success",
+      "prediction": "do nislcokrie"
+    },
+    {
+      "reference": "bad music",
+      "prediction": "te mudooresdo"
+    },
+    {
+      "reference": "hope you are comfortable",
+      "prediction": "hohowry h yuy herereye"
+    },
+    {
+      "reference": "you are good",
+      "prediction": "yure ie noedodd"
+    },
+    {
+      "reference": "do you feel that",
+      "prediction": "hoid resdourtsree"
+    },
+    {
+      "reference": "it is very bad",
+      "prediction": "t e ee norstho"
+    },
+    {
+      "reference": "tell my nurse i feel comfortable",
+      "prediction": "hoeere aeer mi ses heer hama hpeethae"
+    },
+    {
+      "reference": "is my music very bad",
+      "prediction": "hys re nres ereyeeh"
+    },
+    {
+      "reference": "clean up",
+      "prediction": "iodersi hors e"
+    },
+    {
+      "reference": "hope you like it",
+      "prediction": "yhe you ikset"
+    },
+    {
+      "reference": "tell my family goodbye",
+      "prediction": "sedd yre ys ryu"
+    },
+    {
+      "reference": "please do it",
+      "prediction": "heoresd oure i i"
+    },
+    {
+      "reference": "i am not okay",
+      "prediction": "yoe topeomy otdi ao"
+    },
+    {
+      "reference": "they tell you i am hungry",
+      "prediction": "iseteysre eeeere a horr"
+    },
+    {
+      "reference": "i need my nurse right here",
+      "prediction": "o ie oerey rersshers hrd"
+    },
+    {
+      "reference": "i hope you do that",
+      "prediction": "yr ereee hyhorethohte"
+    },
+    {
+      "reference": "need it",
+      "prediction": "noootd"
+    },
+    {
+      "reference": "tell my nurse hello",
+      "prediction": "oleed foryeyd rereils edeyo"
+    },
+    {
+      "reference": "i am not hungry",
+      "prediction": "arre amnoteydosit heroet"
+    },
+    {
+      "reference": "they do have",
+      "prediction": "cmeereoey these"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "weight": 0.3,
+  "beam_size": 16,
+  "top_k": 8,
+  "greedy": {
+    "word_error_rate": 0.9213759213759214,
+    "character_error_rate": 0.8527918781725888
+  },
+  "bigram_beam": {
+    "word_error_rate": 0.9287469287469288,
+    "character_error_rate": 0.8821206993795826
+  },
+  "examples": [
+    {
+      "reference": "i need success",
+      "greedy": "",
+      "bigram": ""
+    },
+    {
+      "reference": "bad music",
+      "greedy": "",
+      "bigram": ""
+    },
+    {
+      "reference": "hope you are comfortable",
+      "greedy": "is good",
+      "bigram": "is not"
+    },
+    {
+      "reference": "you are good",
+      "greedy": "you do my",
+      "bigram": "you do"
+    },
+    {
+      "reference": "do you feel that",
+      "greedy": "",
+      "bigram": ""
+    },
+    {
+      "reference": "it is very bad",
+      "greedy": "not okay",
+      "bigram": "not"
+    },
+    {
+      "reference": "tell my nurse i feel comfortable",
+      "greedy": "not right",
+      "bigram": "not"
+    },
+    {
+      "reference": "is my music very bad",
+      "greedy": "not right",
+      "bigram": "not right"
+    },
+    {
+      "reference": "clean up",
+      "greedy": "not",
+      "bigram": "not"
+    },
+    {
+      "reference": "hope you like it",
+      "greedy": "tell do",
+      "bigram": "they do"
+    },
+    {
+      "reference": "tell my family goodbye",
+      "greedy": "clean good",
+      "bigram": ""
+    },
+    {
+      "reference": "please do it",
+      "greedy": "",
+      "bigram": ""
+    },
+    {
+      "reference": "i am not okay",
+      "greedy": "hope not here",
+      "bigram": "hope here"
+    },
+    {
+      "reference": "they tell you i am hungry",
+      "greedy": "good",
+      "bigram": "good"
+    },
+    {
+      "reference": "i need my nurse right here",
+      "greedy": "good",
+      "bigram": "good"
+    },
+    {
+      "reference": "i hope you do that",
+      "greedy": "like that",
+      "bigram": "like"
+    },
+    {
+      "reference": "need it",
+      "greedy": "you my not going",
+      "bigram": "you my faith"
+    },
+    {
+      "reference": "tell my nurse hello",
+      "greedy": "success",
+      "bigram": "success"
+    },
+    {
+      "reference": "i am not hungry",
+      "greedy": "tell not is",
+      "bigram": "do not is"
+    },
+    {
+      "reference": "they do have",
+      "greedy": "they",
+      "bigram": "they"
+    }
+  ]
+}

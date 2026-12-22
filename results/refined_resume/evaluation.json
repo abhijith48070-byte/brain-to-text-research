@@ -1,0 +1,620 @@
+{
+  "decode": {
+    "beam": 96,
+    "top_k": 16,
+    "prior": 0.15,
+    "bonus": 0.0,
+    "blank_bias": 0.0,
+    "closed": true,
+    "trigram": 0.15,
+    "nbest": 24
+  },
+  "alpha": 1.5,
+  "bonus": 0.0,
+  "method": "mbr",
+  "temperature": 2.0,
+  "without_qwen": {
+    "metrics": {
+      "word_error_rate": 0.6356877323420075,
+      "character_error_rate": 0.45809632157755026
+    },
+    "oracle": {
+      "word_error_rate": 0.550185873605948,
+      "character_error_rate": 0.4152445961319681
+    },
+    "shuffled": {
+      "word_error_rate": 1.2565055762081785,
+      "character_error_rate": 0.9370496776640121
+    },
+    "trials": 105
+  },
+  "selected": {
+    "metrics": {
+      "word_error_rate": 0.587360594795539,
+      "character_error_rate": 0.4429275692074327
+    },
+    "oracle": {
+      "word_error_rate": 0.550185873605948,
+      "character_error_rate": 0.4152445961319681
+    },
+    "shuffled": {
+      "word_error_rate": 1.224907063197026,
+      "character_error_rate": 0.9230185817216534
+    },
+    "trials": 105
+  },
+  "examples": [
+    {
+      "session": "t15.2024.03.03",
+      "reference": "they are coming outside",
+      "prediction": "they are coming up"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "are you tired",
+      "prediction": "are you going"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "it is right here",
+      "prediction": "it is right here"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "i am not okay",
+      "prediction": "i am not okay"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "my nurse is right outside",
+      "prediction": "my nurse is right outside"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "i am not going",
+      "prediction": "i am not going"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "are you going outside",
+      "prediction": "are you going outside outside"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "it is okay",
+      "prediction": "it is okay"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "where is it",
+      "prediction": "here is it"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "hello how are you",
+      "prediction": "how are you"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "my glasses are clean",
+      "prediction": "glasses are clean"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "my glasses are comfortable",
+      "prediction": "i glasses are comfortable"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "i feel very hungry",
+      "prediction": "i feel very hungry"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "you are not right",
+      "prediction": "you are not right"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "do you feel comfortable",
+      "prediction": "hope you have feel comfortable"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "please bring my glasses here",
+      "prediction": "please bring glasses here"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "i am going outside",
+      "prediction": "i am going outside"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "i need my glasses",
+      "prediction": "i need my glasses"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "please tell my family",
+      "prediction": "please hope my family"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "i am okay",
+      "prediction": "i am computer"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "how do you like my music",
+      "prediction": "how do you like you"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "i hope it is clean",
+      "prediction": "i hope it is"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "what do you do",
+      "prediction": "what do you do"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "bring my glasses please",
+      "prediction": "bring my glasses"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "how do you feel",
+      "prediction": "what do you"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "do not feel bad",
+      "prediction": "no i feel bad"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "that is very clean",
+      "prediction": "that is very good"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "they are coming here",
+      "prediction": "they are coming"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "please clean it",
+      "prediction": "please it it"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "i am thirsty",
+      "prediction": "i am thirsty"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "my computer is clean",
+      "prediction": "my computer is"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "they have faith",
+      "prediction": "is"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "faith is good",
+      "prediction": "how is"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "my nurse is outside",
+      "prediction": "here up is up"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "i do not feel comfortable",
+      "prediction": "i hope here hope"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "here is my computer",
+      "prediction": "here is my okay"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "they are going outside",
+      "prediction": "they are going outside"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "i am not hungry",
+      "prediction": "i am hungry"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "no",
+      "prediction": "i"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "i like my nurse",
+      "prediction": "i like my nurse"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "my family is here",
+      "prediction": "my family is are"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "i feel very comfortable",
+      "prediction": "i feel very comfortable"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "it is comfortable",
+      "prediction": "it is comfortable"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "my family is outside",
+      "prediction": "i family is it"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "my family is very comfortable",
+      "prediction": "my family is very comfortable"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "i am outside",
+      "prediction": "i am outside"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "bring my glasses here",
+      "prediction": "are my glasses here"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "it is good",
+      "prediction": "it is good"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "yes",
+      "prediction": "i"
+    },
+    {
+      "session": "t15.2024.03.03",
+      "reference": "i need you",
+      "prediction": "i hope you"
+    },
+    {
+      "session": "t15.2024.12.15",
+      "reference": "which way is the tourist area",
+      "prediction": "which way it with the tele via"
+    },
+    {
+      "session": "t15.2024.12.15",
+      "reference": "i was raised in new york city",
+      "prediction": "have was may in a you so"
+    },
+    {
+      "session": "t15.2024.12.15",
+      "reference": "when do you leave your job",
+      "prediction": "what do you wave you to"
+    },
+    {
+      "session": "t15.2024.12.15",
+      "reference": "that's the only pollution that's been there",
+      "prediction": "hope the a operation that but there"
+    },
+    {
+      "session": "t15.2024.12.15",
+      "reference": "they needed a smaller setting",
+      "prediction": "they get a stir surry"
+    },
+    {
+      "session": "t15.2024.12.15",
+      "reference": "they put it out in a video",
+      "prediction": "you put it at at a vision"
+    },
+    {
+      "session": "t15.2024.12.15",
+      "reference": "especially in the winter",
+      "prediction": "solely in a get"
+    },
+    {
+      "session": "t15.2024.12.15",
+      "reference": "you like pets and things",
+      "prediction": "you why way mid a those"
+    },
+    {
+      "session": "t15.2024.12.15",
+      "reference": "like building a house or anything",
+      "prediction": "with budding an saul anything"
+    },
+    {
+      "session": "t15.2024.12.15",
+      "reference": "take a lot of chances",
+      "prediction": "hope a get usher"
+    },
+    {
+      "session": "t15.2024.12.15",
+      "reference": "i don't think i have insurance",
+      "prediction": "i don't sing i have us"
+    },
+    {
+      "session": "t15.2024.12.15",
+      "reference": "it's up north by green bay",
+      "prediction": "it's of a botha by red bay"
+    },
+    {
+      "session": "t15.2024.12.15",
+      "reference": "i always wanted to go to school for nursing",
+      "prediction": "may ova waiting to of to so for massa"
+    },
+    {
+      "session": "t15.2024.12.15",
+      "reference": "i make a lot of my christmas presents every year",
+      "prediction": "i bake a lot of the uma essa essa you"
+    },
+    {
+      "session": "t15.2024.12.15",
+      "reference": "i think a lot of the choices are good",
+      "prediction": "i think a kind of the betcha all a"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "but i'm still going to college",
+      "prediction": "but i'm tong ong to column"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "our choir is doing this as a money making scheme",
+      "prediction": "our wire in dawn this on a water pan came"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "i don't know how familiar you are with maryland",
+      "prediction": "i don't know ow again you are with away"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "because it's her business and everything",
+      "prediction": "bum eyes or passes an is"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "you need to be very careful",
+      "prediction": "you need to by our entire"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "he's in the herman method of reading",
+      "prediction": "has in the oven among are reading"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "they require them to",
+      "prediction": "they a have to"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "from the community",
+      "prediction": "for the commit are now"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "we didn't understand the culture",
+      "prediction": "why anna another"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "not be able to be in her apartment on her own",
+      "prediction": "talk be adding to be an upping an or an or"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "regardless whether it's north dallas or whatnot",
+      "prediction": "have wallace were it's nor dollars or a to"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "you know the family",
+      "prediction": "are all the family"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "i don't care anything about that",
+      "prediction": "i don't there owning about it"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "mostly in raised beds so we could keep the deer out",
+      "prediction": "make cussing in works bad so why on of o doi an"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "a really good companion for me",
+      "prediction": "i along an among for my"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "everybody will say that he is for abortion",
+      "prediction": "abad will ache that it is for addition"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "we've got a stone from austin",
+      "prediction": "we've got a an an has"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "they are able to reduce prices",
+      "prediction": "they are had ten written ross's"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "it's second nature",
+      "prediction": "it's cutting ince now how talk to that"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "in a different fashion",
+      "prediction": "an a among as of"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "it's on the border",
+      "prediction": "most on the mortar"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "that will keep the bugs off them",
+      "prediction": "that will be of hell a"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "it is bad everywhere except for vietnam",
+      "prediction": "it is bought airway and buying time"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "you're from where",
+      "prediction": "where fi where"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "when it came to tax evasion",
+      "prediction": "when am tam to talks annette"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "i saw plenty of jokes",
+      "prediction": "a a i for le of those"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "i hadn't thought about that",
+      "prediction": "i hadn't thought about not"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "the sequence was altered for the international versions",
+      "prediction": "the ally was alder for the annul was now"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "pay the vet four hundred dollars for surgery",
+      "prediction": "my back for an is for ing that"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "food pollution",
+      "prediction": ""
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "twentieth and eighteenth",
+      "prediction": "write an an"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "it's more of a police action in itself",
+      "prediction": "it's a a a alas unsung in in an"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "let the voice of the people be heard",
+      "prediction": "the was of the beal by and a i"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "we've gone through this over and over again",
+      "prediction": "we've on lot this other and our a"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "some of the things were available at the border",
+      "prediction": "i are in i now a are i house that ul and at are"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "public broadcasting",
+      "prediction": "a day i does a thai tama ra"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "that is good that they're like that",
+      "prediction": "that is on not their lock cow"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "in the work force as well",
+      "prediction": "an the why as now and ing taking i now now a turn tell"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "i often sort of wonder how you ended up with him",
+      "prediction": "i atta wire a of a new ed up with i"
+    },
+    {
+      "session": "t15.2025.01.05",
+      "reference": "worship through music kind of things",
+      "prediction": "buffer three mose kind a nice"
+    }
+  ],
+  "sessions": {
+    "t15.2024.03.03": {
+      "metrics": {
+        "word_error_rate": 0.23809523809523808,
+        "character_error_rate": 0.22531939605110338
+      },
+      "oracle": {
+        "word_error_rate": 0.164021164021164,
+        "character_error_rate": 0.16144018583042974
+      },
+      "shuffled": {
+        "word_error_rate": 0.9365079365079365,
+        "character_error_rate": 0.8385598141695703
+      },
+      "trials": 50
+    },
+    "t15.2024.12.15": {
+      "metrics": {
+        "word_error_rate": 0.6530612244897959,
+        "character_error_rate": 0.4807692307692308
+      },
+      "oracle": {
+        "word_error_rate": 0.6326530612244898,
+        "character_error_rate": 0.46153846153846156
+      },
+      "shuffled": {
+        "word_error_rate": 1.0816326530612246,
+        "character_error_rate": 0.811965811965812
+      },
+      "trials": 15
+    },
+    "t15.2025.01.05": {
+      "metrics": {
+        "word_error_rate": 0.8247011952191236,
+        "character_error_rate": 0.5726299694189603
+      },
+      "oracle": {
+        "word_error_rate": 0.8087649402390438,
+        "character_error_rate": 0.5657492354740061
+      },
+      "shuffled": {
+        "word_error_rate": 1.2270916334661355,
+        "character_error_rate": 0.8509174311926605
+      },
+      "trials": 40
+    }
+  }
+}

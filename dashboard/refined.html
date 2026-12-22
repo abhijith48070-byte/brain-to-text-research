@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brain-to-text refinement</title>
+<style>
+body{font:16px system-ui,sans-serif;background:#101827;color:#e5edf7;max-width:960px;margin:40px auto;padding:0 20px}
+h1,h2{color:#a5d8ff} .card{background:#1d293b;border-radius:12px;padding:20px;margin:18px 0}
+table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:10px;border-bottom:1px solid #40516b}
+strong{font-size:2.5rem;color:#7ce3c4}p{line-height:1.5}small{color:#b9c8db}
+</style><h1>Brain-to-text refinement</h1>
+<div class="card"><small>Selected decoder · pooled word error</small><br>
+<strong>58.7%</strong>
+<p>105 previously evaluated recordings. Lower is better.</p></div>
+<div class="card"><h2>Session results</h2><table><tr><th>Session</th><th>Trials</th><th>Word error</th><th>Candidate oracle</th></tr>
+<tr><td>t15.2024.03.03</td><td>50</td><td>23.8%</td><td>16.4%</td></tr><tr><td>t15.2024.12.15</td><td>15</td><td>65.3%</td><td>63.3%</td></tr><tr><td>t15.2025.01.05</td><td>40</td><td>82.5%</td><td>80.9%</td></tr></table></div>
+<div class="card"><h2>Controls</h2>
+<p>Without Qwen: 63.6%</p>
+<p>Shuffled predictions: 122.5%</p>
+<p>Best candidate with reference available: 55.0%</p></div>
+<div class="card"><h2>First five examples</h2><table><tr><th>Reference</th><th>Prediction</th></tr><tr><td>they are coming outside</td><td>they are coming up</td></tr><tr><td>are you tired</td><td>are you going</td></tr><tr><td>it is right here</td><td>it is right here</td></tr><tr><td>i am not okay</td><td>i am not okay</td></tr><tr><td>my nurse is right outside</td><td>my nurse is right outside</td></tr></table></div>
+<p><small>Exploratory offline results from one participant. Settings were selected on validation blocks. Evaluation blocks were used in earlier experiments.</small></p>
+</html>

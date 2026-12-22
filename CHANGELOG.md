@@ -1,5 +1,16 @@
 # Changelog
 
+## Refined BIT and language decoding
+
+- Compared deeper fine-tuning, longer training, attempted-speech replay, beam search, word priors, trigram scoring, Qwen blends and minimum-risk selection.
+- The selected system reached 58.7% pooled word error on 105 previously evaluated trials. The 50-word task reached 23.8%.
+- Added a recorded-trial prediction command and an offline results dashboard.
+
+## Liquid-inspired temporal adapter
+
+- Compared an input-dependent temporal adapter with an equal-size state-reset control and the frozen adapted BIT baseline.
+- Both trained adapters worsened validation phoneme error. Epoch zero was selected for both. Results and reproduction commands are in the README.
+
 ## BIT encoder and Qwen reranking
 
 - Added the released BIT T15 neural encoder and phoneme readout, adapted from the MIT-licensed MAS-BIT initialization.

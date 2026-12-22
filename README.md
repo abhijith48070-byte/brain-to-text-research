@@ -268,3 +268,86 @@ python -m unittest test_bit.py
 ```
 
 Repeat evaluation and rescoring for the March and January evaluation files to regenerate all dashboard results. The language-model weight (0.3) and length bonus (2.5) were fixed for this exploratory run. Cite Zhang et al. for [BIT](https://arxiv.org/abs/2511.21740) and [MAS-BIT](https://arxiv.org/abs/2611.29457), and cite the original neural datasets.
+
+## Liquid-inspired temporal adapter experiment
+
+`liquid_transfer.py` adds a small residual layer after the frozen, fine-tuned BIT encoder. Its state decays with an input-dependent time constant. This is a simplified continuous-time-inspired recurrence, independent of Liquid AI's models. An equally sized control resets the state at every patch. Both use the same frozen phoneme head and training blocks.
+
+The baseline reached 48.76% validation phoneme error. The best trained liquid and reset adapters reached 49.48% and 48.94%, respectively. Validation selected epoch zero for both, which leaves the baseline unchanged.
+
+On 105 previously inspected evaluation trials across three sessions, the baseline word error was 86.80%. The best trained liquid adapter scored 96.10%, and the reset control scored 89.41%. Lower is better. These exploratory results do not support deploying the liquid adapter. The validation blocks were also used to select the earlier BIT checkpoint, and the evaluation blocks have been examined in prior experiments. Results come from one participant.
+
+Reports are in [results/liquid/training.json](results/liquid/training.json) and [results/liquid/test/evaluation.json](results/liquid/test/evaluation.json). The `*_trained.pt` files contain the best nonzero epochs, while `liquid.pt` and `reset.pt` contain the validation-selected models.
+
+### Reproduce the experiment
+
+After preparing the BIT checkpoint, data and adapted BIT model as above, run
+
+```sh
+python liquid_transfer.py train --base weights/bit-init.safetensors \
+  --bit-adapter results/bit/adapter.pt --data \
+  data/t15.2024.03.03_imagined_50words.mat \
+  data/t15.2024.12.15_imagined_125kwords.mat \
+  data/t15.2025.01.05_imagined_125kwords.mat --out results/liquid
+python liquid_transfer.py evaluate --base weights/bit-init.safetensors \
+  --bit-adapter results/bit/adapter.pt --adapters results/liquid --data \
+  data/t15.2024.03.03_imagined_50words_eval.mat \
+  data/t15.2024.12.15_imagined_125kwords_eval.mat \
+  data/t15.2025.01.05_imagined_125kwords_eval.mat --out results/liquid/test
+python -m unittest test_liquid.py
+```
+
+## Refined decoder results
+
+The [refinement dashboard](dashboard/refined.html) shows the selected offline decoder. The full [evaluation](results/refined_resume/evaluation.json) includes all predictions and controls.
+
+| Evaluation | Trials | Word error |
+|---|---:|---:|
+| March, 50-word task | 50 | 23.8% |
+| December, open vocabulary | 15 | 65.3% |
+| January, open vocabulary | 40 | 82.5% |
+| Pooled | 105 | 58.7% |
+
+The earlier BIT beam baseline scored 86.8% on these same trials. The refined system without Qwen scored 63.6%. The pooled figure weights sessions by reference word count. The March decoder uses a vocabulary derived from the training portion of the known 50-word task. The other sessions use the general lexicon. The results do not establish open-vocabulary performance below 50%.
+
+We compared fine-tuning depths, learning rates, training durations, attempted-speech replay, beam widths, word priors, blank biases, training-text trigrams, two Qwen sizes, model blends and minimum Bayes risk selection. The selected model fine-tunes the last three BIT layers. It combines Qwen2.5-0.5B and 1.5B scores equally and selects a sentence using expected word edit distance. Validation word error was 53.1%. The candidate oracle on the evaluation blocks was 55.0%, meaning even a perfect selector among these candidates would still make substantial errors.
+
+These are exploratory results from one participant. The evaluation blocks had been inspected in earlier experiments. Settings in this refinement were chosen on validation blocks, which were also used during earlier BIT selection. The released initialization may have seen related data. A new participant or untouched recording day would provide stronger evidence.
+
+### Run a prediction
+
+Prepare the public data and weights using the earlier setup instructions. Download both language models with `python fetch_pretrained.py --qwen --qwen-15b`. The 1.5B model adds about 3 GB of downloads. The command below reads neural features from a recorded trial without reading its transcript.
+
+```sh
+python refined_predict.py \
+  --base weights/bit-init.safetensors \
+  --adapter results/bit/adapter.pt \
+  --refined results/refined_resume/variant0.pt \
+  --search results/refined_resume/decoder_search.json \
+  --selection results/refined_resume/selection.json \
+  --model weights/qwen-0.5b --second-model weights/qwen-1.5b \
+  --data data/t15.2024.03.03_imagined_50words_eval.mat --trial 0
+```
+
+The recording must match a session with saved training calibration. This is offline decoding of a recorded speech task. It does not decode arbitrary intentions or connect to a headset.
+
+### Reproduce the neural refinement
+
+Starting from the earlier BIT adapter, run the focused training and lower-rate continuation. Other configurations and histories are in `results/refined*/training.json`.
+
+```sh
+python refine_neural.py --base weights/bit-init.safetensors \
+  --adapter results/bit/adapter.pt --focus --epochs 24 \
+  --data data/t15.2024.03.03_imagined_50words.mat \
+    data/t15.2024.12.15_imagined_125kwords.mat \
+    data/t15.2025.01.05_imagined_125kwords.mat --out results/refined_long
+python refine_neural.py --base weights/bit-init.safetensors \
+  --adapter results/bit/adapter.pt --resume results/refined_long/variant0.pt \
+  --focus --epochs 24 --data data/t15.2024.03.03_imagined_50words.mat \
+    data/t15.2024.12.15_imagined_125kwords.mat \
+    data/t15.2025.01.05_imagined_125kwords.mat --out results/refined_resume
+python -m unittest discover -p 'test_*.py'
+python export_refined_dashboard.py
+```
+
+Search and scoring commands are exposed by `python refine_decode.py --help`. Export validation logits first, run `tune`, and use `validation-decode --index 12 --wide` for the selected wider search. Score those candidates with each Qwen model, blend with `blend --weight 0.5`, then run `select`. Use the saved selection for test decoding and reporting. The included JSON files retain the search results and selected settings.

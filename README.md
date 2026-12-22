@@ -1,5 +1,7 @@
 # Inner speech to email research prototype
 
+[Changelog and model comparisons](CHANGELOG.md) · [BIT + Qwen dashboard](dashboard/bit.html) · [Transfer dashboard](dashboard/transfer.html)
+
 This project explores the first part of the goal: decode intentionally imagined speech from public implanted neural recordings, then pass decoded text to an optional email-drafting model.
 
 **It is an offline research prototype. It cannot read arbitrary thoughts or write arbitrary emails from brain signals.** The sentence experiment uses one participant, one session and a prompted 50-word vocabulary. The email step requires an optional API call and has not been validated on neural email instructions. No emails are sent.

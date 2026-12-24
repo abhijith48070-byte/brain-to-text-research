@@ -11,9 +11,8 @@ from torch import nn
 from torch.nn import functional as F
 
 from bit_transfer import (BASE_SHA, apply_adapter, load_adapter, normalize, pack, read)
-from decoder import edit
-from general_decoder import session_id
-from phoneme_decoder import BLANK, collapse, pronunciations
+from project_utils import edit, session_id
+from phoneme_lexicon import BLANK, collapse, pronunciations
 
 CUTOFF = 4
 

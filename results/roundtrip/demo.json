@@ -1,0 +1,21 @@
+{
+  "input_text": "i am groot",
+  "input_phonemes": [
+    5,
+    39,
+    1,
+    21,
+    39,
+    14,
+    27,
+    33,
+    30
+  ],
+  "synthetic_feature_shape": [
+    65,
+    512
+  ],
+  "decoded_text": "it",
+  "noise_scale": 0.1,
+  "source": "Bootstrapped training-only neural feature patches; synthetic"
+}

@@ -1,0 +1,372 @@
+[
+  {
+    "instruction": "Email my professor asking for free slots in class",
+    "expected": {
+      "action": "email",
+      "recipient": "professor",
+      "purpose": "availability",
+      "date": null,
+      "topic": "class"
+    },
+    "status": "ready"
+  },
+  {
+    "instruction": "Write an email to my advisor about availability",
+    "expected": {
+      "action": "email",
+      "recipient": "advisor",
+      "purpose": "availability",
+      "date": null,
+      "topic": null
+    },
+    "status": "ready"
+  },
+  {
+    "instruction": "Message my manager to ask for an open slot tomorrow",
+    "expected": {
+      "action": "email",
+      "recipient": "manager",
+      "purpose": "availability",
+      "date": "tomorrow",
+      "topic": null
+    },
+    "status": "ready"
+  },
+  {
+    "instruction": "Email my teacher about time slots for the lecture",
+    "expected": {
+      "action": "email",
+      "recipient": "teacher",
+      "purpose": "availability",
+      "date": null,
+      "topic": "lecture"
+    },
+    "status": "ready"
+  },
+  {
+    "instruction": "Mail my colleague to check availability on Friday",
+    "expected": {
+      "action": "email",
+      "recipient": "colleague",
+      "purpose": "availability",
+      "date": "friday",
+      "topic": null
+    },
+    "status": "ready"
+  },
+  {
+    "instruction": "Draft an email to the professor requesting an extension for the assignment until Monday",
+    "expected": {
+      "action": "email",
+      "recipient": "professor",
+      "purpose": "extension",
+      "date": "monday",
+      "topic": "assignment"
+    },
+    "status": "ready"
+  },
+  {
+    "instruction": "Email my manager for extra time on the report until Friday",
+    "expected": {
+      "action": "email",
+      "recipient": "manager",
+      "purpose": "extension",
+      "date": "friday",
+      "topic": "report"
+    },
+    "status": "ready"
+  },
+  {
+    "instruction": "Message my advisor to request an extension",
+    "expected": {
+      "action": "email",
+      "recipient": "advisor",
+      "purpose": "extension",
+      "date": null,
+      "topic": null
+    },
+    "status": "ready"
+  },
+  {
+    "instruction": "Mail the teacher about an extension for the exam",
+    "expected": {
+      "action": "email",
+      "recipient": "teacher",
+      "purpose": "extension",
+      "date": null,
+      "topic": "exam"
+    },
+    "status": "ready"
+  },
+  {
+    "instruction": "Email my colleague asking to extend the project until tomorrow",
+    "expected": {
+      "action": "email",
+      "recipient": "colleague",
+      "purpose": "extension",
+      "date": "tomorrow",
+      "topic": "project"
+    },
+    "status": "ready"
+  },
+  {
+    "instruction": "Email the professor to schedule a meeting on Tuesday",
+    "expected": {
+      "action": "email",
+      "recipient": "professor",
+      "purpose": "meeting",
+      "date": "tuesday",
+      "topic": null
+    },
+    "status": "ready"
+  },
+  {
+    "instruction": "Message my manager to arrange a meeting tomorrow",
+    "expected": {
+      "action": "email",
+      "recipient": "manager",
+      "purpose": "meeting",
+      "date": "tomorrow",
+      "topic": null
+    },
+    "status": "ready"
+  },
+  {
+    "instruction": "Write an email to my advisor about a meeting",
+    "expected": {
+      "action": "email",
+      "recipient": "advisor",
+      "purpose": "meeting",
+      "date": null,
+      "topic": null
+    },
+    "status": "ready"
+  },
+  {
+    "instruction": "Mail my colleague to schedule a call on Thursday",
+    "expected": {
+      "action": "email",
+      "recipient": "colleague",
+      "purpose": "meeting",
+      "date": "thursday",
+      "topic": null
+    },
+    "status": "ready"
+  },
+  {
+    "instruction": "Email my teacher to meet about the presentation",
+    "expected": {
+      "action": "email",
+      "recipient": "teacher",
+      "purpose": "meeting",
+      "date": null,
+      "topic": "presentation"
+    },
+    "status": "ready"
+  },
+  {
+    "instruction": "Email my manager a progress update on the project",
+    "expected": {
+      "action": "email",
+      "recipient": "manager",
+      "purpose": "update",
+      "date": null,
+      "topic": "project"
+    },
+    "status": "ready"
+  },
+  {
+    "instruction": "Message my advisor with a status report on the application",
+    "expected": {
+      "action": "email",
+      "recipient": "advisor",
+      "purpose": "update",
+      "date": null,
+      "topic": "application"
+    },
+    "status": "ready"
+  },
+  {
+    "instruction": "Write an email to my professor with an update on the report",
+    "expected": {
+      "action": "email",
+      "recipient": "professor",
+      "purpose": "update",
+      "date": null,
+      "topic": "report"
+    },
+    "status": "ready"
+  },
+  {
+    "instruction": "Mail my colleague a progress update",
+    "expected": {
+      "action": "email",
+      "recipient": "colleague",
+      "purpose": "update",
+      "date": null,
+      "topic": null
+    },
+    "status": "ready"
+  },
+  {
+    "instruction": "Email my teacher an update on the assignment",
+    "expected": {
+      "action": "email",
+      "recipient": "teacher",
+      "purpose": "update",
+      "date": null,
+      "topic": "assignment"
+    },
+    "status": "ready"
+  },
+  {
+    "instruction": "Email my professor to thank her",
+    "expected": {
+      "action": "email",
+      "recipient": "professor",
+      "purpose": "thanks",
+      "date": null,
+      "topic": null
+    },
+    "status": "ready"
+  },
+  {
+    "instruction": "Message my advisor to say thanks",
+    "expected": {
+      "action": "email",
+      "recipient": "advisor",
+      "purpose": "thanks",
+      "date": null,
+      "topic": null
+    },
+    "status": "ready"
+  },
+  {
+    "instruction": "Mail my manager to thank him for the report feedback",
+    "expected": {
+      "action": "email",
+      "recipient": "manager",
+      "purpose": "thanks",
+      "date": null,
+      "topic": "report"
+    },
+    "status": "ready"
+  },
+  {
+    "instruction": "Write an email thanking my teacher",
+    "expected": {
+      "action": "email",
+      "recipient": "teacher",
+      "purpose": "thanks",
+      "date": null,
+      "topic": null
+    },
+    "status": "ready"
+  },
+  {
+    "instruction": "Email my colleague to say thank you",
+    "expected": {
+      "action": "email",
+      "recipient": "colleague",
+      "purpose": "thanks",
+      "date": null,
+      "topic": null
+    },
+    "status": "ready"
+  },
+  {
+    "instruction": "Email my professor that I will be absent from class tomorrow",
+    "expected": {
+      "action": "email",
+      "recipient": "professor",
+      "purpose": "absence",
+      "date": "tomorrow",
+      "topic": "class"
+    },
+    "status": "ready"
+  },
+  {
+    "instruction": "Message my manager about my absence on Friday",
+    "expected": {
+      "action": "email",
+      "recipient": "manager",
+      "purpose": "absence",
+      "date": "friday",
+      "topic": null
+    },
+    "status": "ready"
+  },
+  {
+    "instruction": "Mail my teacher that I will miss class on Monday",
+    "expected": {
+      "action": "email",
+      "recipient": "teacher",
+      "purpose": "absence",
+      "date": "monday",
+      "topic": "class"
+    },
+    "status": "ready"
+  },
+  {
+    "instruction": "Email my advisor about my absence",
+    "expected": {
+      "action": "email",
+      "recipient": "advisor",
+      "purpose": "absence",
+      "date": null,
+      "topic": null
+    },
+    "status": "ready"
+  },
+  {
+    "instruction": "Write an email to my manager that I will be absent today",
+    "expected": {
+      "action": "email",
+      "recipient": "manager",
+      "purpose": "absence",
+      "date": "today",
+      "topic": null
+    },
+    "status": "ready"
+  },
+  {
+    "instruction": "email professor",
+    "expected": null,
+    "status": "clarify"
+  },
+  {
+    "instruction": "ask about free slots",
+    "expected": null,
+    "status": "clarify"
+  },
+  {
+    "instruction": "email about the project",
+    "expected": null,
+    "status": "clarify"
+  },
+  {
+    "instruction": "email professor and manager about availability",
+    "expected": null,
+    "status": "clarify"
+  },
+  {
+    "instruction": "email teacher about an extension and a meeting",
+    "expected": null,
+    "status": "clarify"
+  },
+  {
+    "instruction": "do not email my manager about the update",
+    "expected": null,
+    "status": "clarify"
+  },
+  {
+    "instruction": "the weather is nice",
+    "expected": null,
+    "status": "clarify"
+  },
+  {
+    "instruction": "email professor about the class and the exam",
+    "expected": null,
+    "status": "clarify"
+  }
+]

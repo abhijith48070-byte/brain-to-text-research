@@ -9,3 +9,4 @@ data/
 .env
 *.log
 weights/
+results/roundtrip/catalog.pt

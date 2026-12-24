@@ -18,9 +18,8 @@ from torch import nn
 from torch.nn.utils.rnn import pad_sequence
 from safetensors import safe_open
 from bit_encoder import NeuralEncoder
-from decoder import matlab_string, edit, metrics
-from general_decoder import normalize_text, session_id
-from phoneme_decoder import (PHONES, BOUND, BLANK, pronunciations, encode,
+from project_utils import matlab_string, edit, metrics, normalize_text, session_id
+from phoneme_lexicon import (PHONES, BOUND, BLANK, pronunciations, encode,
                              collapse, build_trie, lexicon_decode)
 
 BASE_SHA="0bdc7d5b64ea50cd5a20ed677696167c12a46a6ddb5b897787e78e9a28ae07a7"

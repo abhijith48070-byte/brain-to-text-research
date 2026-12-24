@@ -1,0 +1,247 @@
+{
+  "summary": {
+    "0": {
+      "symbol": "AA",
+      "patches": 121,
+      "trials": 117,
+      "median_duration_patches": 1.0
+    },
+    "1": {
+      "symbol": "AE",
+      "patches": 180,
+      "trials": 173,
+      "median_duration_patches": 1.0
+    },
+    "2": {
+      "symbol": "AH",
+      "patches": 400,
+      "trials": 340,
+      "median_duration_patches": 1.0
+    },
+    "3": {
+      "symbol": "AO",
+      "patches": 46,
+      "trials": 46,
+      "median_duration_patches": 1.0
+    },
+    "4": {
+      "symbol": "AW",
+      "patches": 40,
+      "trials": 37,
+      "median_duration_patches": 1.0
+    },
+    "5": {
+      "symbol": "AY",
+      "patches": 235,
+      "trials": 229,
+      "median_duration_patches": 1.0
+    },
+    "6": {
+      "symbol": "B",
+      "patches": 87,
+      "trials": 73,
+      "median_duration_patches": 1.0
+    },
+    "7": {
+      "symbol": "CH",
+      "patches": 15,
+      "trials": 15,
+      "median_duration_patches": 1.0
+    },
+    "8": {
+      "symbol": "D",
+      "patches": 208,
+      "trials": 181,
+      "median_duration_patches": 1.0
+    },
+    "9": {
+      "symbol": "DH",
+      "patches": 149,
+      "trials": 133,
+      "median_duration_patches": 1.0
+    },
+    "10": {
+      "symbol": "EH",
+      "patches": 106,
+      "trials": 104,
+      "median_duration_patches": 1.0
+    },
+    "11": {
+      "symbol": "ER",
+      "patches": 87,
+      "trials": 80,
+      "median_duration_patches": 1.0
+    },
+    "12": {
+      "symbol": "EY",
+      "patches": 88,
+      "trials": 85,
+      "median_duration_patches": 1.0
+    },
+    "13": {
+      "symbol": "F",
+      "patches": 87,
+      "trials": 79,
+      "median_duration_patches": 1.0
+    },
+    "14": {
+      "symbol": "G",
+      "patches": 76,
+      "trials": 69,
+      "median_duration_patches": 1.0
+    },
+    "15": {
+      "symbol": "HH",
+      "patches": 155,
+      "trials": 128,
+      "median_duration_patches": 1.0
+    },
+    "16": {
+      "symbol": "IH",
+      "patches": 314,
+      "trials": 280,
+      "median_duration_patches": 1.0
+    },
+    "17": {
+      "symbol": "IY",
+      "patches": 225,
+      "trials": 194,
+      "median_duration_patches": 1.0
+    },
+    "18": {
+      "symbol": "JH",
+      "patches": 15,
+      "trials": 13,
+      "median_duration_patches": 1.0
+    },
+    "19": {
+      "symbol": "K",
+      "patches": 220,
+      "trials": 165,
+      "median_duration_patches": 1.0
+    },
+    "20": {
+      "symbol": "L",
+      "patches": 279,
+      "trials": 205,
+      "median_duration_patches": 1.0
+    },
+    "21": {
+      "symbol": "M",
+      "patches": 243,
+      "trials": 180,
+      "median_duration_patches": 1.0
+    },
+    "22": {
+      "symbol": "N",
+      "patches": 307,
+      "trials": 271,
+      "median_duration_patches": 1.0
+    },
+    "23": {
+      "symbol": "NG",
+      "patches": 127,
+      "trials": 73,
+      "median_duration_patches": 2.0
+    },
+    "24": {
+      "symbol": "OW",
+      "patches": 106,
+      "trials": 106,
+      "median_duration_patches": 1.0
+    },
+    "25": {
+      "symbol": "OY",
+      "patches": 14,
+      "trials": 14,
+      "median_duration_patches": 1.0
+    },
+    "26": {
+      "symbol": "P",
+      "patches": 106,
+      "trials": 84,
+      "median_duration_patches": 1.0
+    },
+    "27": {
+      "symbol": "R",
+      "patches": 272,
+      "trials": 202,
+      "median_duration_patches": 1.0
+    },
+    "28": {
+      "symbol": "S",
+      "patches": 253,
+      "trials": 189,
+      "median_duration_patches": 1.0
+    },
+    "29": {
+      "symbol": "SH",
+      "patches": 17,
+      "trials": 16,
+      "median_duration_patches": 1.0
+    },
+    "30": {
+      "symbol": "T",
+      "patches": 508,
+      "trials": 385,
+      "median_duration_patches": 1.0
+    },
+    "31": {
+      "symbol": "TH",
+      "patches": 44,
+      "trials": 31,
+      "median_duration_patches": 1.0
+    },
+    "32": {
+      "symbol": "UH",
+      "patches": 35,
+      "trials": 35,
+      "median_duration_patches": 1.0
+    },
+    "33": {
+      "symbol": "UW",
+      "patches": 181,
+      "trials": 171,
+      "median_duration_patches": 1.0
+    },
+    "34": {
+      "symbol": "V",
+      "patches": 121,
+      "trials": 94,
+      "median_duration_patches": 1.0
+    },
+    "35": {
+      "symbol": "W",
+      "patches": 93,
+      "trials": 92,
+      "median_duration_patches": 1.0
+    },
+    "36": {
+      "symbol": "Y",
+      "patches": 116,
+      "trials": 97,
+      "median_duration_patches": 1.0
+    },
+    "37": {
+      "symbol": "Z",
+      "patches": 209,
+      "trials": 150,
+      "median_duration_patches": 1.0
+    },
+    "38": {
+      "symbol": "ZH",
+      "patches": 12,
+      "trials": 11,
+      "median_duration_patches": 1.0
+    },
+    "39": {
+      "symbol": "BOUNDARY",
+      "patches": 2122,
+      "trials": 1288,
+      "median_duration_patches": 2.0
+    }
+  },
+  "training_trials": 290,
+  "skipped": 0,
+  "alignment": "Viterbi pseudo-alignment from this adapted BIT/CTC model"
+}

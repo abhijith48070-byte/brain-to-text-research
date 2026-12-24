@@ -1,8 +1,8 @@
-"""Configurable phoneme lexicon beam search, adapted from phoneme_decoder."""
+"""Configurable phone-lexicon beam search for the adapted BIT model."""
 import numpy as np
 from functools import lru_cache
 from wordfreq import zipf_frequency, top_n_list
-from phoneme_decoder import BOUND, BLANK
+from phoneme_lexicon import BOUND, BLANK
 
 def tuned_decode(logp, trie, words, pairs, beam_size=48, top_k=8, nbest=8, prior_weight=.25, word_bonus=0., counts=None, trigram_weight=0.):
     neg=-float("inf")

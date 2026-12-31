@@ -1,20 +1,11 @@
 .venv/
-venv/
 __pycache__/
 *.py[cod]
-.DS_Store
-.env
-*.egg-info/
-.pytest_cache/
-.mypy_cache/
-# Downloaded datasets and transient signal data
-data/
-datasets/
-*.edf
-*.gdf
-*.fif
 *.npz
-# Local runtime output
-artifacts/
-logs/
-# Keep intentional pretrained/result artifacts already tracked in Brain-to-Text
+*.pt
+*.pth
+*.safetensors
+weights/
+data/
+results/*.json
+*.egg-info/

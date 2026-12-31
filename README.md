@@ -1,131 +1,547 @@
-# NeuroBridge
+NeuroBridge
 
-**A research programme and software workspace for neural-to-semantic-to-intent interaction.**
+Towards Neural-to-Semantic Intelligence and Brain–AI Interaction
 
-The long-term goal is a brain-to-AI interface that uses neural activity to infer a person's intended meaning, represents that information in a form AI systems can use, and supports the creation or execution of useful outputs. This repository is a first research scaffold toward that goal—not a claim that arbitrary thoughts or imagined scenes can currently be decoded.
+NeuroBridge is an open research and engineering programme exploring how neural activity can be transformed into meaningful representations that AI systems can understand, reason about, and use.
 
-## One workspace, three connected parts
+The long-term vision is to develop a brain-to-AI interface that connects neural signals with semantic representations, reconstructs user intent under uncertainty, and enables more natural interaction between humans and intelligent systems.
 
-```text
-Brain-to-Text (upstream neural speech decoder)
-        │  neural recordings → decoded speech / model outputs
-        ▼
-Neural-to-Semantic Alignment (new research module)
-        │  paired neural and semantic embeddings
-        ▼
-IntentCore (existing safe intent and action engine)
-        │  calibrated concept probabilities → act / ask / abstain
-        ▼
-Draft-level generative tools (email / game / reservation)
-```
+Rather than treating neural decoding as an isolated prediction problem, NeuroBridge investigates a broader pipeline:
 
-### Included
+Neural Activity → Representation Learning → Semantic Alignment → Intent Reconstruction → AI Interaction
 
-- `intentcore/`: your existing IntentCore implementation, preserved.
-- `bridge/`: your existing CSP + logistic-regression motor-imagery feasibility bridge, preserved.
-- `tests/`: existing IntentCore tests plus new alignment interface tests.
-- `neurobridge/alignment/`: new paired-embedding alignment experiment, with a ridge baseline, contrastive projector, and group-held-out retrieval metrics.
-- `neurobridge/adapters/`: strict adapter for calibrated per-slot decoder probabilities into IntentCore.
-- `docs/`: research plan, reproducibility checklist, and lab outreach brief where available.
-- `brain-to-text-research/`: the actual source snapshot you uploaded from your public Brain-to-Text repository, included directly in this workspace.
+The project is an evolving research framework. Its components have different levels of experimental maturity, and the complete neural-to-AI pipeline has not yet been demonstrated.
 
-## Important scientific boundary
+⸻
 
-Your Brain-to-Text GitHub README reports an exploratory one-participant implanted-cortex imagined-speech experiment. It reports 43.2% WER on 50 held-out March examples for real recordings. The same README explicitly says synthetic feature-patch round trips are not brain activity and do not demonstrate imagined-word decoding. The existing recordings are implanted-cortex recordings, not consumer EEG. Treat all reported metrics as repository-reported until independently reproduced.
+1. Research Vision
 
-IntentCore currently has simulated/manual/replay inputs; its README explicitly says it does not contain a real EEG/implant decoder. Its 101 unit tests establish software behavior, not neural decoding performance. The `bridge/` motor-imagery work is a separate EEG feasibility experiment and must not be represented as semantic or imagery decoding.
+Human communication involves more than converting neural activity into words.
 
-## Quick start
+Meaning, context, intention, uncertainty, and the desired outcome all influence how people communicate.
 
-```bash
-python -m venv .venv
-source .venv/bin/activate
-python -m pip install -e .
-python -m unittest discover -s tests -t .
+NeuroBridge explores whether neural representations can be connected to semantic representations and subsequently used to reconstruct higher-level intent.
 
-# Existing IntentCore demo (typed input, not neural decoding)
-python -m intentcore demo --concept task=email --concept recipient=professor --concept purpose=thanks
+The central research direction is to investigate three interconnected problems:
 
-# Existing simulated decoder demonstration (simulation only)
-python -m intentcore demo --concept task=game --concept players=two --concept theme=adventure --margin 4
-```
+1. Neural Representation: How can useful representations be extracted from neural recordings?
+2. Semantic Alignment: Can neural representations be mapped into a semantic space that preserves meaningful information?
+3. Intent Reconstruction: Can semantic information support reliable, uncertainty-aware interaction with AI systems?
 
-## Neural-to-semantic alignment experiment
+The ultimate objective is to investigate interfaces in which users can communicate with AI systems through neural information rather than relying exclusively on conventional input methods.
 
-The new experiment expects paired embeddings from the same trials:
+This remains a long-term research objective, not an established capability of the current implementation.
 
-- `neural`: `(N, Dn)` neural representations exported from a neural encoder.
-- `semantic`: `(N, Ds)` semantic embeddings computed from the paired stimulus/transcript using a documented frozen text encoder.
-- `groups`: `(N,)` session or participant-session identifiers.
-- `pair_ids`: `(N,)` stable pair identifiers.
+⸻
 
-Create an `.npz` with those four arrays. The neural and semantic rows must correspond to the same trial. Do not use synthetic neural features or model-generated text as if they were observed brain data.
+2. System Architecture
 
-Run:
+NeuroBridge is organised around three connected components.
 
-```bash
+              NEURAL RECORDINGS
+                     |
+                     v
+             BRAIN-TO-TEXT
+          Neural Speech Decoding
+                     |
+                     v
+           NEURAL REPRESENTATIONS
+                     |
+                     v
+        NEURAL-SEMANTIC ALIGNMENT
+          Representation Mapping
+                     |
+                     v
+          SEMANTIC REPRESENTATIONS
+                     |
+                     v
+                INTENTCORE
+          Intent Reconstruction
+                     |
+                     v
+           UNCERTAINTY GATE
+             Act / Ask / Abstain
+                     |
+                     v
+              AI INTERACTION
+          Drafts and Useful Outputs
+
+Component A — Brain-to-Text
+
+The existing Brain-to-Text research work explores neural speech decoding using implanted-cortex recordings.
+
+Its exploratory imagined-speech experiment investigates the relationship between neural activity, phoneme predictions, and language reconstruction.
+
+The upstream project README reports:
+
+* A one-participant implanted-cortex experiment.
+* A reported word error rate of 43.2% on 50 held-out March examples.
+* Synthetic feature-patch experiments used for pipeline testing.
+
+These are repository-reported results and have not been independently reproduced as part of NeuroBridge.
+
+Synthetic feature patches are not actual brain recordings and do not demonstrate imagined-word decoding.
+
+The recordings are from implanted cortex, not consumer EEG.
+
+Role in NeuroBridge: Provide a potential source of neural representations for subsequent alignment experiments.
+
+Component B — Neural-to-Semantic Alignment
+
+This is the central new research direction within NeuroBridge.
+
+The objective is to investigate whether representations extracted from neural recordings can be mapped into a semantic embedding space.
+
+The current implementation provides:
+
+* Paired neural and semantic embedding inputs.
+* Ridge regression as a baseline.
+* A symmetric contrastive neural projector.
+* Group-held-out evaluation.
+* Paired retrieval metrics.
+* Train-only preprocessing.
+* Validation-based model selection.
+* Test-set separation to reduce evaluation leakage.
+
+The experiment requires four corresponding data arrays:
+
+Input	Description
+neural	Neural representations with shape (N, Dn)
+semantic	Semantic embeddings with shape (N, Ds)
+groups	Session or participant-session identifiers
+pair_ids	Stable identifiers connecting corresponding observations
+
+Each neural representation must correspond to its paired semantic observation.
+
+The current repository does not include a real paired neural-semantic dataset. Consequently, the implementation is an experimental framework rather than evidence of successful neural-semantic decoding.
+
+Component C — IntentCore
+
+IntentCore is the intent reconstruction and interaction layer.
+
+It provides a structured pipeline for converting observations into possible actions while accounting for uncertainty and execution policies.
+
+Its architecture includes:
+
+Concept Source
+      |
+      v
+Observation
+      |
+      v
+Intent Reconstruction
+      |
+      v
+Action Gate
+      |
+      +------ Act
+      |
+      +------ Ask
+      |
+      +------ Abstain
+      |
+      v
+AI Planner
+      |
+      v
+Policy Engine
+      |
+      v
+Execution Tools
+      |
+      v
+Audit Log
+
+IntentCore currently supports manual, simulated, and replayed inputs.
+
+It does not contain a live EEG or implanted-neural decoder.
+
+The system uses a closed concept vocabulary and requires calibrated probabilities for downstream observations.
+
+An embedding similarity score alone is not a calibrated probability.
+
+The existing adapter therefore checks calibration metadata before accepting decoder outputs.
+
+Safety principle: Uncertain neural interpretations must not independently authorise consequential actions.
+
+Sending emails, spending money, making reservations, or performing other consequential operations must require appropriate confirmation.
+
+⸻
+
+3. Research Questions
+
+NeuroBridge is guided by the following research questions.
+
+RQ1 — Neural Representation Learning
+
+Can useful neural representations be extracted from recordings while preserving information relevant to a person’s intended communication?
+
+RQ2 — Neural-Semantic Alignment
+
+Can neural representations be mapped into a semantic embedding space that preserves meaningful information about paired stimuli or linguistic content?
+
+RQ3 — Cross-Session Generalisation
+
+Can an alignment model trained on one recording session generalise to previously unseen sessions or participants?
+
+RQ4 — Uncertainty-Aware Intent Reconstruction
+
+Can calibrated semantic or concept-level estimates support reliable intent reconstruction while allowing the system to ask for clarification or abstain when uncertain?
+
+RQ5 — Context-Aware AI Interaction
+
+Can reconstructed intent be used to support useful AI interactions without allowing uncertain neural predictions to trigger consequential actions?
+
+These questions form a progressive research programme. They are not claims that the corresponding capabilities have already been achieved.
+
+⸻
+
+4. Current Research and Engineering Status
+
+Component	Current status
+Brain-to-Text	Existing exploratory research source included
+IntentCore	Existing software implementation integrated
+Motor-imagery bridge	CSP and logistic-regression feasibility implementation
+Neural-semantic alignment	Training and evaluation scaffold implemented
+Ridge baseline	Implemented
+Contrastive neural projector	Implemented
+Group-held-out retrieval evaluation	Implemented
+IntentCore decoder adapter	Implemented with calibration checks
+Real paired neural-semantic dataset	Not yet integrated
+Real calibrated semantic decoder	Not yet implemented
+Live neural-to-AI interaction	Not yet implemented
+
+The repository includes software components and experimental infrastructure, but the complete system remains a research objective.
+
+⸻
+
+5. Experimental Methodology
+
+The initial alignment study is intended to investigate representation mapping using trial-aligned neural recordings and known stimuli or transcripts.
+
+Proposed experimental pipeline
+
+1. Obtain neural recordings associated with known experimental trials.
+2. Extract neural representations using a documented neural encoder.
+3. Generate semantic embeddings from the corresponding stimuli or transcripts using a documented frozen text encoder.
+4. Match neural and semantic observations using stable trial identifiers.
+5. Divide observations into training, validation, and held-out test groups.
+6. Train a ridge regression baseline.
+7. Train the contrastive neural projector.
+8. Compare retrieval performance on held-out groups.
+9. Investigate cross-session and cross-participant generalisation.
+
+Evaluation considerations
+
+The experiment should report:
+
+* Dataset and recording modality.
+* Participant and session information.
+* Neural encoder and semantic encoder.
+* Preprocessing methodology.
+* Training and validation configuration.
+* Held-out evaluation metrics.
+* Baseline comparisons.
+* Retrieval performance.
+* Statistical uncertainty.
+* Limitations and potential sources of leakage.
+
+Preprocessing must be fitted using training data only.
+
+The test group must not be used for hyperparameter selection.
+
+For multi-participant experiments, participant-level separation should be considered in addition to session-level separation.
+
+Running the alignment experiment
+
+Prepare an .npz file containing:
+
+neural
+semantic
+groups
+pair_ids
+
+Then execute:
+
 python -m neurobridge.alignment.train \
   --data data/paired_embeddings.npz \
   --validation-group participant_session_02 \
   --test-group participant_session_03 \
   --epochs 100 \
   --out results/alignment_report.json
-```
 
-The script fits preprocessing on training groups only, compares a ridge regression baseline with a symmetric contrastive neural projector, selects no hyperparameters on the test group, and reports paired retrieval metrics. The held-out test group should be evaluated once after choices are frozen. For a multi-participant study, hold out participants as well as sessions.
+The command runs the implemented alignment experiment and generates a report.
 
-This is an experiment runner, not a result. No neural-semantic dataset is bundled, so no scientific performance claim is made by this repository.
+It does not establish scientific validity by itself. Meaningful conclusions require appropriate real-world data, experimental controls, and reproducible evaluation.
 
-## Connecting Brain-to-Text
+⸻
 
-The uploaded Brain-to-Text source is included locally under `brain-to-text-research/`; no Git submodule download is needed.
+6. Connecting Brain-to-Text with NeuroBridge
 
-The Brain-to-Text model uses a neural encoder whose forward pass returns encoded temporal tokens. The next integration task is to export a documented pooled representation per trial from that encoder, keeping the same split boundaries as the existing decoder evaluation. Pair it with the corresponding prompted reference/transcript embedding. Do not use test references to fit the alignment model or select its hyperparameters.
+The Brain-to-Text source snapshot is included under:
 
-See `docs/BRAIN_TO_TEXT_ALIGNMENT_INTEGRATION.md` for the exact data contract and extraction plan.
+brain-to-text-research/
 
-## Connecting aligned outputs to IntentCore
+The intended integration involves extracting representations from the neural encoder and pairing them with the corresponding experimental stimuli or transcripts.
 
-IntentCore requires calibrated probabilities over its closed concept vocabulary. An embedding similarity score is **not** a calibrated class probability. The adapter therefore refuses uncalibrated outputs and requires `calibrated: true`, a session ID, and a calibration ID. A real task/slot classifier and session-specific calibration experiment must be completed before passing outputs to IntentCore.
+The integration must preserve the original experimental split boundaries.
 
-Example contract: `examples/decoder_output.schema.json`.
+In particular:
 
-```python
-from intentcore.vocab import default_vocabulary
-from neurobridge.adapters.intentcore_json import observation_from_calibrated_json
+* Neural and semantic observations must correspond to the same trials.
+* Test references must not be used for training.
+* Test data must not influence model selection.
+* Synthetic neural features must not be represented as observed neural activity.
+* Representation extraction must be documented and reproducible.
 
-obs = observation_from_calibrated_json("decoder_output.json", default_vocabulary())
-```
+The integration plan is documented in:
 
-IntentCore's existing action gate should remain fail-closed. A decoded signal must never confirm sending an email, spending money, booking, or another consequential action. The current tools are draft-level only.
+docs/BRAIN_TO_TEXT_ALIGNMENT_INTEGRATION.md
 
-## Research question
+⸻
 
-Can neural representations from a participant/session be mapped into a semantic embedding space in a way that generalises to held-out recording sessions, and can calibrated downstream concept estimates support context-aware, uncertainty-aware intent reconstruction?
+7. Motor-Imagery Research Bridge
 
-The first study should focus on a dataset with trial-aligned neural recordings and known prompted stimuli/transcripts. This tests representation alignment under constrained labels; it does not test unrestricted private thought decoding. A later study can investigate visual imagery or richer semantic content using a dataset designed for those questions.
+NeuroBridge also includes a separate motor-imagery feasibility implementation under:
 
-## Current status
+bridge/
 
-| Component | Status |
-|---|---|
-| IntentCore software core | Included; existing tests retained |
-| Motor-imagery bridge | Included; no claim of semantic decoding |
-| Brain-to-Text | Uploaded source snapshot included; not automatically synced with GitHub |
-| Neural-to-semantic training/evaluation code | Implemented as experiment scaffold; requires real paired embeddings |
-| Decoder-to-IntentCore adapter | Implemented with calibration checks; requires a real calibrated decoder |
-| End-to-end live neural-to-AI system | Not yet implemented |
+It uses Common Spatial Patterns (CSP) and logistic regression for motor-imagery classification.
 
-## Provenance
+This component provides a separate investigation into neural signal processing and classification.
 
-The IntentCore source is included from the user's uploaded `intentcore.zip` and retains its MIT license. Brain-to-Text remains in its upstream repository and has its own dependency, data, model and licensing requirements. Check all upstream licenses before redistributing any weights or dataset files.
+Motor-imagery classification is not equivalent to semantic decoding, imagined speech recognition, or unrestricted thought interpretation.
 
-## Run the NeuroBridge MVP interface
+Its results should therefore be evaluated and reported independently.
 
-This workspace includes a local browser interface that exercises the existing IntentCore pipeline. It currently accepts manually selected concepts and generates local email/game/reservation drafts. It does **not** connect to a live neural decoder.
+⸻
 
-```bash
+8. Safety and Responsible Research
+
+NeuroBridge is intended to investigate human-centred neural interaction.
+
+The project follows several important principles:
+
+Uncertainty must be represented.
+
+Neural predictions are estimates, not direct access to a person’s thoughts.
+
+Calibration matters.
+
+Similarity scores and uncalibrated model outputs must not be treated as reliable probabilities.
+
+Consequential actions require confirmation.
+
+A neural prediction should not independently authorise financial transactions, bookings, communications, or other consequential operations.
+
+Evaluation must be reproducible.
+
+Data splits, preprocessing, model selection, and evaluation procedures must be documented.
+
+Scientific limitations must be disclosed.
+
+Results from implanted neural recordings, scalp EEG, motor-imagery experiments, and simulated data must not be treated as interchangeable.
+
+⸻
+
+9. Repository Structure
+
+brain-to-text-research/
+│
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   └── workflows/
+│
+├── bridge/
+│   └── Motor-imagery feasibility implementation
+│
+├── intentcore/
+│   └── Intent reconstruction and action engine
+│
+├── neurobridge/
+│   ├── adapters/
+│   │   └── IntentCore integration
+│   │
+│   └── alignment/
+│       └── Neural-semantic alignment experiments
+│
+├── brain-to-text-research/
+│   └── Brain-to-Text source snapshot
+│
+├── docs/
+│   ├── BRAIN_TO_TEXT_ALIGNMENT_INTEGRATION.md
+│   ├── DATASETS_AND_MODELS.md
+│   ├── EXPERIMENT_PROTOCOL.md
+│   ├── REPRODUCIBILITY_CHECKLIST.md
+│   ├── RESEARCH_PLAN.md
+│   └── RESEARCH_POSITIONING.md
+│
+├── examples/
+│
+├── tests/
+│
+├── neural_lab.py
+├── run_neural_lab.sh
+├── run_neurobridge.py
+├── webapp.py
+│
+├── pyproject.toml
+├── requirements-alignment.txt
+├── requirements-bridge.txt
+└── requirements-neural-lab.txt
+
+⸻
+
+10. Installation and Quick Start
+
+Requirements
+
+* Python 3.10 or later.
+* A compatible environment for the selected dependencies.
+* Additional dependencies for individual research components.
+
+Create an environment
+
+python -m venv .venv
+source .venv/bin/activate
+
+Install the project
+
+python -m pip install --upgrade pip
+python -m pip install -e .
+
+Run the tests
+
+python -m unittest discover -s tests -t .
+
+Run the IntentCore demonstration
+
+python -m intentcore demo \
+  --concept task=email \
+  --concept recipient=professor \
+  --concept purpose=thanks
+
+This demonstration uses typed concepts. It does not involve neural decoding.
+
+Run the local NeuroBridge interface
+
 python run_neurobridge.py
-```
 
-Open `http://127.0.0.1:8765` in your browser. Generated files are written to `artifacts/`; audit events are written to `logs/neurobridge.jsonl`. The server binds to localhost only and does not send emails or make bookings.
+Open:
+
+http://127.0.0.1:8765
+
+The local interface allows users to select concepts and generate draft-level outputs.
+
+It currently does not connect to a live neural decoder, send emails, or make reservations.
+
+⸻
+
+11. Opportunities for Research Collaboration
+
+NeuroBridge is an evolving research programme, and feedback from researchers working in neuroscience, machine learning, and brain-computer interfaces is particularly valuable.
+
+Areas where research discussion and contributions would be useful include:
+
+* Neural representation learning.
+* Neural-semantic alignment methods.
+* Cross-session and cross-participant generalisation.
+* Trial-aligned neural and semantic datasets.
+* Neural decoding evaluation methodologies.
+* Representation learning and contrastive objectives.
+* Probability calibration and uncertainty estimation.
+* Safe interfaces between neural decoding and AI systems.
+
+Researchers interested in reviewing the methodology, discussing experimental design, or suggesting suitable datasets are welcome to explore the repository.
+
+⸻
+
+12. Roadmap
+
+Stage 1 — Research Infrastructure
+
+* Integrate existing IntentCore implementation.
+* Include Brain-to-Text source snapshot.
+* Add neural-semantic alignment scaffold.
+* Implement ridge regression baseline.
+* Implement contrastive alignment model.
+* Add group-held-out evaluation infrastructure.
+* Add decoder adapter with calibration checks.
+* Add software tests and CI workflow.
+
+Stage 2 — Experimental Validation
+
+* Identify an appropriate paired neural-semantic dataset.
+* Extract documented neural representations.
+* Generate corresponding semantic embeddings.
+* Run baseline alignment experiments.
+* Evaluate cross-session generalisation.
+* Investigate cross-participant generalisation.
+* Publish reproducible experimental results.
+
+Stage 3 — Intent Reconstruction
+
+* Develop a real concept-level decoder.
+* Investigate session-specific calibration.
+* Evaluate uncertainty and abstention.
+* Connect validated decoder outputs to IntentCore.
+
+Stage 4 — Advanced Brain–AI Interaction
+
+* Investigate richer semantic representations.
+* Explore context-aware intent reconstruction.
+* Evaluate interactive neural-to-AI workflows.
+* Investigate safe, confirmation-based AI actions.
+
+⸻
+
+13. Scientific Limitations
+
+NeuroBridge does not currently decode arbitrary thoughts, unrestricted imagined scenes, or general human intentions directly from neural activity.
+
+The current components have distinct limitations:
+
+* Brain-to-Text is an exploratory implanted-cortex research implementation.
+* The motor-imagery bridge is a separate EEG classification experiment.
+* The alignment framework requires real paired neural-semantic observations.
+* IntentCore currently accepts manual, simulated, and replayed inputs.
+* The decoder adapter requires calibrated concept probabilities.
+* The complete live neural-to-AI pipeline has not been implemented or experimentally validated.
+
+These limitations are central to interpreting the project correctly.
+
+⸻
+
+14. Citation and Licensing
+
+NeuroBridge combines original project code with third-party research software and external data or model interfaces.
+
+The root repository includes an MIT licence for applicable original project code.
+
+Individual components, external datasets, pretrained weights, and upstream implementations may have separate licensing and attribution requirements.
+
+Please consult:
+
+LICENSE
+CITATION.cff
+THIRD_PARTY_NOTICES.md
+
+The Brain-to-Text source and other upstream components should be cited and used according to their respective requirements.
+
+⸻
+
+15. The Long-Term Goal
+
+The long-term direction of NeuroBridge is to investigate a different way for humans to interact with intelligent systems.
+
+Instead of limiting interaction to conventional keyboards, screens, and spoken commands, the research explores whether neural representations can eventually provide a meaningful interface between human cognition and AI systems.
+
+Achieving this requires progress in neural decoding, representation learning, semantic alignment, uncertainty modelling, and responsible AI interaction.
+
+NeuroBridge is an attempt to bring these research directions together into one coherent, testable framework.
+
+⸻
+
+Repository: brain-to-text-research
+
+Research direction: Neural Representation Learning · Neural-Semantic Alignment · Intent Reconstruction · Brain–AI Interaction

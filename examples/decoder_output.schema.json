@@ -1,0 +1,11 @@
+{
+  "source": "neural_decoder",
+  "calibrated": true,
+  "session_id": "participant-session-identifier",
+  "calibration_id": "calibration-protocol-version",
+  "slots": {
+    "task": {"email": 0.75, "game": 0.15, "reservation": 0.10},
+    "recipient": {"boss": 0.80, "professor": 0.10, "friend": 0.05, "family": 0.05},
+    "purpose": {"leave": 0.70, "extension": 0.15, "meeting": 0.05, "thanks": 0.05, "apology": 0.05}
+  }
+}

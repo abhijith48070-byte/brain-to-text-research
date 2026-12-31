@@ -1,63 +1,157 @@
-# Imagined speech to email prototype
+# NeuroBridge
 
-This repository has one research path: recorded neural features → phoneme decoder → text, plus a small offline email drafting demo. The round-trip experiment also starts with typed text, maps it to phonemes, bootstraps recording-derived feature patches, and runs those patches through the same decoder.
+**Research workspace investigating robust neural representations for constrained, context-aware brain-to-AI interaction.**
 
-**The generated feature patches are synthetic samples from recorded training data. They are not brain activity and do not show that imagined words can be decoded.** The catalog labels come from pseudo-alignments made by the same model. On 50 held-out March examples, real recordings had 43.2% word error, synthetic round trips 90.7%, and shuffled-phone controls 96.5%; no synthetic sentence was exact. This is an exploratory one-participant result.
+**Primary near-term question:** can trial-level neural representations be aligned with paired semantic or task representations and retain retrieval performance on held-out recording sessions and stimuli?
 
-## Run the round trip
+NeuroBridge combines exploratory neural decoding, an EEG motor-imagery experiment, a neural-to-semantic alignment scaffold, and IntentCore, a downstream intent/action prototype. The long-term goal is to investigate how validated information represented in neural activity could support useful AI interactions. The alignment module has not yet been evaluated on a real paired neural–semantic dataset; no neural-semantic performance result is claimed.
 
-Use Python with the packages in `requirements.txt`. Download the public T15 recordings and BIT initialization:
+> **Scientific scope:** This repository is research software, not a general-purpose thought reader. The included EEG experiment classifies four prompted motor-imagery tasks. The Brain-to-Text work is an exploratory imagined-speech decoder based on implanted-cortex recordings. Neither establishes reliable decoding of arbitrary thoughts or imagined scenes. Synthetic signals and feature patches are testing tools, not evidence of neural decoding.
 
-```sh
-python -m venv .venv
+## Research focus and evidence status
+
+The first tractable study is constrained neural-to-semantic retrieval under held-out-session and held-out-stimulus evaluation. The protocol, hypotheses, leakage controls and current implementation omissions are documented in `docs/EXPERIMENT_PROTOCOL.md`. The research positioning and claim boundaries are in `docs/RESEARCH_POSITIONING.md`.
+
+Current evidence is deliberately separated by modality and task: implanted-cortex speech decoding is not scalp EEG; prompted motor imagery is not semantic decoding; synthetic patches are not neural data; and the IntentCore software tests do not validate neural decoding.
+
+## Architecture
+
+```text
+Human neural recordings / public datasets
+                 |
+                 v
+        Signal preprocessing
+                 |
+                 v
+       Neural representation
+          /           \
+         v             v
+ Brain-to-Text     EEG motor imagery
+ imagined speech   CSP + classifier
+         \             /
+          v           v
+      Neural-to-semantic alignment
+                 |
+                 v
+       Calibrated intent estimates
+                 |
+                 v
+             IntentCore
+       (act / ask / abstain)
+                 |
+                 v
+       Generative AI / draft tools
+```
+
+The modules are not yet a single end-to-end live BCI. Their current capabilities and boundaries are described below.
+
+## Repository contents
+
+### 1. Brain-to-Text research (existing source)
+
+The original Brain-to-Text repository source is included at the repository root. It contains the neural speech encoder/decoder experiments, phoneme reconstruction and lexicon components, refinement/evaluation scripts, email demonstration, fixtures, and previously generated result artifacts.
+
+Key entry points include `bit_encoder.py`, `bit_transfer.py`, `phoneme_roundtrip.py`, `refine_decode.py`, `refine_neural.py`, `fetch_data.py`, and `email_pipeline.py`. The original project description is preserved in `docs/BRAIN_TO_TEXT_ORIGINAL_README.md`.
+
+The original dependency list is preserved as `requirements-brain-to-text.txt`. Follow the upstream dataset/model instructions and licensing requirements before downloading or using external data and pretrained models.
+
+### 2. Public EEG Neural Lab
+
+`neural_lab.py` and `run_neural_lab.sh` provide a Streamlit experiment using BCI Competition IV 2a through MOABB. The dataset contains prompted motor-imagery classes. The experiment uses CSP features and logistic regression and supports cross-session evaluation. EEG values are converted from volts to microvolts for display. If session metadata is missing, the app stops rather than silently substituting a random split. A synthetic sandbox is also available for software testing; its results must not be presented as human EEG results.
+
+Run on macOS:
+
+```bash
+cd NeuroBridge
+python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements.txt
-python fetch_data.py --out data
-python fetch_pretrained.py --out weights
+python -m pip install --upgrade pip
+python -m pip install -r requirements-neural-lab.txt
+python -m streamlit run neural_lab.py
 ```
 
-Then run the typed-text demo or validation comparison:
+Open the local URL printed by Streamlit (normally `http://localhost:8501`). The first dataset download may take time.
 
-```sh
-python phoneme_roundtrip.py --text "I am Groot" --out results/roundtrip
-python phoneme_roundtrip.py --evaluate --out results/roundtrip
+### 3. Neural-to-semantic alignment
+
+`neurobridge/alignment/` contains an experimental paired-embedding alignment pipeline with a ridge baseline, a contrastive projector, and held-out-group retrieval metrics.
+
+It expects an `.npz` file containing:
+- `neural`: neural representations, shape `(N, Dn)`;
+- `semantic`: paired semantic embeddings, shape `(N, Ds)`;
+- `groups`: session or participant-session group IDs, shape `(N,)`;
+- `pair_ids`: stable matched-trial IDs, shape `(N,)`.
+
+Example:
+
+```bash
+python -m neurobridge.alignment.train \
+  --data data/paired_embeddings.npz \
+  --validation-group participant_session_02 \
+  --test-group participant_session_03 \
+  --epochs 100 \
+  --out results/alignment_report.json
 ```
 
-The first run builds `results/roundtrip/catalog.pt` from training blocks. The demo writes `demo.json`; validation writes `roundtrip.json`. `--limit 10` makes an exploratory run faster. Do not interpret the synthetic score as decoding imagined speech.
+No real paired neural-semantic dataset is bundled, so this code is an experiment scaffold, not a reported scientific result. Fit preprocessing and tune hyperparameters only on training/validation groups; keep the held-out test group untouched until final evaluation.
 
-The stored models are the released BIT initialization adaptation and its refined checkpoint. The checkpoint files are included under `results/`; the initialization is downloaded separately. The data downloader verifies file hashes. The neural data are public implanted-cortex recordings, not consumer EEG.
+### 4. IntentCore and decoder adapter
 
-## Email demo
+`intentcore/` contains the intent planning, policy, audit, and draft-tool engine. `neurobridge/adapters/` defines a strict adapter for calibrated concept probabilities. Similarity scores or uncalibrated model outputs must not be passed as probabilities. The gate should remain fail-closed, and consequential actions must require explicit user confirmation.
 
-The drafting stage is deterministic by default and works offline:
+The local MVP interface can be launched with:
 
-```sh
-python email_demo_server.py
+```bash
+python run_neurobridge.py
 ```
 
-Open http://127.0.0.1:8766. Enter decoded text as an instruction, or replay an already decoded public trial. Missing or conflicting intent details return a clarification instead of a draft. No email is sent. An optional local Qwen drafting model can be downloaded with `python fetch_pretrained.py --email-model --out weights` and loaded with `python email_demo_server.py --model weights/qwen-email`.
+Then open `http://127.0.0.1:8765`. This interface uses manually selected concepts; it is not a live neural interface.
 
-To decode a raw recording trial and pass the resulting text directly into the draft preview, run:
+## Development and tests
 
-```sh
-python recorded_email.py --base weights/bit-init.safetensors \
-  --data data/t15.2024.03.03_imagined_50words_eval.mat --trial 0
+Create an environment and install the relevant dependency sets for the module you want to run. For the bridge experiment, install `requirements-bridge.txt`. The project contains tests for IntentCore, the bridge, and alignment interfaces:
+
+```bash
+python -m unittest discover -s tests -t .
 ```
 
-The email parser was checked on a small hand-written fixture with artificial text corruption. Those results are parser checks, not validation on neural email instructions. Current recordings contain prompted sentences, not email requests, and the decoder is not reliable enough to write emails from neural activity.
+The Brain-to-Text module has its own test files, including `test_email_pipeline.py` and `test_phoneme_roundtrip.py`; run them in an environment with its declared dependencies installed.
 
-## Files
+## Current capability status
 
-- `phoneme_roundtrip.py`: catalog, synthetic feature bootstrap, decoder and validation comparison.
-- `phoneme_lexicon.py`, `bit_encoder.py`, `bit_transfer.py`, `refine_neural.py`, `refine_decode.py`, `tuned_lexicon.py`: the active neural and phoneme decoding path.
-- `email_pipeline.py`, `email_demo_server.py`, `dashboard/email.html`: offline intent extraction and draft preview.
-- `results/roundtrip/`: generated catalog and current demo/validation output.
-- `licenses/MAS-BIT-MIT.txt`: license for the included BIT encoder implementation.
+| Capability | Status |
+|---|---|
+| Brain-to-Text experimental decoder source | Included; reported results require independent reproduction |
+| Public EEG motor-imagery experiment | Included; constrained prompted-task classification |
+| Synthetic signal sandbox | Included for software testing only |
+| Neural-to-semantic alignment code | Experimental scaffold; requires real paired data |
+| IntentCore reasoning and policy engine | Included; manual/simulated/replay inputs supported |
+| Calibrated neural decoder → IntentCore | Adapter contract exists; real calibrated integration remains future work |
+| Live neural acquisition | Not implemented |
+| General imagined-scene or unrestricted thought decoding | Not implemented |
+| End-to-end brain-to-AI generation from live signals | Not implemented |
 
-The focused checks are `python -m unittest test_phoneme_roundtrip test_email_pipeline`. Torch may need a normal local terminal on macOS if its CPU runtime fails in a restricted process.
+## Quick-start commands
 
-## Sources
+| Task | Command |
+|---|---|
+| Install public EEG lab | `python -m pip install -r requirements-neural-lab.txt` |
+| Launch public EEG lab | `python -m streamlit run neural_lab.py` |
+| Run bridge synthetic smoke test | `python -m bridge.run --synthetic --subjects 1 2 3` |
+| Run bridge on public EEG | `python -m pip install -r requirements-bridge.txt && python -m bridge.run --classes 2 --out results/bridge_2class.json` |
+| Run software tests | `python -m unittest discover -s tests -t .` |
+| Byte-compile Python files | `python -m compileall -q .` |
 
-- Kunz et al., [Inner speech in motor cortex and implications for speech neuroprostheses](https://doi.org/10.1016/j.cell.2025.06.015).
-- Public dataset: [Dryad record](https://doi.org/10.5061/dryad.gf1vhhn1j).
-- BIT initialization: [MAS-BIT repository](https://github.com/nptl-stanford/MAS-BIT).
+## Research and safety principles
+
+- Report dataset, participant, session, split, preprocessing, and metric details.
+- Avoid session/trial leakage and tune only on training/validation data.
+- Distinguish implanted-cortex recordings from scalp EEG; results do not transfer automatically between modalities.
+- Distinguish actual neural recordings from synthetic data, replayed outputs, and simulated inputs.
+- Do not call a classifier maximum probability a calibrated confidence unless calibration has been evaluated on a separate calibration set.
+- Report uncertainty and abstain when decoder confidence is insufficient.
+- Neural predictions alone must never authorise sending messages, purchases, bookings, or other consequential actions.
+
+## Licensing and provenance
+
+This repository combines code from multiple project components. Review the relevant license files and upstream model/dataset terms before redistribution or reuse. Dataset access and pretrained model weights may have separate terms. Do not assume that a code license grants rights to redistribute research data or model artifacts.

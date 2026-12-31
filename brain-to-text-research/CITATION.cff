@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software in academic work, please cite the repository and
+  the original datasets and models used in your experiments.
+title: NeuroBridge: Neural Signal Decoding and Neural-to-Semantic Research Workspace
+authors:
+  - family-names: Abhijith
+    given-names: Keshava Ram
+version: 0.2.0
+date-released: 2026-12-31
+license: MIT
+repository-code: https://github.com/abhijith48070-byte/brain-to-text-research

@@ -1,0 +1,103 @@
+{
+  "splits": {
+    "t15.2024.03.03": {
+      "train_blocks": [
+        4,
+        7,
+        9
+      ],
+      "val_blocks": [
+        12
+      ]
+    },
+    "t15.2024.12.15": {
+      "train_blocks": [
+        4,
+        5
+      ],
+      "val_blocks": [
+        7
+      ]
+    },
+    "t15.2025.01.05": {
+      "train_blocks": [
+        5,
+        6
+      ],
+      "val_blocks": [
+        7
+      ]
+    }
+  },
+  "base_sha": "0bdc7d5b64ea50cd5a20ed677696167c12a46a6ddb5b897787e78e9a28ae07a7",
+  "pretrained_validation_per": 0.5557547508067407,
+  "best_validation_per": 0.48762997490139837,
+  "train_trials": 290,
+  "validation_trials": 125,
+  "history": [
+    {
+      "epoch": 0,
+      "validation_per": 0.5557547508067407
+    },
+    {
+      "epoch": 1,
+      "loss": 4.807134499420991,
+      "validation_per": 0.5414126927214056
+    },
+    {
+      "epoch": 2,
+      "loss": 4.337367199562691,
+      "validation_per": 0.5213338114019361
+    },
+    {
+      "epoch": 3,
+      "loss": 3.9432080243084884,
+      "validation_per": 0.5109358192900681
+    },
+    {
+      "epoch": 4,
+      "loss": 3.6720572226756327,
+      "validation_per": 0.5034062387952671
+    },
+    {
+      "epoch": 5,
+      "loss": 3.4533133249025085,
+      "validation_per": 0.49946217282179994
+    },
+    {
+      "epoch": 6,
+      "loss": 3.2574149144662394,
+      "validation_per": 0.49264969523126567
+    },
+    {
+      "epoch": 7,
+      "loss": 3.1263229428110897,
+      "validation_per": 0.4904983865184654
+    },
+    {
+      "epoch": 8,
+      "loss": 2.9411914799664474,
+      "validation_per": 0.48762997490139837
+    },
+    {
+      "epoch": 9,
+      "loss": 2.865147394102973,
+      "validation_per": 0.4894227321620653
+    },
+    {
+      "epoch": 10,
+      "loss": 2.7378285511119946,
+      "validation_per": 0.48906418070993185
+    },
+    {
+      "epoch": 11,
+      "loss": 2.6735081286043734,
+      "validation_per": 0.4912154894227322
+    },
+    {
+      "epoch": 12,
+      "loss": 2.5777609283859664,
+      "validation_per": 0.49336679813553247
+    }
+  ]
+}

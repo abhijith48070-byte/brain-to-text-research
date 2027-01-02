@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NeuroDraft Email Workbench</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0d1524;color:#e6eef9;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1050px;margin:36px auto;padding:0 20px}h1,h2{color:#b3dcff;margin:0 0 12px}
+p{margin:8px 0 16px}a{color:#a3d7ff}.card{background:#19263a;border:1px solid #31435c;border-radius:14px;padding:22px;margin:18px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}label{display:block;font-weight:600;margin:12px 0 5px}
+textarea,input,select,button{font:inherit}textarea,select,input[type=number]{width:100%;background:#101b2c;color:inherit;border:1px solid #465b76;border-radius:8px;padding:10px}
+textarea{min-height:90px}button{border:0;border-radius:8px;background:#76d9c1;color:#102923;padding:10px 16px;cursor:pointer;font-weight:700;margin:8px 5px 0 0}
+button.secondary{background:#31435c;color:#e6eef9;font-weight:500}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#101b2c;padding:14px;border-radius:8px}
+small,.muted{color:#aec0d5}.tag{color:#75d9bf;font-size:.85rem;font-weight:700}.warning{color:#ffd38a}
+table{border-collapse:collapse;width:100%;font-size:.92rem}td,th{text-align:left;padding:8px;border-bottom:1px solid #344761}
+@media(max-width:700px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body><main>
+<span class="tag">OFFLINE RESEARCH WORKBENCH</span>
+<h1>NeuroDraft</h1>
+<p>Explore how an email drafter handles imperfect instructions. Recorded trials contain prompted speech, and typed examples are simulations.</p>
+<div class="card">
+<h2>Input</h2>
+<label for="source">Source</label>
+<select id="source"><option value="typed">Typed simulated instruction</option><option value="recorded">Previously decoded recording</option></select>
+<div id="typed"><label for="instruction">Instruction</label><textarea id="instruction">Email my professor asking for free slots in class</textarea>
+<button class="secondary example" data-text="Email my manager for extra time on the report until Friday">Extension example</button>
+<button class="secondary example" data-text="Message my advisor to arrange a meeting tomorrow">Meeting example</button></div>
+<div id="recorded" hidden><label for="trial">Recorded trial index</label><input id="trial" type="number" min="0" value="0"></div>
+<label for="noise">Artificial word corruption <span id="rate">0%</span></label>
+<input id="noise" type="range" min="0" max="50" step="5" value="0">
+<button id="run">Extract and draft</button><p class="muted" id="backend"></p>
+</div>
+<div class="grid">
+<div class="card"><h2>Interpretation</h2><pre id="interpretation">Run an example to see its fields.</pre></div>
+<div class="card"><h2>Email draft</h2><pre id="draft">No draft yet.</pre><small>Drafts are never sent. Review all details.</small></div>
+</div>
+<div class="card"><h2>Synthetic evaluation</h2><p class="muted">Artificial word corruption on a small hand-written set. Exact draft-field rate includes abstentions as failures.</p>
+<table><thead><tr><th>Input error</th><th>Draft coverage</th><th>Exact fields</th><th>False draft rate</th></tr></thead><tbody id="metrics"></tbody></table></div>
+<p class="warning">Recorded speech tasks have no email-intent labels. A draft from a replay cannot establish that an email was intended.</p>
+<p><a href="/refined.html">Decoder results</a></p>
+<script>
+const el=id=>document.getElementById(id);
+const pct=x=>x==null?"—":(100*x).toFixed(1)+"%";
+el("source").onchange=()=>{const rec=el("source").value==="recorded";el("typed").hidden=rec;el("recorded").hidden=!rec};
+el("noise").oninput=()=>el("rate").textContent=el("noise").value+"%";
+document.querySelectorAll(".example").forEach(b=>b.onclick=()=>el("instruction").value=b.dataset.text);
+fetch("/api/info").then(r=>r.json()).then(d=>{el("backend").textContent="Draft backend: "+d.backend;el("trial").max=d.recorded_trials-1});
+fetch("/api/metrics").then(r=>r.json()).then(rows=>{for(const r of rows){const tr=document.createElement("tr");for(const v of [pct(r.input_word_error),pct(r.positive_draft_coverage),pct(r.exact_positive_draft_rate),pct(r.false_draft_rate)]){const td=document.createElement("td");td.textContent=v;tr.append(td)}el("metrics").append(tr)}});
+el("run").onclick=async()=>{el("run").disabled=true;try{
+const response=await fetch("/api/preview",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({source:el("source").value,text:el("instruction").value,trial:Number(el("trial").value),rate:Number(el("noise").value)/100})});
+const d=await response.json();if(!response.ok)throw Error(d.error);
+el("interpretation").textContent=JSON.stringify({source:d.source,original:d.original,decoded_or_corrupted:d.input,fields:d.fields,status:d.status,reasons:d.reasons,model_rejection_reasons:d.model_rejection_reasons,backend:d.backend},null,2);
+el("draft").textContent=d.draft||"Clarification needed. No draft produced.";
+}catch(e){el("interpretation").textContent=e.message;el("draft").textContent="No draft."}finally{el("run").disabled=false}};
+</script>
+</main></body></html>

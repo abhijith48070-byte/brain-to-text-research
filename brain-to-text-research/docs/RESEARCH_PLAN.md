@@ -2,53 +2,37 @@
 
 ## Working title
 
-**Robust Neural Representation Alignment Across Recording Sessions for Constrained Brain-to-AI Interaction**
+**Session-Generalising Neural-to-Semantic Representation Alignment for Context-Aware Brain-to-AI Interaction**
 
-## Immediate objective
+## Motivation
 
-Establish whether neural representations from a defined, prompted task can be mapped to paired semantic/task representations and retain retrieval performance on held-out recording sessions and stimuli.
+A brain-to-AI interface requires more than a downstream language model. It needs a reliable representation of information recoverable from neural activity, a principled mapping from that representation to semantic content, and an uncertainty-aware mechanism for translating partial evidence into user intentions.
 
-## Why this is a necessary step
+## First tractable research question
 
-The long-term brain-to-AI vision depends on a reliable representation interface between neural recordings and downstream AI. A generative model cannot compensate for information that the neural decoder has not recovered. The first task is therefore to measure what information is recoverable under a clearly defined modality, dataset and task, and how robust that information is under session shift.
+Can trial-level neural representations be aligned with embeddings of their paired prompted stimuli/transcripts, and how does retrieval performance change when evaluation is performed on a held-out recording session?
 
-## Work packages
+## Hypotheses (to test, not assume)
 
-### WP1 — Dataset selection and provenance
+- H1: A learned neural-to-semantic projection will outperform a ridge regression baseline on held-out-session paired retrieval.
+- H2: Performance will degrade under session shift relative to within-session validation.
+- H3: Session-specific calibration/adaptation using a limited calibration subset can recover some of the lost performance without using held-out test labels.
 
-Select a dataset with trial-aligned neural recordings, prompted stimuli/transcripts, participant/session metadata and documented access terms. Confirm whether the data support session-held-out and stimulus-held-out analyses. Do not assume that the existing motor-imagery dataset supports semantic alignment.
+## Experimental protocol
 
-### WP2 — Reproducible neural representation extraction
+1. Select a dataset with trial-aligned neural recordings, participant/session identifiers and prompted stimulus/transcript labels.
+2. Export one fixed neural representation per trial from a documented encoder layer and pooling operation.
+3. Encode paired text with a frozen semantic encoder.
+4. Split by group: train sessions, validation session, final held-out test session. Prefer an additional leave-one-participant-out analysis when sample size allows.
+5. Compare ridge regression and contrastive projection.
+6. Evaluate paired retrieval (Recall@1, Recall@5, median rank, MRR), per-session and pooled.
+7. Run permutation/chance controls and ablations for encoder layer, pooling, embedding normalisation and calibration size.
+8. Freeze analysis choices before final test evaluation.
 
-Choose and document a neural encoder, layer and pooling operation. Extract one representation per trial. Keep trial identity and group metadata intact. Freeze preprocessing choices using training data only.
+## What this first study does not establish
 
-### WP3 — Alignment baselines and models
+It does not establish unrestricted thought decoding, free-form imagined visual scene decoding, EEG generalisation, or real-world intent inference. Prompted speech/word data constrain the scientific claim to information associated with the recorded task and labels.
 
-Compare ridge regression with a contrastive neural projector. Add a permutation control and a defined chance/reference baseline. Select model settings using validation data only.
+## Link to the masterplan
 
-### WP4 — Generalisation and uncertainty
-
-Evaluate held-out sessions and, if sample size permits, held-out participants. Examine calibration and abstention as a separate follow-up experiment. Do not equate softmax or maximum class probability with calibrated confidence.
-
-### WP5 — Downstream interaction prototype
-
-Only after a decoder has a validated output contract, connect constrained concept estimates to IntentCore. Preserve fail-closed behaviour and explicit user confirmation for consequential actions. This is a systems demonstration, not proof of semantic thought decoding.
-
-## Hypotheses
-
-- H1: Contrastive alignment outperforms ridge on held-out paired retrieval.
-- H2: Session shift reduces retrieval compared with an appropriate within-session reference.
-- H3: Limited calibration data can recover some session-shift loss without test-label use.
-- H4: Results exceed permutation controls and remain when stimulus identity is held out.
-
-## Success criteria
-
-Success is not a predetermined accuracy number. It is a reproducible, leakage-controlled result with a clearly defined task, credible baselines, transparent uncertainty, per-group reporting and limitations. A null result is acceptable if the experiment is rigorous and informative.
-
-## Explicit non-goals for the first study
-
-- Decoding arbitrary private thoughts.
-- Generating detailed imagined scenes from ordinary EEG.
-- Claiming equivalence between implanted-cortex recordings and scalp EEG.
-- Treating simulated inputs or synthetic feature patches as neural evidence.
-- Claiming an end-to-end real-time brain-to-AI interface.
+The alignment model is the representation interface between neural decoders and downstream AI. IntentCore remains the downstream uncertainty-aware intent/action engine. Future datasets can add visual imagery, spatial relations, affective content or richer task intentions without replacing this interface.

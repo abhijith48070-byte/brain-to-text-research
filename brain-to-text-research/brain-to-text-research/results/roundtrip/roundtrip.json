@@ -1,0 +1,95 @@
+{
+  "scope": "Synthetic validation round trip, one T15 session",
+  "roundtrip": "Text -> CMU phonemes -> bootstrapped neural-feature patches -> same BIT decoder",
+  "catalog_training_trials": 290,
+  "phoneme_types_with_prototypes": 40,
+  "decoder": "Refined BIT plus phoneme lexicon beam; no Qwen",
+  "validation_trials": 50,
+  "real_recording": {
+    "word_error_rate": 0.43171806167400884,
+    "exact_sentence_rate": 0.1
+  },
+  "synthetic_roundtrip": {
+    "word_error_rate": 0.9074889867841409,
+    "exact_sentence_rate": 0.0
+  },
+  "shuffled_phone_order": {
+    "word_error_rate": 0.9647577092511013,
+    "exact_sentence_rate": 0.0
+  },
+  "caveat": "CTC alignment and prototype generation use the same adapted decoder. This is a model-cycle test, not evidence of natural brain activity generation or thought decoding.",
+  "examples": [
+    {
+      "input_text": "i like how you tell it",
+      "real_signal_decode": "my like my you tell it",
+      "synthetic_feature_decode": "i",
+      "shuffled_phone_decode": "i"
+    },
+    {
+      "input_text": "my family is coming closer",
+      "real_signal_decode": "my family is going muses",
+      "synthetic_feature_decode": "am lull",
+      "shuffled_phone_decode": "a"
+    },
+    {
+      "input_text": "they do not have hope",
+      "real_signal_decode": "they do not of hip",
+      "synthetic_feature_decode": "ho",
+      "shuffled_phone_decode": "it"
+    },
+    {
+      "input_text": "how do you have that",
+      "real_signal_decode": "i do you have that",
+      "synthetic_feature_decode": "a",
+      "shuffled_phone_decode": "up for"
+    },
+    {
+      "input_text": "i do not need my computer",
+      "real_signal_decode": "i it need my computer",
+      "synthetic_feature_decode": "nod like come",
+      "shuffled_phone_decode": "out new"
+    },
+    {
+      "input_text": "i hope they are comfortable",
+      "real_signal_decode": "i hope you have comfortable are",
+      "synthetic_feature_decode": "am comfort",
+      "shuffled_phone_decode": "e"
+    },
+    {
+      "input_text": "they like my nurse",
+      "real_signal_decode": "lot i nurse",
+      "synthetic_feature_decode": "reich",
+      "shuffled_phone_decode": "a at"
+    },
+    {
+      "input_text": "it is bad",
+      "real_signal_decode": "it",
+      "synthetic_feature_decode": "it",
+      "shuffled_phone_decode": "i"
+    },
+    {
+      "input_text": "how thirsty are you",
+      "real_signal_decode": "mu thirsty are you",
+      "synthetic_feature_decode": "at",
+      "shuffled_phone_decode": "it's"
+    },
+    {
+      "input_text": "i do not need help",
+      "real_signal_decode": "i do not need had",
+      "synthetic_feature_decode": "to",
+      "shuffled_phone_decode": "i"
+    },
+    {
+      "input_text": "are you coming closer",
+      "real_signal_decode": "are you very loses",
+      "synthetic_feature_decode": "you",
+      "shuffled_phone_decode": "i"
+    },
+    {
+      "input_text": "how tired are they",
+      "real_signal_decode": "i tired hope they",
+      "synthetic_feature_decode": "ou",
+      "shuffled_phone_decode": "a"
+    }
+  ]
+}

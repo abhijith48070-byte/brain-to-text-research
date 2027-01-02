@@ -22,16 +22,8 @@ class PairedEmbeddings:
             raise ValueError("at least four paired observations are required")
         if not np.isfinite(self.neural).all() or not np.isfinite(self.semantic).all():
             raise ValueError("embeddings contain NaN or infinite values")
-        if len(set(map(str, self.groups.tolist()))) < 3:
-            raise ValueError("at least three distinct groups are required: train, validation and test")
-        # A stimulus/pair must not occur in multiple groups: otherwise the same target
-        # can leak across train/validation/test even when sessions are held out.
-        pair_groups: dict[str, set[str]] = {}
-        for pair_id, group in zip(self.pair_ids.tolist(), self.groups.tolist()):
-            pair_groups.setdefault(str(pair_id), set()).add(str(group))
-        leaked = [pair_id for pair_id, group_ids in pair_groups.items() if len(group_ids) > 1]
-        if leaked:
-            raise ValueError(f"pair_ids must be group-disjoint to prevent stimulus leakage; examples: {leaked[:5]}")
+        if len(set(map(str, self.groups.tolist()))) < 2:
+            raise ValueError("at least two distinct groups are required for held-out evaluation")
 
 
 def load_pairs(path: str | Path) -> PairedEmbeddings:

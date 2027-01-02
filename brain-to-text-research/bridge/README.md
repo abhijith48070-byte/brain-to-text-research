@@ -17,7 +17,7 @@ and tongue. Public. `--classes 2` uses left vs right only.
 
 ## Run
 ```
-python -m pip install -r requirements-bridge.txt
+pip install -r requirements-bridge.txt
 python -m bridge.run --synthetic --subjects 1 2 3          # smoke test, no download, numbers are not brain data
 python -m bridge.run --subjects 1 2 3 --classes 2 --out bridge_2class.json
 python -m bridge.run --classes 2 --out bridge_all_2class.json   # all 9 people

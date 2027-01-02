@@ -4,8 +4,8 @@ import numpy as np
 
 def retrieval_metrics(predicted, targets):
     """Paired retrieval metrics; row i must retrieve target row i from the candidate set."""
-    p = np.array(predicted, dtype=np.float64, copy=True)
-    t = np.array(targets, dtype=np.float64, copy=True)
+    p = np.asarray(predicted, dtype=np.float64)
+    t = np.asarray(targets, dtype=np.float64)
     if p.ndim != 2 or t.ndim != 2 or len(p) != len(t) or len(p) < 2:
         raise ValueError("predicted and targets must be paired 2D arrays with at least two rows")
     p /= np.maximum(np.linalg.norm(p, axis=1, keepdims=True), 1e-12)

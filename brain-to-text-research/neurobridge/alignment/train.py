@@ -39,9 +39,8 @@ def main(argv=None):
     ridge_val = retrieval_metrics(predict_ridge(x[val_i], ridge_w), y[val_i])
     ridge_test = retrieval_metrics(predict_ridge(x[test_i], ridge_w), y[test_i])
 
-    model = fit_contrastive(x[train_i], y[train_i], validation_x=x[val_i], validation_y=y[val_i],
-                            epochs=a.epochs, batch_size=a.batch_size, lr=a.lr,
-                            hidden_dim=a.hidden_dim, temperature=a.temperature,
+    model = fit_contrastive(x[train_i], y[train_i], epochs=a.epochs, batch_size=a.batch_size,
+                            lr=a.lr, hidden_dim=a.hidden_dim, temperature=a.temperature,
                             seed=a.seed, device=a.device)
     with torch.no_grad():
         val_pred = model(torch.as_tensor(x[val_i], dtype=torch.float32, device=a.device)).cpu().numpy()
@@ -52,9 +51,7 @@ def main(argv=None):
         "split": {"train_groups": sorted(set(data.groups[train_i].tolist())),
                   "validation_group": a.validation_group, "test_group": a.test_group,
                   "n_train": int(len(train_i)), "n_validation": int(len(val_i)), "n_test": int(len(test_i))},
-        "protocol": "group-held-out; preprocessing fit on training groups only; contrastive epoch selected by validation MRR; final test group evaluated after model selection",
-        "validation_model_selection": {"selected_epoch": int(model.selected_epoch_),
-                                       "validation_mrr": model.validation_mrr_},
+        "protocol": "group-held-out; all preprocessing fit on training groups only; test group not used for model selection",
         "baseline_ridge": {"validation": ridge_val, "test": ridge_test},
         "contrastive_projector": {"validation": retrieval_metrics(val_pred, y[val_i]),
                                   "test": retrieval_metrics(test_pred, y[test_i])},
